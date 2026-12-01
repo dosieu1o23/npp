@@ -1,0 +1,62 @@
+[
+ {
+  "set": "E-drop-n2w3x",
+  "seed": 0,
+  "n_vars": 29,
+  "noise_train": [
+   0.0,
+   0.005,
+   0.01,
+   0.02
+  ],
+  "feat": "raw",
+  "normal_weight": 3.0,
+  "jitter": 0,
+  "epochs": 94,
+  "best_epoch": 79,
+  "val_loss": 0.10828927159309387,
+  "val_acc": 0.9669540524482727,
+  "np_keras_maxdiff": 3.1344130714816565e-06,
+  "seconds": 231.7
+ },
+ {
+  "set": "E-drop-n2w3x",
+  "seed": 1,
+  "n_vars": 29,
+  "noise_train": [
+   0.0,
+   0.005,
+   0.01,
+   0.02
+  ],
+  "feat": "raw",
+  "normal_weight": 3.0,
+  "jitter": 0,
+  "epochs": 91,
+  "best_epoch": 76,
+  "val_loss": 0.10187318921089172,
+  "val_acc": 0.9599911570549011,
+  "np_keras_maxdiff": 2.0374950179258278e-06,
+  "seconds": 207.6
+ },
+ {
+  "set": "E-drop-n2w3x",
+  "seed": 2,
+  "n_vars": 29,
+  "noise_train": [
+   0.0,
+   0.005,
+   0.01,
+   0.02
+  ],
+  "feat": "raw",
+  "normal_weight": 3.0,
+  "jitter": 0,
+  "epochs": 112,
+  "best_epoch": 97,
+  "val_loss": 0.07688871771097183,
+  "val_acc": 0.9707117676734924,
+  "np_keras_maxdiff": 2.6167314412517406e-06,
+  "seconds": 241.3
+ }
+]

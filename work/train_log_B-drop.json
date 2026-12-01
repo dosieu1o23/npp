@@ -1,0 +1,35 @@
+[
+ {
+  "set": "B-drop",
+  "seed": 0,
+  "n_vars": 25,
+  "epochs": 58,
+  "best_epoch": 43,
+  "val_loss": 0.0403066985309124,
+  "val_acc": 0.9914029836654663,
+  "np_keras_maxdiff": 2.84364801017567e-06,
+  "seconds": 65.4
+ },
+ {
+  "set": "B-drop",
+  "seed": 1,
+  "n_vars": 25,
+  "epochs": 128,
+  "best_epoch": 113,
+  "val_loss": 0.021171800792217255,
+  "val_acc": 0.9977313280105591,
+  "np_keras_maxdiff": 4.375170314763199e-06,
+  "seconds": 156.1
+ },
+ {
+  "set": "B-drop",
+  "seed": 2,
+  "n_vars": 25,
+  "epochs": 61,
+  "best_epoch": 46,
+  "val_loss": 0.044760823249816895,
+  "val_acc": 0.9928358197212219,
+  "np_keras_maxdiff": 2.33026932128233e-06,
+  "seconds": 73.4
+ }
+]

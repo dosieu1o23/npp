@@ -1,0 +1,62 @@
+[
+ {
+  "set": "E-drop-rj",
+  "seed": 0,
+  "n_vars": 31,
+  "noise_train": [
+   0.0,
+   0.005,
+   0.01,
+   0.02
+  ],
+  "feat": "resid",
+  "normal_weight": 1.0,
+  "jitter": 3,
+  "epochs": 35,
+  "best_epoch": 20,
+  "val_loss": 0.05428506061434746,
+  "val_acc": 0.9860742688179016,
+  "np_keras_maxdiff": 1.9612595556495194e-06,
+  "seconds": 143.6
+ },
+ {
+  "set": "E-drop-rj",
+  "seed": 1,
+  "n_vars": 31,
+  "noise_train": [
+   0.0,
+   0.005,
+   0.01,
+   0.02
+  ],
+  "feat": "resid",
+  "normal_weight": 1.0,
+  "jitter": 3,
+  "epochs": 54,
+  "best_epoch": 39,
+  "val_loss": 0.0393977016210556,
+  "val_acc": 0.9885057210922241,
+  "np_keras_maxdiff": 4.762522080370424e-06,
+  "seconds": 3006.3
+ },
+ {
+  "set": "E-drop-rj",
+  "seed": 2,
+  "n_vars": 31,
+  "noise_train": [
+   0.0,
+   0.005,
+   0.01,
+   0.02
+  ],
+  "feat": "resid",
+  "normal_weight": 1.0,
+  "jitter": 3,
+  "epochs": 41,
+  "best_epoch": 26,
+  "val_loss": 0.04798729345202446,
+  "val_acc": 0.9864058494567871,
+  "np_keras_maxdiff": 1.8183346915945364e-06,
+  "seconds": 141.2
+ }
+]

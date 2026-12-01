@@ -1,0 +1,11 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796088051.616341     464 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796088081.306916     464 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[A-n2] F=21 train (91456, 10, 42) counts [29160, 7548, 15068, 14344, 14236, 11100] val (9048, 10, 42) (0s)
+Traceback (most recent call last):
+  File "/mnt/c/Users/박서희/Downloads/aop_local (1)/aop_local/work/make_ens.py", line 13, in <module>
+    ps = [pickle.load(open(os.path.join(C.WORK, 'probs', f'{s}_s{k}.pkl'), 'rb')) for k in args.seeds]
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/c/Users/박서희/Downloads/aop_local (1)/aop_local/work/v2/probs/A-n2_s0.pkl'
+EXIT 1

@@ -1,0 +1,3 @@
+file,label,inject,end
+sample_LTDN.csv,LTDN[LK],120,
+sample_NORMAL.csv,NORMAL,,

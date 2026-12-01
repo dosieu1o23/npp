@@ -1,0 +1,19 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796091938.711124     432 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796091963.208448     432 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[E-drop-r] F=31 train (91456, 10, 62) counts [29160, 7548, 15068, 14344, 14236, 11100] val (9048, 10, 62) (1s)
+{'set': 'E-drop-r', 'seed': 0, 'n_vars': 31, 'noise_train': [0.0, 0.005, 0.01, 0.02], 'feat': 'resid', 'normal_weight': 1.0, 'jitter': 0, 'epochs': 63, 'best_epoch': 48, 'val_loss': 0.04530991613864899, 'val_acc': 0.9886162877082825, 'np_keras_maxdiff': 1.0715094451718699e-06, 'seconds': 112.6}
+{'set': 'E-drop-r', 'seed': 1, 'n_vars': 31, 'noise_train': [0.0, 0.005, 0.01, 0.02], 'feat': 'resid', 'normal_weight': 1.0, 'jitter': 0, 'epochs': 54, 'best_epoch': 39, 'val_loss': 0.047387417405843735, 'val_acc': 0.9865163564682007, 'np_keras_maxdiff': 1.9153290868323403e-06, 'seconds': 109.2}
+{'set': 'E-drop-r', 'seed': 2, 'n_vars': 31, 'noise_train': [0.0, 0.005, 0.01, 0.02], 'feat': 'resid', 'normal_weight': 1.0, 'jitter': 0, 'epochs': 48, 'best_epoch': 33, 'val_loss': 0.049834955483675, 'val_acc': 0.9872900247573853, 'np_keras_maxdiff': 3.0493820830646e-06, 'seconds': 109.6}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796092321.141738   12522 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796092351.056622   12522 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[E-drop-rj] F=31 train (182912, 10, 62) counts [58320, 15096, 30136, 28688, 28472, 22200] val (9048, 10, 62) (2s)
+{'set': 'E-drop-rj', 'seed': 0, 'n_vars': 31, 'noise_train': [0.0, 0.005, 0.01, 0.02], 'feat': 'resid', 'normal_weight': 1.0, 'jitter': 3, 'epochs': 35, 'best_epoch': 20, 'val_loss': 0.05428506061434746, 'val_acc': 0.9860742688179016, 'np_keras_maxdiff': 1.9612595556495194e-06, 'seconds': 143.6}
+{'set': 'E-drop-rj', 'seed': 1, 'n_vars': 31, 'noise_train': [0.0, 0.005, 0.01, 0.02], 'feat': 'resid', 'normal_weight': 1.0, 'jitter': 3, 'epochs': 54, 'best_epoch': 39, 'val_loss': 0.0393977016210556, 'val_acc': 0.9885057210922241, 'np_keras_maxdiff': 4.762522080370424e-06, 'seconds': 3006.3}
+{'set': 'E-drop-rj', 'seed': 2, 'n_vars': 31, 'noise_train': [0.0, 0.005, 0.01, 0.02], 'feat': 'resid', 'normal_weight': 1.0, 'jitter': 3, 'epochs': 41, 'best_epoch': 26, 'val_loss': 0.04798729345202446, 'val_acc': 0.9864058494567871, 'np_keras_maxdiff': 1.8183346915945364e-06, 'seconds': 141.2}
+E-drop-r ens of [0, 1, 2] → E-drop-r_s9.pkl 70
+E-drop-rj ens of [0, 1, 2] → E-drop-rj_s9.pkl 70
+EXIT 0

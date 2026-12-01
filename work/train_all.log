@@ -1,0 +1,20 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795964746.973343    7252 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795964776.320228    7252 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[A] F=21 train (67086, 10, 42) counts [21408, 5385, 10887, 10755, 10293, 8358] val (8375, 10, 42) (0s)
+{'set': 'A', 'seed': 0, 'n_vars': 21, 'epochs': 93, 'best_epoch': 78, 'val_loss': 0.018068788573145866, 'val_acc': 0.9973731637001038, 'np_keras_maxdiff': 1.3568006606012872e-06, 'seconds': 109.8}
+{'set': 'A', 'seed': 1, 'n_vars': 21, 'epochs': 87, 'best_epoch': 72, 'val_loss': 0.02189977653324604, 'val_acc': 0.9960597157478333, 'np_keras_maxdiff': 2.3326708505910787e-06, 'seconds': 101.1}
+{'set': 'A', 'seed': 2, 'n_vars': 21, 'epochs': 32, 'best_epoch': 17, 'val_loss': 0.17166905105113983, 'val_acc': 0.949134349822998, 'np_keras_maxdiff': 2.7520658345547844e-06, 'seconds': 37.1}
+[B] F=27 train (67086, 10, 54) counts [21408, 5385, 10887, 10755, 10293, 8358] val (8375, 10, 54) (0s)
+{'set': 'B', 'seed': 0, 'n_vars': 27, 'epochs': 49, 'best_epoch': 34, 'val_loss': 0.03530131280422211, 'val_acc': 0.9919999837875366, 'np_keras_maxdiff': 1.8790206851027058e-06, 'seconds': 58.3}
+{'set': 'B', 'seed': 1, 'n_vars': 27, 'epochs': 63, 'best_epoch': 48, 'val_loss': 0.03798520565032959, 'val_acc': 0.9890149235725403, 'np_keras_maxdiff': 2.086474241935754e-06, 'seconds': 73.3}
+{'set': 'B', 'seed': 2, 'n_vars': 27, 'epochs': 73, 'best_epoch': 58, 'val_loss': 0.02872500941157341, 'val_acc': 0.9947462677955627, 'np_keras_maxdiff': 2.558077456082941e-06, 'seconds': 85.4}
+[C] F=43 train (67086, 10, 86) counts [21408, 5385, 10887, 10755, 10293, 8358] val (8375, 10, 86) (1s)
+{'set': 'C', 'seed': 0, 'n_vars': 43, 'epochs': 112, 'best_epoch': 97, 'val_loss': 0.018934667110443115, 'val_acc': 0.9946268796920776, 'np_keras_maxdiff': 5.096686843897302e-06, 'seconds': 133.7}
+{'set': 'C', 'seed': 1, 'n_vars': 43, 'epochs': 74, 'best_epoch': 59, 'val_loss': 0.028283609077334404, 'val_acc': 0.9943880438804626, 'np_keras_maxdiff': 2.9812697633913032e-06, 'seconds': 88.6}
+{'set': 'C', 'seed': 2, 'n_vars': 43, 'epochs': 67, 'best_epoch': 52, 'val_loss': 0.036609966307878494, 'val_acc': 0.9935522675514221, 'np_keras_maxdiff': 1.86040680061339e-06, 'seconds': 83.0}
+[D] F=66 train (67086, 10, 132) counts [21408, 5385, 10887, 10755, 10293, 8358] val (8375, 10, 132) (1s)
+{'set': 'D', 'seed': 0, 'n_vars': 66, 'epochs': 23, 'best_epoch': 8, 'val_loss': 0.2377246618270874, 'val_acc': 0.9098507165908813, 'np_keras_maxdiff': 3.1741064207557734e-06, 'seconds': 32.6}
+{'set': 'D', 'seed': 1, 'n_vars': 66, 'epochs': 53, 'best_epoch': 38, 'val_loss': 0.061068613082170486, 'val_acc': 0.9776716232299805, 'np_keras_maxdiff': 3.3860352047776487e-06, 'seconds': 72.2}
+{'set': 'D', 'seed': 2, 'n_vars': 66, 'epochs': 72, 'best_epoch': 57, 'val_loss': 0.027039866894483566, 'val_acc': 0.9941492676734924, 'np_keras_maxdiff': 1.8538208305107773e-06, 'seconds': 98.8}

@@ -1,0 +1,12 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796104246.099952     439 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796104276.277119     439 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[E-drop-n2w3h] F=31 train (91456, 10, 62) counts [29160, 7548, 15068, 14344, 14236, 11100] val (9048, 10, 62) (1s)
+{'set': 'E-drop-n2w3h', 'seed': 0, 'n_vars': 31, 'noise_train': [0.0, 0.005, 0.01, 0.02], 'feat': 'raw', 'normal_weight': 3.0, 'jitter': 0, 'epochs': 154, 'best_epoch': 139, 'val_loss': 0.06499776989221573, 'val_acc': 0.9778956770896912, 'np_keras_maxdiff': 4.3260740383854746e-06, 'seconds': 345.0}
+{'set': 'E-drop-n2w3h', 'seed': 1, 'n_vars': 31, 'noise_train': [0.0, 0.005, 0.01, 0.02], 'feat': 'raw', 'normal_weight': 3.0, 'jitter': 0, 'epochs': 86, 'best_epoch': 71, 'val_loss': 0.12371375411748886, 'val_acc': 0.9613174200057983, 'np_keras_maxdiff': 3.0810623025123718e-06, 'seconds': 204.8}
+{'set': 'E-drop-n2w3h', 'seed': 2, 'n_vars': 31, 'noise_train': [0.0, 0.005, 0.01, 0.02], 'feat': 'raw', 'normal_weight': 3.0, 'jitter': 0, 'epochs': 95, 'best_epoch': 80, 'val_loss': 0.08990528434515, 'val_acc': 0.9583333134651184, 'np_keras_maxdiff': 3.2925435872188658e-06, 'seconds': 222.8}
+seed 0 max weight diff vs submitted: 0.0
+seed 1 max weight diff vs submitted: 0.0
+seed 2 max weight diff vs submitted: 0.0
+EXIT 0

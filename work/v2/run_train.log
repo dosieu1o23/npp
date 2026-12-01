@@ -1,0 +1,30 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796086004.319757     424 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796086035.660004     424 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[A] F=21 train (68592, 10, 42) counts [21870, 5661, 11301, 10758, 10677, 8325] val (9048, 10, 42) (0s)
+{'set': 'A', 'seed': 0, 'n_vars': 21, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 75, 'best_epoch': 60, 'val_loss': 0.13257426023483276, 'val_acc': 0.9483863711357117, 'np_keras_maxdiff': 2.202044525723146e-06, 'seconds': 100.8}
+{'set': 'A', 'seed': 1, 'n_vars': 21, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 138, 'best_epoch': 123, 'val_loss': 0.1055624708533287, 'val_acc': 0.9534704089164734, 'np_keras_maxdiff': 3.062021705857454e-06, 'seconds': 186.9}
+{'set': 'A', 'seed': 2, 'n_vars': 21, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 141, 'best_epoch': 126, 'val_loss': 0.08655992150306702, 'val_acc': 0.9593280553817749, 'np_keras_maxdiff': 2.5691226145097e-06, 'seconds': 184.4}
+[B] F=28 train (68592, 10, 56) counts [21870, 5661, 11301, 10758, 10677, 8325] val (9048, 10, 56) (0s)
+{'set': 'B', 'seed': 0, 'n_vars': 28, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 96, 'best_epoch': 81, 'val_loss': 0.10244009643793106, 'val_acc': 0.9552386999130249, 'np_keras_maxdiff': 2.534858029756837e-06, 'seconds': 129.3}
+{'set': 'B', 'seed': 1, 'n_vars': 28, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 94, 'best_epoch': 79, 'val_loss': 0.10707419365644455, 'val_acc': 0.9573386311531067, 'np_keras_maxdiff': 2.3610001701479533e-06, 'seconds': 117.5}
+{'set': 'B', 'seed': 2, 'n_vars': 28, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 113, 'best_epoch': 98, 'val_loss': 0.09251813590526581, 'val_acc': 0.9612069129943848, 'np_keras_maxdiff': 1.971405508172097e-06, 'seconds': 140.0}
+[C] F=45 train (68592, 10, 90) counts [21870, 5661, 11301, 10758, 10677, 8325] val (9048, 10, 90) (1s)
+{'set': 'C', 'seed': 0, 'n_vars': 45, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 88, 'best_epoch': 73, 'val_loss': 0.1213270053267479, 'val_acc': 0.9496021270751953, 'np_keras_maxdiff': 4.179982518892622e-06, 'seconds': 116.3}
+{'set': 'C', 'seed': 1, 'n_vars': 45, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 112, 'best_epoch': 97, 'val_loss': 0.10003264993429184, 'val_acc': 0.9612069129943848, 'np_keras_maxdiff': 3.2677250147994386e-06, 'seconds': 148.0}
+{'set': 'C', 'seed': 2, 'n_vars': 45, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 81, 'best_epoch': 66, 'val_loss': 0.10832160711288452, 'val_acc': 0.9550176858901978, 'np_keras_maxdiff': 3.224296865167453e-06, 'seconds': 108.8}
+[D] F=68 train (68592, 10, 136) counts [21870, 5661, 11301, 10758, 10677, 8325] val (9048, 10, 136) (1s)
+{'set': 'D', 'seed': 0, 'n_vars': 68, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 25, 'best_epoch': 10, 'val_loss': 0.2333650290966034, 'val_acc': 0.9374447464942932, 'np_keras_maxdiff': 2.1704055913063236e-06, 'seconds': 37.4}
+{'set': 'D', 'seed': 1, 'n_vars': 68, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 136, 'best_epoch': 121, 'val_loss': 0.10981704294681549, 'val_acc': 0.9543545246124268, 'np_keras_maxdiff': 3.589943814441554e-06, 'seconds': 189.5}
+{'set': 'D', 'seed': 2, 'n_vars': 68, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 83, 'best_epoch': 68, 'val_loss': 0.12921591103076935, 'val_acc': 0.9502652287483215, 'np_keras_maxdiff': 2.758954677550829e-06, 'seconds': 119.5}
+[E] F=33 train (68592, 10, 66) counts [21870, 5661, 11301, 10758, 10677, 8325] val (9048, 10, 66) (1s)
+{'set': 'E', 'seed': 0, 'n_vars': 33, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 74, 'best_epoch': 59, 'val_loss': 0.1604941487312317, 'val_acc': 0.9387710094451904, 'np_keras_maxdiff': 1.7970838717129567e-06, 'seconds': 97.1}
+{'set': 'E', 'seed': 1, 'n_vars': 33, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 91, 'best_epoch': 76, 'val_loss': 0.11550066620111465, 'val_acc': 0.9517020583152771, 'np_keras_maxdiff': 2.019926499619018e-06, 'seconds': 116.6}
+{'set': 'E', 'seed': 2, 'n_vars': 33, 'noise_train': [0.0, 0.005, 0.01], 'epochs': 90, 'best_epoch': 75, 'val_loss': 0.11655368655920029, 'val_acc': 0.9532493352890015, 'np_keras_maxdiff': 3.333711999703448e-06, 'seconds': 116.9}
+usage: train.py [-h] [--seeds SEEDS [SEEDS ...]] [--epochs EPOCHS]
+                [--patience PATIENCE] [--drop [DROP ...]]
+                [--noise NOISE [NOISE ...]] [--suffix SUFFIX]
+                sets [sets ...]
+train.py: error: argument --suffix: expected one argument
+EXIT 1

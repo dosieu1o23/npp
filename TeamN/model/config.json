@@ -1,0 +1,70 @@
+{
+ "input": {
+  "variables": [
+   "ZINST1",
+   "ZINST101",
+   "ZINST104",
+   "ZINST15",
+   "ZINST30",
+   "ZINST36",
+   "ZINST39",
+   "ZINST4",
+   "ZINST41",
+   "ZINST43",
+   "ZINST44",
+   "ZINST47",
+   "ZINST49",
+   "ZINST55",
+   "ZINST56",
+   "ZINST58",
+   "ZINST59",
+   "ZINST63",
+   "ZINST66",
+   "BTV143",
+   "KBHON",
+   "KLAMPO112",
+   "KLAMPO309",
+   "KLAMPO312",
+   "KSARW",
+   "QPRZ",
+   "UCCWNR",
+   "USUBMA",
+   "WDEMI",
+   "WLETDNO",
+   "WRHDT"
+  ],
+  "window_sec": 10,
+  "change_lag_sec": 5,
+  "channels": "변수 31개 × [값, 값 − 5초 전 값] = 62채널",
+  "normalize": "(값 − norm_low) / norm_scale, train 데이터 최소·최대에 범위 10%씩 여유"
+ },
+ "model": {
+  "type": "1D-CNN",
+  "n_models": 3,
+  "ensemble": "같은 구조를 시드만 바꿔 학습한 모델들의 확률 평균",
+  "layers": [
+   "입력 (10, 62)",
+   "Conv1D 필터 32, 커널 3, relu → (8, 32)",
+   "Conv1D 필터 32, 커널 3, relu → (6, 32)",
+   "시간 방향 평균 → (32,)",
+   "Dense 20, relu → (20,)",
+   "Dense 6, softmax → 라벨 6개 확률"
+  ],
+  "params_per_model": 9874
+ },
+ "confirm_rule": {
+  "min_prob": 0.9,
+  "consecutive_sec": 15,
+  "rule": "같은 고장 라벨이 확률 ≥ 0.9로 15초 연속 1위면 확정, 이후 유지. 그 전에는 NORMAL"
+ },
+ "training": {
+  "source": "E-drop-n2w3, seeds [0, 1, 2]",
+  "noise_augment": [
+   0.0,
+   0.005,
+   0.01,
+   0.02
+  ],
+  "normal_class_weight_x": 3.0
+ }
+}
