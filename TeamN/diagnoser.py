@@ -13,6 +13,7 @@ AI사고진단 경진대회 제출 코드 (TeamN)
   model/model.npz   : 학습된 숫자 (정규화 기준 + CNN 3개의 가중치)
 
 TensorFlow 없이 numpy만 쓴다. 파일은 __init__에서 한 번만 읽는다.
+새 시나리오 진단: python diagnoser.py 시나리오.csv [초별결과.csv] → 첫 판정과 30초 간격 확률 요약
 """
 import json
 import os
@@ -146,3 +147,33 @@ class Diagnoser:
             self.streak_label, self.streak_sec = None, 0
         if self.streak_sec >= self.n_sec:
             self.decided = self.streak_label
+
+
+# ============================================================
+# 새 시나리오 진단: python diagnoser.py 시나리오.csv [초별결과.csv]
+# ============================================================
+if __name__ == '__main__':
+    import sys
+    import pandas as pd
+    if len(sys.argv) < 2:
+        sys.exit('사용: python diagnoser.py 시나리오.csv [초별결과.csv]')
+    d = Diagnoser(os.path.dirname(os.path.abspath(__file__)))
+    data = pd.read_csv(sys.argv[1])
+    data.columns = [str(c).strip() for c in data.columns]
+    missing = [v for v in d.variables() if v not in data.columns]
+    if missing:
+        sys.exit('CSV에 없는 변수: ' + ', '.join(missing))
+    rows, first = [], None
+    for t, rec in enumerate(data[d.variables()].to_dict('records')):
+        judged = d.step(rec)
+        p = d.probs()
+        if first is None and judged != 'NORMAL':
+            first = (t, judged)
+        rows.append({'time_s': t, **{f'P({k})': round(v, 4) for k, v in p.items()},
+                     'top': max(p, key=p.get), 'judgment': judged})
+    table = pd.DataFrame(rows)
+    print(f'{len(rows)}초 진단. 첫 판정: ' + (f'{first[0]}초 {first[1]}' if first else '없음 (끝까지 NORMAL)'))
+    print(table.iloc[::30].to_string(index=False))           # 30초 간격 요약
+    if len(sys.argv) > 2:                                    # 초별 전체 결과는 경로를 줄 때만 저장
+        table.to_csv(sys.argv[2], index=False, encoding='utf-8-sig')
+        print('초별 결과 저장:', sys.argv[2])

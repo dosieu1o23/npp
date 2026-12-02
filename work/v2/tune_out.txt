@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "/mnt/c/Users/박서희/Downloads/aop_local (1)/aop_local/work/tune.py", line 24, in <module>
-    probs = pickle.load(open(os.path.join(C.WORK, 'probs', f'{s}_s{seed}.pkl'), 'rb'))
-                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/mnt/c/Users/박서희/Downloads/aop_local (1)/aop_local/work/v2/probs/A-n2_s0.pkl'
