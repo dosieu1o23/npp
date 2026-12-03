@@ -1,0 +1,26 @@
+﻿그룹,변수,설명,대상 고장,탐지(개/전체),지연 중앙(s),지연 최대(s),현재보다 빠른 시나리오,30초 내 반응 비율,비고
+추가 권장,D_CHG_NET (= WCHGNO − WNETCH),,AXBD[LK],21/21,0.0,2.0,21.0,AXBD:1.00 LTDN:0.00 LTHX:0.00 POSRV:0.00 TCS:0.00,파생 변수. WCHGNO·WNETCH 두 개를 요청하고 진단기에서 계산. AXBD 증상 시작 라벨을 앞당겨야 효과가 남
+추가 권장,WCHGNO,,AXBD[LK],21/21,32.0,190.0,0.0,AXBD:0.48 LTDN:0.67 LTHX:0.56 POSRV:0.56 TCS:0.94,충전 유량. 파생 변수 재료
+추가 권장,WNETCH,,AXBD[LK],21/21,2.0,35.0,20.0,AXBD:0.95 LTDN:0.67 LTHX:0.56 POSRV:0.56 TCS:0.94,파생 변수 재료
+추가 권장,WNETLD,,LTHX[LK],17/18,0.0,4.0,10.0,AXBD:0.00 LTDN:0.00 LTHX:0.94 POSRV:0.50 TCS:0.12,약한 LTHX 탐지 앞당김
+추가 권장,ZINST38,,LTHX[LK],17/18,0.0,4.0,10.0,AXBD:0.00 LTDN:0.00 LTHX:0.94 POSRV:0.56 TCS:0.12,WNETLD와 짝(중복 센서 역할)
+추가 권장,PLETDB,,LTHX[LK],17/18,2.0,71.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.89 POSRV:0.25 TCS:0.00,LTHX 특이적 (30초 내 AXBD·LTDN 반응 0)
+추가 권장,BPV145,,LTHX[LK],17/18,2.0,72.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.89 POSRV:0.25 TCS:0.00,PLETDB와 짝
+선택 (확신도·노이즈 보강),HPORV,,POSRV[VO],16/16,0.0,0.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:1.00 TCS:0.25,강도 0.005까지 0초 탐지 (BPORV는 반올림으로 0.005가 0)
+선택 (확신도·노이즈 보강),WPORV,,POSRV[VO],16/16,0.0,0.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:1.00 TCS:0.25,HPORV와 짝
+선택 (확신도·노이즈 보강),BPORV,POWER OPERATED RELIEF VALVE (PV445)POSITION.,POSRV[VO],13/16,0.0,2.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.81 TCS:0.25,주입 대상 변수 (조교님 허용)
+선택 (확신도·노이즈 보강),CAUTRDC,,TCS[VC],16/16,0.0,1.0,2.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.38 TCS:1.00,16개 모두 0~1초
+선택 (확신도·노이즈 보강),XSEBAL,,TCS[VC],16/16,0.0,0.0,5.0,AXBD:0.24 LTDN:0.28 LTHX:0.28 POSRV:0.50 TCS:1.00,16개 모두 0초. 계산값이라 0 근처 흔들림 큼 → 노이즈 확인 필요
+선택 (확신도·노이즈 보강),BHTV,,TCS[VC],14/16,0.0,3.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.31 TCS:0.88,주입 대상 변수 (조교님 허용)
+선택 (확신도·노이즈 보강),QNET,,TCS[VC],13/16,1.0,6.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.31 TCS:0.81,0~6초
+선택 (확신도·노이즈 보강),WHPT,,TCS[VC],13/16,1.0,5.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.31 TCS:0.81,0~5초
+선택 (확신도·노이즈 보강),URHXUT,,LTDN[LK],18/18,0.0,1.0,0.0,AXBD:0.86 LTDN:1.00 LTHX:0.94 POSRV:0.50 TCS:1.00,0~1초. 현재 UCCWNR과 비슷한 수준 → 낮은 우선순위
+넣지 말 것,KPORVM,,(POSRV 사전 조작),,,,,,수동 전환 표시. 학습 데이터에서 항상 주입 5초 전 → 평가에서 전환 시점이 다르면 주입 전 오경보
+넣지 말 것,KSWO115,,(POSRV 사전 조작),,,,,,같은 이유
+넣지 말 것,KLAMPO110,,(POSRV 사전 조작),,,,,,같은 이유
+넣지 말 것,KSWO228,,(TCS 사전 조작),,,,,,같은 이유
+넣지 말 것,KLDM,,(TCS 사전 조작),,,,,,같은 이유
+넣지 말 것,KLAMPO250,,(TCS 사전 조작),,,,,,같은 이유
+넣지 말 것,KCNTOMS,SIMULATION TIME (one row = about 1 s),-,,,,,,시뮬레이터 시간 카운터
+넣지 말 것,FANGLE,,-,,,,,,공식 샘플(평가 형식)에 없음
+넣지 말 것,KFZRUN,,-,,,,,,공식 샘플(평가 형식)에 없음

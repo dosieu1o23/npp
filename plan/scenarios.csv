@@ -1,0 +1,140 @@
+﻿상태,우선순위,id,고장,강도(s),강도_실제값,초기조건,기록시작_지연(s),주입시각(s),수동전환,증상시작_지연(s),증상변수,트립(s),길이(행),split,목적·비고
+기존,,NORMAL_r01,NORMAL,,,startA,0,,,,,,600,train,v2 기준 정상 궤적(onset 기준)
+기존,,AXBD_s006_i086_r01,AXBD[LK],006,6.0,startA,0,85.2,,16.2,ZINST56,,387,test,
+기존,,LTDN_s002_i082_r01,LTDN[LK],002,2.0,startA,0,81.4,,0.8,UCCWNR,,382,train,
+기존,,LTHX_s020_i075_r01,LTHX[LK],020,20.0,startA,0,74.6,,0.8,BPV145,,375,train,
+기존,,POSRV_s0.3_i150_r01,POSRV[VO],0.3,0.3,startA,0,149.68,KSWO115 @ 145s (주입 -5s),0.9,KLAMPO112,166.6,183,train,
+기존,,TCS_s030_i136_r01,TCS[VC],030,0.609,startA,0,134.64,KSWO228 @ 131s (주입 -4s),0.8,CAUTRDC,,437,train,
+기존,,NORMAL_r02,NORMAL,,,startA,0,,,,,,600,val,"NORMAL_r01 대비 max(0.011,1%) 넘는 keep 변수 5개: KLAMPO254@4, KLAMPO256@4, KLAMPO298@4, KLAMPO271@242, KLAMPO261@385.6"
+기존,,AXBD_s010_i090_r02,AXBD[LK],010,10.0,startA,0,89.6,,17.0,ZINST56,,390,val,
+기존,,LTDN_s004_i131_r01,LTDN[LK],004,4.0,startA,0,130.6,,0.0,KBTV143,,431,train,
+기존,,LTHX_s050_i106_r01,LTHX[LK],050,50.0,startA,0,105.4,,0.0,BPV145,,406,val,
+기존,,POSRV_s0.1_i120_r01,POSRV[VO],0.1,0.1,startA,0,119.68,KSWO115 @ 115s (주입 -5s),0.7,KLAMPO112,299.2,315,test,
+기존,,TCS_s001_i098_r01,TCS[VC],001,0.8613,startA,0,97.62,KSWO228 @ 93s (주입 -5s),0.8,KSARW,,399,train,
+기존,,AXBD_s005_i171_r01,AXBD[LK],005,5.0,startA,0,170.4,,2.2,QPRZ,,471,train,
+기존,,LTDN_s050_i067_r01,LTDN[LK],050,50.0,startA,0,66.4,,0.8,UCCWNR,,367,val,
+기존,,LTHX_s020_i143_r02,LTHX[LK],020,20.0,startA,0,142.4,,0.0,BPV145,,443,train,
+기존,,POSRV_s1_i079_r01,POSRV[VO],1,1.0,startA,0,78.67,KSWO115 @ 74s (주입 -5s),0.5,KLAMPO111,82.2,98,train,
+기존,,TCS_s007_i095_r01,TCS[VC],007,0.8091,startA,0,94.62,KSWO228 @ 90s (주입 -5s),0.8,CAUTRDC,,396,test,
+기존,,AXBD_s003_i101_r02,AXBD[LK],003,3.0,startA,0,100.4,,19.0,BTV143,,401,val,
+기존,,LTDN_s010_i060_r01,LTDN[LK],010,10.0,startA,0,59.4,,0.8,UCCWNR,,360,train,
+기존,,LTHX_s070_i162_r01,LTHX[LK],070,70.0,startA,0,161.4,,0.2,BPV145,,462,train,
+기존,,POSRV_s0.05_i166_r01,POSRV[VO],0.05,0.05,startA,0,165.63,KSWO115 @ 161s (주입 -5s),0.2,KLAMPO112,,466,val,
+기존,,TCS_s040_i149_r01,TCS[VC],040,0.522,startA,0,148.68,KSWO228 @ 144s (주입 -5s),0.9,CAUTRDC,,450,val,
+기존,,AXBD_s003_i124_r01,AXBD[LK],003,3.0,startA,0,123.4,,27.2,QPRZ,,424,val,
+기존,,LTDN_s003_i166_r02,LTDN[LK],003,3.0,startA,0,165.4,,0.4,BTV143,,465,val,
+기존,,LTHX_s003_i119_r02,LTHX[LK],003,3.0,startA,0,118.4,,0.0,WDEMI,,419,val,
+기존,,POSRV_s0.02_i146_r01,POSRV[VO],0.02,0.02,startA,0,145.68,KSWO115 @ 141s (주입 -5s),0.9,KLAMPO112,,447,train,
+기존,,TCS_s020_i069_r01,TCS[VC],020,0.696,startA,0,68.64,KSWO228 @ 64s (주입 -5s),0.6,CAUTRDC,,370,test,
+기존,,AXBD_s100_i128_r01,AXBD[LK],100,100.0,startA,0,127.4,,2.2,ZINST56,,428,train,
+기존,,LTDN_s001_i106_r01,LTDN[LK],001,1.0,startA,0,105.4,,0.0,UCCWNR,,406,train,
+기존,,LTHX_s085_i166_r01,LTHX[LK],085,85.0,startA,0,165.2,,0.4,BPV145,,467,train,
+기존,,POSRV_s0.07_i078_r01,POSRV[VO],0.07,0.07,startA,0,77.67,KSWO115 @ 73s (주입 -5s),0.5,KLAMPO112,,379,train,
+기존,,TCS_s003_i114_r01,TCS[VC],003,0.8439,startA,0,113.67,KSWO228 @ 109s (주입 -5s),0.7,KSARW,,415,val,
+기존,,AXBD_s007_i157_r01,AXBD[LK],007,7.0,startA,0,156.6,,1.2,QPRZ,,456,train,
+기존,,LTDN_s003_i101_r01,LTDN[LK],003,3.0,startA,0,100.4,,0.0,UCCWNR,,401,val,
+기존,,LTHX_s015_i084_r01,LTHX[LK],015,15.0,startA,0,83.4,,0.0,BPV145,,384,val,
+기존,,POSRV_s0.5_i166_r01,POSRV[VO],0.5,0.5,startA,0,165.63,KSWO115 @ 161s (주입 -5s),1.0,KLAMPO112,173.8,190,train,
+기존,,TCS_s010_i085_r01,TCS[VC],010,0.783,startA,0,84.68,KSWO228 @ 80s (주입 -5s),0.5,CAUTRDC,,385,val,
+기존,,AXBD_s030_i067_r01,AXBD[LK],030,30.0,startA,0,66.4,,5.8,ZINST56,,367,val,
+기존,,LTDN_s100_i140_r01,LTDN[LK],100,100.0,startA,0,139.4,,0.2,BTV143,,440,train,
+기존,,LTHX_s040_i127_r01,LTHX[LK],040,40.0,startA,0,126.4,,0.0,BPV145,,427,train,
+기존,,POSRV_s0.2_i128_r01,POSRV[VO],0.2,0.2,startA,0,127.62,KSWO115 @ 123s (주입 -5s),1.0,KLAMPO112,157.8,174,val,
+기존,,TCS_s090_i093_r01,TCS[VC],090,0.087,startA,0,92.61,KSWO228 @ 88s (주입 -5s),0.6,CAUTRDC,185.6,202,train,
+기존,,AXBD_s050_i173_r01,AXBD[LK],050,50.0,startA,0,172.4,,0.4,QPRZ,,473,train,
+기존,,LTDN_s020_i113_r01,LTDN[LK],020,20.0,startA,0,112.4,,0.0,UCCWNR,,413,train,
+기존,,LTHX_s003_i142_r01,LTHX[LK],003,3.0,startA,0,141.4,,0.2,UNRHXUT,,442,val,
+기존,,POSRV_s0.03_i093_r01,POSRV[VO],0.03,0.03,startA,0,92.61,KSWO115 @ 88s (주입 -5s),0.6,KLAMPO112,,394,train,
+기존,,TCS_s003_i083_r02,TCS[VC],003,0.8439,startA,0,82.68,KSWO228 @ 78s (주입 -5s),0.7,KSARW,,384,val,
+기존,,AXBD_s020_i071_r02,AXBD[LK],020,20.0,startA,0,70.4,,7.8,ZINST56,,371,train,
+기존,,LTDN_s008_i096_r01,LTDN[LK],008,8.0,startA,0,95.4,,0.0,UCCWNR,,396,test,
+기존,,LTHX_s006_i178_r01,LTHX[LK],006,6.0,startA,0,177.4,,0.2,PLETDB,,478,train,
+기존,,POSRV_s0.015_i154_r01,POSRV[VO],0.015,0.015,startA,0,153.9,KSWO115 @ 149s (주입 -5s),0.9,KLAMPO112,,454,val,
+기존,,TCS_s004_i127_r01,TCS[VC],004,0.8352,startA,0,126.61,KSWO228 @ 122s (주입 -5s),1.0,KSARW,,428,train,
+기존,,AXBD_s010_i110_r03,AXBD[LK],010,10.0,startA,0,109.4,,10.0,BTV143,,410,val,
+기존,,LTDN_s040_i157_r01,LTDN[LK],040,40.0,startA,0,156.4,,0.2,BTV143,,457,train,
+기존,,LTHX_s100_i171_r01,LTHX[LK],100,100.0,startA,0,170.4,,0.4,BPV145,,471,train,
+기존,,POSRV_s0.04_i082_r01,POSRV[VO],0.04,0.04,startA,0,81.67,KSWO115 @ 77s (주입 -5s),0.7,KLAMPO112,,383,test,
+기존,,TCS_s075_i174_r01,TCS[VC],075,0.2175,startA,0,173.64,KSWO228 @ 169s (주입 -5s),1.0,CAUTRDC,,474,train,
+기존,,AXBD_s020_i129_r03,AXBD[LK],020,20.0,startA,0,128.4,,10.2,ZINST56,,429,train,
+기존,,LTDN_s020_i073_r02,LTDN[LK],020,20.0,startA,0,72.4,,0.8,UCCWNR,,373,train,
+기존,,LTHX_s010_i177_r01,LTHX[LK],010,10.0,startA,0,176.4,,0.4,KBTV143,,477,train,
+기존,,POSRV_s0.005_i122_r01,POSRV[VO],0.005,0.005,startA,0,121.69,KSWO115 @ 117s (주입 -5s),0.7,KLAMPO112,,423,train,목표값 변화가 기록 정밀도(0.01) 밑 → onset_obs_s 비움
+기존,,TCS_s060_i121_r01,TCS[VC],060,0.348,startA,0,120.65,KSWO228 @ 116s (주입 -5s),0.9,CAUTRDC,,422,train,
+기존,,AXBD_s020_i163_r01,AXBD[LK],020,20.0,startA,0,162.4,,1.4,QPRZ,,463,train,
+기존,,LTDN_s015_i064_r01,LTDN[LK],015,15.0,startA,0,63.4,,0.8,UCCWNR,,364,val,
+기존,,LTHX_s010_i147_r02,LTHX[LK],010,10.0,startA,0,146.4,,0.2,BPV145,,447,train,
+기존,,POSRV_s0.01_i179_r01,POSRV[VO],0.01,0.01,startA,0,178.89,KSWO115 @ 174s (주입 -5s),0.9,KLAMPO112,,479,train,
+기존,,TCS_s002_i071_r01,TCS[VC],002,0.8526,startA,0,69.85,KSWO228 @ 66s (주입 -4s),0.6,KSARW,,371,train,
+기존,,AXBD_s010_i158_r01,AXBD[LK],010,10.0,startA,0,156.6,,1.2,QPRZ,,457,val,
+기존,,LTDN_s006_i123_r01,LTDN[LK],006,6.0,startA,0,121.4,,0.0,KBTV143,,423,train,
+기존,,LTHX_s004_i100_r01,LTHX[LK],004,4.0,startA,0,99.4,,0.0,WDEMI,,400,train,
+기존,,POSRV_s0.15_i137_r01,POSRV[VO],0.15,0.15,startA,0,136.65,KSWO115 @ 132s (주입 -5s),0.8,KLAMPO112,206.8,223,train,
+기존,,TCS_s001_i137_r02,TCS[VC],001,0.8613,startA,0,136.65,KSWO228 @ 132s (주입 -5s),0.9,KSARW,,438,train,
+기존,,AXBD_s002_i079_r01,AXBD[LK],002,2.0,startA,0,78.4,,40.0,ZINST56,,379,train,
+기존,,LTDN_s030_i138_r01,LTDN[LK],030,30.0,startA,0,137.4,,0.0,KBTV143,,438,test,
+기존,,LTHX_s030_i069_r01,LTHX[LK],030,30.0,startA,0,68.4,,0.8,BPV145,,369,test,
+기존,,POSRV_s0.05_i066_r02,POSRV[VO],0.05,0.05,startA,0,64.88,KSWO115 @ 61s (주입 -4s),0.5,KLAMPO112,,366,val,
+기존,,TCS_s015_i162_r01,TCS[VC],015,0.7395,startA,0,160.81,KSWO228 @ 157s (주입 -4s),1.0,CAUTRDC,,462,train,
+기존,,AXBD_s012_i070_r01,AXBD[LK],012,12.0,startA,0,69.4,,14.8,ZINST56,,370,train,
+기존,,LTDN_s070_i111_r01,LTDN[LK],070,70.0,startA,0,110.6,,0.0,UCCWNR,,411,train,
+기존,,LTHX_s008_i107_r01,LTHX[LK],008,8.0,startA,0,105.4,,0.0,BPV145,,407,test,
+기존,,POSRV_s0.02_i110_r02,POSRV[VO],0.02,0.02,startA,0,109.66,KSWO115 @ 105s (주입 -5s),0.7,KLAMPO112,,411,train,
+기존,,TCS_s005_i112_r01,TCS[VC],005,0.8265,startA,0,111.66,KSWO228 @ 107s (주입 -5s),0.7,KSARW,,413,train,
+기존,,AXBD_s015_i130_r01,AXBD[LK],015,15.0,startA,0,129.4,,11.2,ZINST56,,430,test,
+기존,,LTDN_s085_i144_r01,LTDN[LK],085,85.0,startA,0,142.6,,0.0,KBTV143,,443,train,
+기존,,LTHX_s001_i093_r01,LTHX[LK],001,1.0,startA,0,92.4,,27.0,BTV143,,393,train,
+기존,,AXBD_s001_i152_r01,AXBD[LK],001,1.0,startA,0,150.4,,1.2,QPRZ,,452,train,
+기존,,LTDN_s010_i173_r02,LTDN[LK],010,10.0,startA,0,172.4,,0.4,BTV143,,473,train,
+기존,,LTHX_s002_i078_r01,LTHX[LK],002,2.0,startA,0,77.4,,0.8,UNRHXUT,,378,train,
+기존,,AXBD_s070_i141_r01,AXBD[LK],070,70.0,startA,0,140.4,,2.2,ZINST56,,442,train,
+기존,,AXBD_s008_i176_r01,AXBD[LK],008,8.0,startA,0,175.4,,3.4,QPRZ,,475,train,
+기존,,AXBD_s004_i117_r01,AXBD[LK],004,4.0,startA,0,116.4,,32.2,QPRZ,,417,train,
+추가예정,1,NORMAL_ic1_r01,NORMAL,,,ic1,0,,,,,,600,train,ic1 정상 운전. 현재 모델이 331초 TCS 오경보를 낸 조건
+추가예정,1,NORMAL_ic1_r02,NORMAL,,,ic1,120,,,,,,600,val,ic1을 120초 돌린 뒤 기록 시작
+추가예정,1,NORMAL_icX_r01,NORMAL,,,(100% 출력 IC 확인 후),0,,,,,,600,test,CNS IC 목록에서 100% 출력 IC마다 1개. 확인 전까지 자리만 둠
+추가예정,1,NORMAL_startA_PORVman_r01,NORMAL,,,startA,0,,KSWO115 @ 60s,,,,600,train,고장 없이 PORV 수동 전환만. 전환 자체를 고장으로 보지 않게
+추가예정,1,NORMAL_startA_TBNman_r01,NORMAL,,,startA,0,,KSWO228 @ 60s,,,,600,train,고장 없이 터빈 부하 제어 수동 전환만
+추가예정,1,NORMAL_startA_d120_r01,NORMAL,,,startA,120,,,,,,600,train,startA를 120초 돌린 뒤 기록 시작 (정착 중 다른 위치에서 출발)
+추가예정,1,NORMAL_startA_d300_r01,NORMAL,,,startA,300,,,,,,600,train,startA를 300초 돌린 뒤 기록 시작 (정착 중 다른 위치에서 출발)
+추가예정,1,NORMAL_startA_d600_r01,NORMAL,,,startA,600,,,,,,600,val,startA를 600초 돌린 뒤 기록 시작 (정착 중 다른 위치에서 출발)
+추가예정,1,NORMAL_startA_d900_r01,NORMAL,,,startA,900,,,,,,600,test,startA를 900초 돌린 뒤 기록 시작 (정착 중 다른 위치에서 출발)
+추가예정,2,AXBD_s002_i067_ic1,AXBD[LK],002,,ic1,0,67,,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,AXBD_s005_i098_ic1,AXBD[LK],005,,ic1,0,98,,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,AXBD_s015_i131_ic1,AXBD[LK],015,,ic1,0,131,,,,,주입+300,val,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,AXBD_s050_i164_ic1,AXBD[LK],050,,ic1,0,164,,,,,주입+300,test,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,LTDN_s002_i076_ic1,LTDN[LK],002,,ic1,0,76,,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,LTDN_s005_i112_ic1,LTDN[LK],005,,ic1,0,112,,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,LTDN_s015_i143_ic1,LTDN[LK],015,,ic1,0,143,,,,,주입+300,val,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,LTDN_s050_i176_ic1,LTDN[LK],050,,ic1,0,176,,,,,주입+300,test,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,LTHX_s002_i084_ic1,LTHX[LK],002,,ic1,0,84,,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,LTHX_s005_i121_ic1,LTHX[LK],005,,ic1,0,121,,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,LTHX_s015_i152_ic1,LTHX[LK],015,,ic1,0,152,,,,,주입+300,val,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,LTHX_s050_i063_ic1,LTHX[LK],050,,ic1,0,63,,,,,주입+300,test,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,POSRV_s0.01_i093_ic1,POSRV[VO],0.01,,ic1,0,93,KSWO115 @ 주입-5s,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,POSRV_s0.03_i126_ic1,POSRV[VO],0.03,,ic1,0,126,KSWO115 @ 주입-5s,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,POSRV_s0.1_i159_ic1,POSRV[VO],0.1,,ic1,0,159,KSWO115 @ 주입-5s,,,,주입+300,val,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,POSRV_s0.5_i071_ic1,POSRV[VO],0.5,,ic1,0,71,KSWO115 @ 주입-5s,,,,주입+300,test,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,TCS_s002_i104_ic1,TCS[VC],002,,ic1,0,104,KSWO228 @ 주입-5s,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,TCS_s005_i137_ic1,TCS[VC],005,,ic1,0,137,KSWO228 @ 주입-5s,,,,주입+300,train,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,TCS_s020_i168_ic1,TCS[VC],020,,ic1,0,168,KSWO228 @ 주입-5s,,,,주입+300,val,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,2,TCS_s060_i088_ic1,TCS[VC],060,,ic1,0,88,KSWO228 @ 주입-5s,,,,주입+300,test,초기조건 ic1에서 같은 고장. 약한 강도 위주
+추가예정,3,POSRV_s0.02_i150_sw0s,POSRV[VO],0.02,,startA,0,150,KSWO115 @ 0s,,,,주입+300,train,수동 전환을 주입 5초 전이 아닌 다른 시점에
+추가예정,3,POSRV_s0.1_i100_sw30s,POSRV[VO],0.1,,startA,0,100,KSWO115 @ 30s,,,,주입+300,train,수동 전환을 주입 5초 전이 아닌 다른 시점에
+추가예정,3,POSRV_s0.5_i170_swm60s,POSRV[VO],0.5,,startA,0,170,KSWO115 @ 주입-60s,,,,주입+300,val,수동 전환을 주입 5초 전이 아닌 다른 시점에
+추가예정,3,TCS_s003_i150_sw0s,TCS[VC],003,,startA,0,150,KSWO228 @ 0s,,,,주입+300,train,수동 전환을 주입 5초 전이 아닌 다른 시점에
+추가예정,3,TCS_s010_i100_sw30s,TCS[VC],010,,startA,0,100,KSWO228 @ 30s,,,,주입+300,train,수동 전환을 주입 5초 전이 아닌 다른 시점에
+추가예정,3,TCS_s040_i170_swm60s,TCS[VC],040,,startA,0,170,KSWO228 @ 주입-60s,,,,주입+300,val,수동 전환을 주입 5초 전이 아닌 다른 시점에
+추가예정,4,AXBD_s001_i072_r02,AXBD[LK],001,,startA,0,72,,,,,주입+300,train,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,AXBD_s002_i118_r02,AXBD[LK],002,,startA,0,118,,,,,주입+300,val,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,AXBD_s004_i161_r02,AXBD[LK],004,,startA,0,161,,,,,주입+300,train,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,LTDN_s001_i065_r02,LTDN[LK],001,,startA,0,65,,,,,주입+300,train,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,LTDN_s002_i097_r02,LTDN[LK],002,,startA,0,97,,,,,주입+300,val,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,LTDN_s004_i139_r02,LTDN[LK],004,,startA,0,139,,,,,주입+300,train,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,LTDN_s005_i177_r02,LTDN[LK],005,,startA,0,177,,,,,주입+300,test,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,LTHX_s001_i083_r02,LTHX[LK],001,,startA,0,83,,,,,주입+300,train,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,LTHX_s002_i126_r02,LTHX[LK],002,,startA,0,126,,,,,주입+300,val,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,POSRV_s0.005_i108_r02,POSRV[VO],0.005,,startA,0,108,KSWO115 @ 주입-5s,,,,주입+300,train,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,POSRV_s0.01_i154_r02,POSRV[VO],0.01,,startA,0,154,KSWO115 @ 주입-5s,,,,주입+300,val,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,TCS_s001_i091_r02,TCS[VC],001,,startA,0,91,KSWO228 @ 주입-5s,,,,주입+300,train,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
+추가예정,4,TCS_s002_i145_r02,TCS[VC],002,,startA,0,145,KSWO228 @ 주입-5s,,,,주입+300,val,약한 강도 반복 (탐지 지연·미탐지가 생기는 구간)
