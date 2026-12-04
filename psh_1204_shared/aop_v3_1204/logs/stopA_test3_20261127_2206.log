@@ -1,0 +1,102 @@
+RtScheduler 2343074 killed...
+DCSReadComm 2343082 killed...
+DCSSendComm 2343076 killed...
+bihs_main 2343075 killed...
+ParamLog 2343080 killed...
+AlarmList 2343073 killed...
+HSIL 2343079 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  327743
+ removed segment:  360448
+ removed segment:  360450
+ removed segment:  360451
+ removed segment:  360452
+ removed segment:  360453
+ removed segment:  327742
+ removed segment:  360449
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  360454
+ removed segment:  360455
+ removed segment:  360456
+ removed segment:  360457
+ removed segment:  360458
+ removed segment:  360459
+ removed segment:  360460
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  360463
+ removed segment:  360464
+ removed segment:  360465
+ removed segment:  360466
+ removed segment:  360467
+ removed segment:  360468
+ removed segment:  360470
+ removed segment:  360461

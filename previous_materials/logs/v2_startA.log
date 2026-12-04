@@ -1,0 +1,4823 @@
+
+### 2026-11-30T14:12:12 NORMAL_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: DCSSendComm... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T14:22:44 AXBD_s006_i086_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: HSIL... 
+Loading: AlarmList... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T14:29:43 LTDN_s002_i082_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T14:36:38 LTHX_s020_i075_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: AlarmList... 
+Loading: ParamLogger... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T14:43:25 POSRV_s0.3_i150_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T14:46:59 TCS_s030_i136_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T15:36:31 NORMAL_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T15:47:05 AXBD_s010_i090_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T15:54:07 LTDN_s004_i131_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T16:01:51 LTHX_s050_i106_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: ParamLogger... 
+Loading: RtScheduler... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T16:09:09 POSRV_s0.1_i120_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T16:14:55 TCS_s001_i098_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T16:22:06 AXBD_s005_i171_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T16:30:29 LTDN_s050_i067_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T16:37:09 LTHX_s020_i143_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: HSIL... 
+Loading: AlarmList... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T16:45:05 POSRV_s1_i079_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T16:47:13 TCS_s007_i095_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T16:54:20 AXBD_s003_i101_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T17:01:34 LTDN_s010_i060_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T17:08:06 LTHX_s070_i162_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T17:16:21 POSRV_s0.05_i166_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T17:24:38 TCS_s040_i149_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T17:32:40 AXBD_s003_i124_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: ParamLogger... 
+Loading: RtScheduler... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T17:40:16 LTDN_s003_i166_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T17:48:35 LTHX_s003_i119_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T17:56:07 POSRV_s0.02_i146_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T18:04:05 TCS_s020_i069_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T18:10:46 AXBD_s100_i128_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T18:18:27 LTDN_s001_i106_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T18:25:46 LTHX_s085_i166_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T18:34:05 POSRV_s0.07_i078_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T18:40:56 TCS_s003_i114_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T18:48:22 AXBD_s007_i157_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: ParamLogger... 
+Loading: RtScheduler... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T18:56:31 LTDN_s003_i101_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T19:03:44 LTHX_s015_i084_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: HSIL... 
+Loading: AlarmList... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T19:10:41 POSRV_s0.5_i166_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T19:14:21 TCS_s010_i085_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T19:21:18 AXBD_s030_i067_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T19:27:57 LTDN_s100_i140_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T19:35:50 LTHX_s040_i127_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T19:43:30 POSRV_s0.2_i128_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T19:46:54 TCS_s090_i093_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T19:50:46 AXBD_s050_i173_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T19:59:11 LTDN_s020_i113_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T20:06:37 LTHX_s003_i142_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T20:14:32 POSRV_s0.03_i093_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T20:21:37 TCS_s003_i083_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T20:28:32 AXBD_s020_i071_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T20:35:16 LTDN_s008_i096_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T20:42:24 LTHX_s006_i178_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T20:50:55 POSRV_s0.015_i154_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T20:59:01 TCS_s004_i127_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: HSIL... 
+Loading: AlarmList... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T21:06:40 AXBD_s010_i110_r03
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T21:14:02 LTDN_s040_i157_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: DCSSendComm... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T21:22:12 LTHX_s100_i171_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T21:30:36 POSRV_s0.04_i082_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T21:37:30 TCS_s075_i174_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T21:45:56 AXBD_s020_i129_r03
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T21:53:37 LTDN_s020_i073_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T22:00:23 LTHX_s010_i177_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T22:08:53 POSRV_s0.005_i122_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T22:16:27 TCS_s060_i121_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T22:24:00 AXBD_s020_i163_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T22:32:16 LTDN_s015_i064_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T22:38:52 LTHX_s010_i147_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T22:46:52 POSRV_s0.01_i179_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T22:55:23 TCS_s002_i071_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T23:02:06 AXBD_s010_i158_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T23:10:17 LTDN_s006_i123_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T23:17:53 LTHX_s004_i100_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T23:25:06 POSRV_s0.15_i137_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-11-30T23:29:19 TCS_s001_i137_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T23:37:09 AXBD_s002_i079_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-11-30T23:44:00 LTDN_s030_i138_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T00:01:00 LTHX_s030_i069_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T00:07:41 POSRV_s0.05_i066_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T00:14:19 TCS_s015_i162_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-12-01T00:22:34 AXBD_s012_i070_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: ParamLogger... 
+Loading: RtScheduler... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T00:29:16 LTDN_s070_i111_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T00:36:40 LTHX_s008_i107_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-12-01T00:44:00 POSRV_s0.02_i110_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-12-01T00:51:23 TCS_s005_i112_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T00:58:47 AXBD_s015_i130_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T01:06:30 LTDN_s085_i144_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T01:14:26 LTHX_s001_i093_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T01:21:32 AXBD_s001_i152_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T01:29:38 LTDN_s010_i173_r02
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T01:38:03 LTHX_s002_i078_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSReadComm... 
+Loading: DCSSendComm... 
+.....
+
+### 2026-12-01T01:44:54 AXBD_s070_i141_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T01:52:49 AXBD_s008_i176_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....
+
+### 2026-12-01T02:01:16 AXBD_s004_i117_r01
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10476
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 576
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ RtScheduler.ini  = RtScheduler     0
+ RtScheduler.ini  = ParamLogger     0	
+ RtScheduler.ini  = AlarmList	5
+ RtScheduler.ini  = HSIL           	0
+ RtScheduler.ini  = DCSSendComm    	5
+ RtScheduler.ini  = DCSReadComm    	0
+*** db_loader started....
+*** db_loader: fopen for db.txt finished....
+*** db_loader: reading started....
+
+
+*** END OF DB_LOADING....
+Start ...  set_db_value_point
+ Finished ...  set_db_value_point
+ Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Loading: RtScheduler... 
+Loading: ParamLogger... 
+Loading: AlarmList... 
+Loading: HSIL... 
+Loading: DCSSendComm... 
+Loading: DCSReadComm... 
+.....

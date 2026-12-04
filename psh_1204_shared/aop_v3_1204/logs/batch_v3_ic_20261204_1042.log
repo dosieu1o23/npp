@@ -1,0 +1,34 @@
+[2026-12-04 10:42:14] 배치 시작: 계획 2개 중 남은 2개 (dry=True) 로그 logs/batch_v3_ic_20261204_1042.log
+[2026-12-04 10:42:14] === NORMAL_long900_r01_ic1 (NORMAL, NONE =, inject 0s, preop '') ===
+[2026-12-04 10:42:14]   (dry) UDP FREEZE
+[2026-12-04 10:42:14]   (dry) UDP IC ic_num=2 (loads snapshot1.snap)
+[2026-12-04 10:42:14]   (dry) UDP RUN
+[2026-12-04 10:42:14]   (dry) 종료: t=900s 또는 트립+15s
+[2026-12-04 10:42:14]   (dry) UDP FREEZE
+[2026-12-04 10:42:14] === NORMAL_r01_snap0 (NORMAL, NONE =, inject 0s, preop '') ===
+[2026-12-04 10:42:14]   (dry) UDP FREEZE
+[2026-12-04 10:42:14]   (dry) UDP IC ic_num=1 (loads snapshot0.snap)
+[2026-12-04 10:42:14]   (dry) UDP RUN
+[2026-12-04 10:42:14]   (dry) 종료: t=600s 또는 트립+15s
+[2026-12-04 10:42:14]   (dry) UDP FREEZE
+[2026-12-04 10:42:42] 배치 시작: 계획 2개 중 남은 2개 (dry=False) 로그 logs/batch_v3_ic_20261204_1042.log
+[2026-12-04 10:42:42] startA
+[2026-12-04 10:43:03] CNS 프로세스 7개
+[2026-12-04 10:43:03] === NORMAL_long900_r01_ic1 (NORMAL, NONE =, inject 0s, preop '') ===
+[2026-12-04 10:43:03]   UDP FREEZE
+[2026-12-04 10:43:05]   UDP IC ic_num=2 (loads snapshot1.snap)
+[2026-12-04 10:43:09]   UDP RUN
+[2026-12-04 10:58:10]   UDP FREEZE
+[2026-12-04 10:58:13]   PARAMLOG.log → raw/NORMAL_long900_r01_ic1.log
+[2026-12-04 10:58:14]   QC: rows=897, bad_rows=0, gaps=0, dup=0, dur_s=900.0, trip_s=, inject_obs_s=, inject_obs_var=
+[2026-12-04 10:58:14] === NORMAL_r01_snap0 (NORMAL, NONE =, inject 0s, preop '') ===
+[2026-12-04 10:58:14]   UDP FREEZE
+[2026-12-04 10:58:16]   UDP IC ic_num=1 (loads snapshot0.snap)
+[2026-12-04 10:58:20]   UDP RUN
+[2026-12-04 11:00:08]   트립 감지: t≈107s
+[2026-12-04 11:00:23]   UDP FREEZE
+[2026-12-04 11:00:26]   PARAMLOG.log → raw/NORMAL_r01_snap0.log
+[2026-12-04 11:00:26]   QC: rows=122, bad_rows=0, gaps=0, dup=0, dur_s=121.6, trip_s=106.6, inject_obs_s=, inject_obs_var=
+[2026-12-04 11:00:26] stopA
+[2026-12-04 11:00:29] stopA 후 CNS 프로세스 0개
+[2026-12-04 11:00:29] 배치 끝: 성공 2, 실패 0

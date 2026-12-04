@@ -1,0 +1,23 @@
+[2026-11-27 23:49:02] 배치 시작: 계획 1개 중 남은 1개 (dry=False) 로그 logs/batch_20261127_2349.log
+[2026-11-27 23:49:02] startA
+[2026-11-27 23:49:23] CNS 프로세스 7개
+[2026-11-27 23:49:23] === POSRV_s0.1_i120_r01 (POSRV[VO], SET BPORV=0.1, inject 120s, preop 'KSWO115=1') ===
+[2026-11-27 23:49:23]   주의: 시작 전에 PARAMLOG.log 가 있어 raw/failed/straggler_before_POSRV_s0.1_i120_r01_234923.log 로 옮김
+[2026-11-27 23:49:23]   UDP FREEZE
+[2026-11-27 23:49:25]   UDP IC ic_num=2 (loads snapshot1.snap)
+[2026-11-27 23:49:28]   UDP SET KSWO115=1
+[2026-11-27 23:49:29]   UDP RUN
+[2026-11-27 23:51:29]   UDP SET BPORV=0.1
+[2026-11-27 23:52:28]   트립 감지: t≈177s
+[2026-11-27 23:52:43]   UDP FREEZE
+[2026-11-27 23:52:46]   PARAMLOG.log → raw/POSRV_s0.1_i120_r01.log
+[2026-11-27 23:52:46]   QC: rows=193, bad_rows=0, gaps=0, dup=0, dur_s=193.0, trip_s=176.8, inject_obs_s=118.6, inject_obs_var=BPORV
+[2026-11-27 23:52:46] === 확인: mv 후 PARAMLOG.log 재생성 ===
+[2026-11-27 23:52:46]   UDP FREEZE
+[2026-11-27 23:52:48]   UDP IC ic_num=2 (loads snapshot1.snap)
+[2026-11-27 23:52:51]   UDP RUN
+[2026-11-27 23:52:57]   UDP FREEZE
+[2026-11-27 23:53:00]   새 PARAMLOG.log 생성됨: 6행, 완전한 행 6, 첫 줄 '' → logs/recreate_check_20261127_2349.log
+[2026-11-27 23:53:00] stopA
+[2026-11-27 23:53:03] stopA 후 CNS 프로세스 0개
+[2026-11-27 23:53:03] 배치 끝: 성공 1, 실패 0

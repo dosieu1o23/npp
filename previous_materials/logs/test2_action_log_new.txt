@@ -1,0 +1,3 @@
+21:14:38	0 : 0 : 30				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+21:14:41	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+21:22:41	0 : 7 : 59				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE

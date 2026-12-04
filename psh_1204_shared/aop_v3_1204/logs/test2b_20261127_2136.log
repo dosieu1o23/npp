@@ -1,0 +1,20 @@
+[21:36:01] === 테스트 2b 시작 ===
+[21:36:01] ParameterLogGroupList.dat = log_vars_v1 (984개) 확인
+[21:36:01] startA
+[21:36:22] CNS 프로세스: 7개
+2338466       00:20 ParamLogger
+2338467       00:20 DCSReadComm
+2338468       00:20 DCSSendComm
+2338471       00:20 AlarmList
+2338472       00:20 bihs_main
+2338473       00:19 RtScheduler
+2338474       00:19 HSIL
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+[21:36:27] ic 2 Run 480초
+sent FREEZE -> 127.0.0.1:7002
+[21:44:30] stopA
+[21:44:33] stopA 후 CNS 프로세스: 0개
+[21:44:33] PARAMLOG.log → raw/TEST_normal_fresh-ic2_480s_r01.log
+[21:44:33] === 테스트 2b 끝 ===

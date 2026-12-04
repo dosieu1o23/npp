@@ -1,0 +1,23 @@
+[13:51:23] === IC 비교 시작: 구간 0(startA 직후) + ic 1 2, 구간마다 Run 60초 ===
+[13:51:23] ParameterLogGroupList.dat = log_vars_v1 (984개) 확인
+[13:51:23] startA
+[13:51:44] CNS 프로세스: 7개
+sent FREEZE -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+[13:51:46] 구간 0 (startA 직후, IC 없음) Run 60초
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=1 (loads snapshot0.snap) -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+[13:52:52] ic 1 (snapshot0.snap) Run 60초
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+[13:53:58] ic 2 (snapshot1.snap) Run 60초
+sent FREEZE -> 127.0.0.1:7002
+[13:55:01] stopA
+[13:55:04] stopA 후 CNS 프로세스: 0개
+[13:55:04] PARAMLOG.log → raw/TEST_ic_compare_20261130_1351.log
+984 vars, 179 rows, rows with wrong length: 0
+xargs: say: No such file or directory
+[13:55:04] 구간 순서: 0=startA 직후, 그다음 ic 1 2. 이 CSV를 로컬 work/로 옮겨 compare_ic.py로 비교
+[13:55:04] === IC 비교 끝: runs/TEST_ic_compare_20261130_1351.csv ===

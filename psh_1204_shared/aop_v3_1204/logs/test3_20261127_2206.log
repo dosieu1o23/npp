@@ -1,0 +1,77 @@
+[22:06:43] === 테스트 3 시작 ===
+[22:06:43] startA
+[22:07:05] CNS 프로세스: 7개
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[22:07:10] SEG A1 시작 (Freeze, IC 2 로드됨)
+sent SET KPORVM=1 -> 127.0.0.1:7002
+sent SET KLDM=1 -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+sent SET BPORV=0.05 -> 127.0.0.1:7002
+sent SET BHTV=0.80 -> 127.0.0.1:7002
+[22:07:21] A1 t≈10 SET BPORV/BHTV
+sent FREEZE -> 127.0.0.1:7002
+[22:08:24] SEG A1 끝
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[22:08:29] SEG A2 시작 (Freeze, IC 2 로드됨)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+sent SET KSWO228=1 -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+sent SET BPORV=0.05 -> 127.0.0.1:7002
+sent SET BHTV=0.80 -> 127.0.0.1:7002
+[22:08:40] A2 t≈10 SET BPORV/BHTV
+sent FREEZE -> 127.0.0.1:7002
+[22:09:43] SEG A2 끝
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[22:09:48] SEG A3 시작 (Freeze, IC 2 로드됨)
+sent MALF num=15 opt=5 delay=10 -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+sent FREEZE -> 127.0.0.1:7002
+[22:11:02] SEG A3 끝
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[22:11:07] SEG A4 시작 (Freeze, IC 2 로드됨)
+sent MALF num=57 opt=1 delay=5 -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+sent SET BHTV=0.80 -> 127.0.0.1:7002
+[22:11:18] A4 t≈10 SET BHTV
+sent FREEZE -> 127.0.0.1:7002
+[22:12:21] SEG A4 끝
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[22:12:26] SEG C 시작 (Freeze, IC 2 로드됨)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+sent SET KSWO228=1 -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+sent FREEZE -> 127.0.0.1:7002
+[22:20:30] SEG C 끝
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[22:20:35] SEG B 시작 (Freeze, IC 2 로드됨)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+sent SET KSWO228=1 -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+sent SET BHTV=0.783 -> 127.0.0.1:7002
+[22:21:37] B t≈60 SET BHTV=0.783 (s=10)
+sent FREEZE -> 127.0.0.1:7002
+[22:25:40] SEG B 끝
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[22:25:45] SEG D 시작 (Freeze, IC 2 로드됨)
+sent MALF num=38 opt=50 delay=90 -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+[22:25:46] D Run (malf 38 예상 발동 t≈89.8)
+sent FREEZE -> 127.0.0.1:7002
+[22:32:19] SEG D 끝
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[22:32:24] SEG E 시작 (Freeze, IC 2 로드됨)
+sent RUN -> 127.0.0.1:7002
+sent FREEZE -> 127.0.0.1:7002
+[22:34:57] SEG E 끝
+[22:34:57] stopA
+[22:35:00] stopA 후 CNS 프로세스: 0개
+[22:35:00] PARAMLOG.log → raw/TEST_test3_r01.log
+[22:35:00] === 테스트 3 끝 ===

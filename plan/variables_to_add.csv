@@ -1,26 +1,35 @@
-﻿그룹,변수,설명,대상 고장,탐지(개/전체),지연 중앙(s),지연 최대(s),현재보다 빠른 시나리오,30초 내 반응 비율,비고
-추가 권장,D_CHG_NET (= WCHGNO − WNETCH),,AXBD[LK],21/21,0.0,2.0,21.0,AXBD:1.00 LTDN:0.00 LTHX:0.00 POSRV:0.00 TCS:0.00,파생 변수. WCHGNO·WNETCH 두 개를 요청하고 진단기에서 계산. AXBD 증상 시작 라벨을 앞당겨야 효과가 남
-추가 권장,WCHGNO,,AXBD[LK],21/21,32.0,190.0,0.0,AXBD:0.48 LTDN:0.67 LTHX:0.56 POSRV:0.56 TCS:0.94,충전 유량. 파생 변수 재료
-추가 권장,WNETCH,,AXBD[LK],21/21,2.0,35.0,20.0,AXBD:0.95 LTDN:0.67 LTHX:0.56 POSRV:0.56 TCS:0.94,파생 변수 재료
-추가 권장,WNETLD,,LTHX[LK],17/18,0.0,4.0,10.0,AXBD:0.00 LTDN:0.00 LTHX:0.94 POSRV:0.50 TCS:0.12,약한 LTHX 탐지 앞당김
-추가 권장,ZINST38,,LTHX[LK],17/18,0.0,4.0,10.0,AXBD:0.00 LTDN:0.00 LTHX:0.94 POSRV:0.56 TCS:0.12,WNETLD와 짝(중복 센서 역할)
-추가 권장,PLETDB,,LTHX[LK],17/18,2.0,71.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.89 POSRV:0.25 TCS:0.00,LTHX 특이적 (30초 내 AXBD·LTDN 반응 0)
-추가 권장,BPV145,,LTHX[LK],17/18,2.0,72.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.89 POSRV:0.25 TCS:0.00,PLETDB와 짝
-선택 (확신도·노이즈 보강),HPORV,,POSRV[VO],16/16,0.0,0.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:1.00 TCS:0.25,강도 0.005까지 0초 탐지 (BPORV는 반올림으로 0.005가 0)
-선택 (확신도·노이즈 보강),WPORV,,POSRV[VO],16/16,0.0,0.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:1.00 TCS:0.25,HPORV와 짝
-선택 (확신도·노이즈 보강),BPORV,POWER OPERATED RELIEF VALVE (PV445)POSITION.,POSRV[VO],13/16,0.0,2.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.81 TCS:0.25,주입 대상 변수 (조교님 허용)
-선택 (확신도·노이즈 보강),CAUTRDC,,TCS[VC],16/16,0.0,1.0,2.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.38 TCS:1.00,16개 모두 0~1초
-선택 (확신도·노이즈 보강),XSEBAL,,TCS[VC],16/16,0.0,0.0,5.0,AXBD:0.24 LTDN:0.28 LTHX:0.28 POSRV:0.50 TCS:1.00,16개 모두 0초. 계산값이라 0 근처 흔들림 큼 → 노이즈 확인 필요
-선택 (확신도·노이즈 보강),BHTV,,TCS[VC],14/16,0.0,3.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.31 TCS:0.88,주입 대상 변수 (조교님 허용)
-선택 (확신도·노이즈 보강),QNET,,TCS[VC],13/16,1.0,6.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.31 TCS:0.81,0~6초
-선택 (확신도·노이즈 보강),WHPT,,TCS[VC],13/16,1.0,5.0,0.0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.31 TCS:0.81,0~5초
-선택 (확신도·노이즈 보강),URHXUT,,LTDN[LK],18/18,0.0,1.0,0.0,AXBD:0.86 LTDN:1.00 LTHX:0.94 POSRV:0.50 TCS:1.00,0~1초. 현재 UCCWNR과 비슷한 수준 → 낮은 우선순위
-넣지 말 것,KPORVM,,(POSRV 사전 조작),,,,,,수동 전환 표시. 학습 데이터에서 항상 주입 5초 전 → 평가에서 전환 시점이 다르면 주입 전 오경보
-넣지 말 것,KSWO115,,(POSRV 사전 조작),,,,,,같은 이유
-넣지 말 것,KLAMPO110,,(POSRV 사전 조작),,,,,,같은 이유
-넣지 말 것,KSWO228,,(TCS 사전 조작),,,,,,같은 이유
-넣지 말 것,KLDM,,(TCS 사전 조작),,,,,,같은 이유
-넣지 말 것,KLAMPO250,,(TCS 사전 조작),,,,,,같은 이유
-넣지 말 것,KCNTOMS,SIMULATION TIME (one row = about 1 s),-,,,,,,시뮬레이터 시간 카운터
-넣지 말 것,FANGLE,,-,,,,,,공식 샘플(평가 형식)에 없음
-넣지 말 것,KFZRUN,,-,,,,,,공식 샘플(평가 형식)에 없음
+﻿그룹,변수,설명,팀 분류,대상 고장,탐지(개/전체),지연 중앙(s),지연 최대(s),현재보다 빠른 시나리오,30초 내 반응 비율,평가 데이터에 있음,비고
+1. 추가 권장 (계측 가능),ZINST38,LETDOWN FLOW,keep,LTHX[LK],17/18,0,4,10,AXBD:0.00 LTDN:0.00 LTHX:0.94 POSRV:0.56 TCS:0.12,O,유출 유량 지시계. 약한 LTHX 10개 시나리오에서 현재 모델보다 빨리 반응. 가장 효과 큼
+1. 추가 권장 (계측 가능),PLETDB,LETDOWN BACKPRESSURE,keep,LTHX[LK],17/18,2,71,0,AXBD:0.00 LTDN:0.00 LTHX:0.89 POSRV:0.25 TCS:0.00,O,LTHX 특이적 (30초 안에 AXBD·LTDN 반응 0). ZINST38과 함께 넣으면 센서 하나 고장에도 버팀
+1. 추가 권장 (계측 가능),BPV145,PV145 VALVE POSITION (0.0-1.0),keep,LTHX[LK],17/18,2,72,0,AXBD:0.00 LTDN:0.00 LTHX:0.89 POSRV:0.25 TCS:0.00,O,PLETDB를 제어하는 밸브. PLETDB와 짝
+1. 추가 권장 (계측 가능),CAUTRDC,CONTROL ROD SPEED (STEPS/MIN),keep,TCS[VC],16/16,0,1,2,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.38 TCS:1.00,O,16개 모두 0~1초 반응. TCS 확신도 보강
+1. 추가 권장 (계측 가능),QNET,TURBINE LOAD(W).,keep,TCS[VC],13/16,1,6,0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.31 TCS:0.81,O,0~6초. 현재 ZINST104(같은 계통)의 중복 센서 역할
+1. 추가 권장 (계측 가능),WHPT,HP TURBINE INLET FLOW (KG/SEC),keep,TCS[VC],13/16,1,5,0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.31 TCS:0.81,O,0~5초. QNET과 같은 역할이라 둘 중 하나만 넣어도 됨
+1. 추가 권장 (계측 가능),URHXUT,RHX OUTLET TEMPERATURE.,keep,LTDN[LK],18/18,0,1,0,AXBD:0.86 LTDN:1.00 LTHX:0.94 POSRV:0.50 TCS:1.00,O,0~1초지만 현재 UCCWNR과 비슷한 속도 → 낮은 우선순위. 노이즈 대비 중복 센서로만 의미
+2. 조교님 허용 · 팀 목록 제외 (고장 내부값),D_CHG_NET,WCHGNO − WNETCH (파생),malf/exclude (WNETCH 기반),AXBD[LK],21/21,0,2,21,AXBD:1.00 LTDN:0.00 LTHX:0.00 POSRV:0.00 TCS:0.00,O,AXBD 21개 모두 0~2초 반응. 계측 가능한 변수로는 AXBD를 현재보다 빨리 잡는 것이 없어서 이것이 AXBD 지연을 줄이는 유일한 후보. 다만 WNETCH 식에 누설량(WCHGNO×s%)이 그대로 들어 있어 사실상 정답을 읽는 것. WCHGNO·WNETCH 두 개를 요청해 진단기에서 계산
+2. 조교님 허용 · 팀 목록 제외 (고장 내부값),WNETCH,NET CHARGING FLOW TO RCS (KG/SEC),malf/exclude,AXBD[LK],21/21,2,35,20,AXBD:0.95 LTDN:0.67 LTHX:0.56 POSRV:0.56 TCS:0.94,O,"팀 사유: 순 충전유량 = WCHGNO + .. - WCHGNO*KMALFU(38)% (cvcsyd_norlsd.f:743). #38 누설을 바로 보여 주는 내부 수지값, 실제 계측기 없음 [팀 결정]. D_CHG_NET 재료"
+2. 조교님 허용 · 팀 목록 제외 (고장 내부값),WCHGNO,NORMAL CHARGING FLOW.,keep,AXBD[LK],21/21,32,190,0,AXBD:0.48 LTDN:0.67 LTHX:0.56 POSRV:0.56 TCS:0.94,O,keep 변수지만 혼자서는 32초(중앙)로 느림. D_CHG_NET 재료로만 의미
+2. 조교님 허용 · 팀 목록 제외 (고장 내부값),WNETLD,NET LETDOWN FLOW.,malf/exclude,LTHX[LK],17/18,0,4,10,AXBD:0.00 LTDN:0.00 LTHX:0.94 POSRV:0.50 TCS:0.12,O,팀 사유: 순 유출유량 = RWPLHX*(1-KMALFU(37)%) (cvcsyd_norlsd.f:379). #37 누설을 바로 보여 주는 내부값. ZINST38(계측)과 탐지 속도가 같아 ZINST38로 충분
+2. 조교님 허용 · 팀 목록 제외 (고장 내부값),HPORV,ENTHALPY OF PROV FLOW (J/KG),internal/exclude,POSRV[VO],16/16,0,0,0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:1.00 TCS:0.25,O,팀 사유: 엔탈피(J/kg): 직접 측정 불가. 강도 0.005까지 0초 탐지하지만 현재 KLAMPO112도 0초라 이득 없음
+2. 조교님 허용 · 팀 목록 제외 (고장 내부값),XSEBAL,SMABRE  BALANCE CHECK.,internal/exclude,TCS[VC],16/16,0,0,5,AXBD:0.24 LTDN:0.28 LTHX:0.28 POSRV:0.50 TCS:1.00,O,팀 사유: SMABRE 질량·에너지 수지 검사값. 0 근처에서 흔들려 다른 고장에도 반응(30초 내 AXBD 0.24 등) → 비권장
+3. 검토 (팀 목록 review),WPORV,PRZ PORV FLOW RATE TO PRT (KG/SEC),internal/review,POSRV[VO],16/16,0,0,0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:1.00 TCS:0.25,O,팀 사유: 가압기 방출 유량: 실제로는 유량계가 없고 음향 감시·PRT 온도/압력으로 간접 확인. 쓰면 POSRV 판별이 이 값에 크게 기댐
+3. 검토 (팀 목록 review),BPORV,POWER OPERATED RELIEF VALVE (PV445)POSITION.,inject_target/review,POSRV[VO],13/16,0,2,0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.81 TCS:0.25,O,"주입 대상 변수. 팀 사유: POSRV 주입 대상(PORV 개도). 실제로도 개도 지시는 측정 가능하지만, 평가에서 SET 값이 그대로 보이면 POSRV 가 이 한 변수로 판별됨. 강도 0.005는 기록 정밀도(0.01) 밑이라 0으로 보임"
+3. 검토 (팀 목록 review),BHTV,HP TURBIN CONTROL VALVE POSITION.,inject_target/review,TCS[VC],14/16,0,3,0,AXBD:0.00 LTDN:0.00 LTHX:0.00 POSRV:0.31 TCS:0.88,O,주입 대상 변수. 팀 사유: TCS 주입 대상(HP 터빈 제어밸브 개도). 측정 가능(ZINST104 와 같은 계열). 위와 같은 이유로 검토
+4. 넣지 말 것,KPORVM,"PORV CONTROL MODE(0:AUTOMATIC, 1:MANUAL)",preop/exclude,(POSRV 수동 전환),,,,,,O,"수동 전환 흔적. v3에서 전환 시점을 다양하게 해도, 평가의 전환 방법(GUI 버튼 등)이 공개되지 않아 어떤 변수가 언제 바뀔지 모름"
+4. 넣지 말 것,KSWO115,PORV AUTO/MANUAL,preop/exclude,(POSRV 수동 전환),,,,,,O,"수동 전환 흔적. v3에서 전환 시점을 다양하게 해도, 평가의 전환 방법(GUI 버튼 등)이 공개되지 않아 어떤 변수가 언제 바뀔지 모름"
+4. 넣지 말 것,KLJ13,PORV AUTO/MANUAL,preop/exclude,(POSRV 수동 전환),,,,,,O,"수동 전환 흔적. v3에서 전환 시점을 다양하게 해도, 평가의 전환 방법(GUI 버튼 등)이 공개되지 않아 어떤 변수가 언제 바뀔지 모름"
+4. 넣지 말 것,KLAMPO110,PORV MANUAL,preop/exclude,(POSRV 수동 전환),,,,,,O,"수동 전환 흔적. v3에서 전환 시점을 다양하게 해도, 평가의 전환 방법(GUI 버튼 등)이 공개되지 않아 어떤 변수가 언제 바뀔지 모름"
+4. 넣지 말 것,KLDM,LOAD CONTROL IN MANUAL.,preop/exclude,(TCS 수동 전환),,,,,,O,"수동 전환 흔적. v3에서 전환 시점을 다양하게 해도, 평가의 전환 방법(GUI 버튼 등)이 공개되지 않아 어떤 변수가 언제 바뀔지 모름"
+4. 넣지 말 것,KLJ38,MW ACTUAL AUTO/MANUAL,preop/exclude,(TCS 수동 전환),,,,,,O,"수동 전환 흔적. v3에서 전환 시점을 다양하게 해도, 평가의 전환 방법(GUI 버튼 등)이 공개되지 않아 어떤 변수가 언제 바뀔지 모름"
+4. 넣지 말 것,KLAMPO250,MW ACTUAL(GEN OUTPUT) MANUAL,preop/exclude,(TCS 수동 전환),,,,,,O,"수동 전환 흔적. v3에서 전환 시점을 다양하게 해도, 평가의 전환 방법(GUI 버튼 등)이 공개되지 않아 어떤 변수가 언제 바뀔지 모름"
+4. 넣지 말 것,KSWO228,,(기록 목록에 없음),(TCS 수동 전환),,,,,,O,"수동 전환 흔적. v3에서 전환 시점을 다양하게 해도, 평가의 전환 방법(GUI 버튼 등)이 공개되지 않아 어떤 변수가 언제 바뀔지 모름. 게다가 학습 데이터 기록 목록(984개)에 없음"
+4. 넣지 말 것,ZINST107,CONDENSER VACUUM,run_varying/exclude,-,,,,,,O,팀 사유: 복수기 압력·진공·비응축가스: 같은 조건에서도 실행마다 값이 다름(테스트 2 vs 2b)
+4. 넣지 말 것,PCOND,CONDENSER PRESS(PASCAL),run_varying/exclude,-,,,,,,O,팀 사유: 복수기 압력·진공·비응축가스: 같은 조건에서도 실행마다 값이 다름(테스트 2 vs 2b)
+4. 넣지 말 것,PVAC,VACCUM PRESSURE (MM HG),run_varying/exclude,-,,,,,,O,팀 사유: 복수기 압력·진공·비응축가스: 같은 조건에서도 실행마다 값이 다름(테스트 2 vs 2b)
+4. 넣지 말 것,PNCGAS,PRESSURE OF NON CONDENSABLE GASES (KG/SM2),run_varying/exclude,-,,,,,,O,팀 사유: 복수기 압력·진공·비응축가스: 같은 조건에서도 실행마다 값이 다름(테스트 2 vs 2b)
+4. 넣지 말 것,TCIRCD,TIME ELAPSED SINCE LATEST ROD STEP (S),run_varying/exclude,-,,,,,,O,팀 사유: 제어봉 스텝 타이머: 실행마다 위상이 다름
+4. 넣지 말 것,KLAMPO253,ALARM: CONTROL BANK D FULL ROD WITHDRAWL(220 STEPS),run_varying/exclude,-,,,,,,O,팀 사유: 깜빡이는 경보(BANK D FULL ROD WITHDRAWN): 실행마다 위상이 다름
+4. 넣지 말 것,KMALFU,STATUS OF INSTRUCTOR SET MALFUNCTIONS.,malf/exclude,-,,,,,,O,v2 91개 전부(고장 run 포함)에서 항상 0. 쓸모 없음
+4. 넣지 말 것,KCNTOMS,"SIMULATION TIME COUNTER, 1 SEC = 5 COUNT",status/exclude,-,,,,,,O,시뮬레이터 시간 카운터
+4. 넣지 말 것,KFZRUN,,status/exclude,-,,,,,,X,Run/Freeze 상태. 공식 샘플(평가 형식)에 없음
+4. 넣지 말 것,FANGLE,ANGLE OF DIFFERENCE FOR SYNCHROSCOPE,keep,-,,,,,,X,공식 샘플(평가 형식)에 없음
