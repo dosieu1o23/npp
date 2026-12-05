@@ -1,0 +1,131 @@
+﻿file,split,ver,label,reason
+AXBD_s001_i152_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s002_i079_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s003_i124_r01,val,v2,AXBD[LK],v2 분할 그대로
+AXBD_s003_i101_r02,val,v2,AXBD[LK],v2 분할 그대로
+AXBD_s004_i117_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s005_i171_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s006_i086_r01,test,v2,AXBD[LK],v2 분할 그대로
+AXBD_s007_i157_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s008_i176_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s010_i090_r02,val,v2,AXBD[LK],v2 분할 그대로
+AXBD_s010_i158_r01,val,v2,AXBD[LK],v2 분할 그대로
+AXBD_s010_i110_r03,val,v2,AXBD[LK],v2 분할 그대로
+AXBD_s012_i070_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s015_i130_r01,test,v2,AXBD[LK],v2 분할 그대로
+AXBD_s020_i071_r02,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s020_i163_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s020_i129_r03,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s030_i067_r01,val,v2,AXBD[LK],v2 분할 그대로
+AXBD_s050_i173_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s070_i141_r01,train,v2,AXBD[LK],v2 분할 그대로
+AXBD_s100_i128_r01,train,v2,AXBD[LK],v2 분할 그대로
+LTDN_s001_i106_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s002_i082_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s003_i101_r01,val,v2,LTDN[LK],v2 분할 그대로
+LTDN_s003_i166_r02,val,v2,LTDN[LK],v2 분할 그대로
+LTDN_s004_i131_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s006_i123_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s008_i096_r01,test,v2,LTDN[LK],v2 분할 그대로
+LTDN_s010_i060_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s010_i173_r02,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s015_i064_r01,val,v2,LTDN[LK],v2 분할 그대로
+LTDN_s020_i113_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s020_i073_r02,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s030_i138_r01,test,v2,LTDN[LK],v2 분할 그대로
+LTDN_s040_i157_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s050_i067_r01,val,v2,LTDN[LK],v2 분할 그대로
+LTDN_s070_i111_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s085_i144_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTDN_s100_i140_r01,train,v2,LTDN[LK],v2 분할 그대로
+LTHX_s001_i093_r01,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s002_i078_r01,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s003_i142_r01,val,v2,LTHX[LK],v2 분할 그대로
+LTHX_s003_i119_r02,val,v2,LTHX[LK],v2 분할 그대로
+LTHX_s004_i100_r01,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s006_i178_r01,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s008_i107_r01,test,v2,LTHX[LK],v2 분할 그대로
+LTHX_s010_i177_r01,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s010_i147_r02,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s015_i084_r01,val,v2,LTHX[LK],v2 분할 그대로
+LTHX_s020_i075_r01,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s020_i143_r02,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s030_i069_r01,test,v2,LTHX[LK],v2 분할 그대로
+LTHX_s040_i127_r01,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s050_i106_r01,val,v2,LTHX[LK],v2 분할 그대로
+LTHX_s070_i162_r01,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s085_i166_r01,train,v2,LTHX[LK],v2 분할 그대로
+LTHX_s100_i171_r01,train,v2,LTHX[LK],v2 분할 그대로
+NORMAL_r01,train,v2,NORMAL,v2 분할 그대로
+POSRV_s0.005_i122_r01,train,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.01_i179_r01,train,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.015_i154_r01,val,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.02_i146_r01,train,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.02_i110_r02,train,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.03_i093_r01,train,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.04_i082_r01,test,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.05_i166_r01,val,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.05_i066_r02,val,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.07_i078_r01,train,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.1_i120_r01,test,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.15_i137_r01,train,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.2_i128_r01,val,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.3_i150_r01,train,v2,POSRV[VO],v2 분할 그대로
+POSRV_s0.5_i166_r01,train,v2,POSRV[VO],v2 분할 그대로
+POSRV_s1_i079_r01,train,v2,POSRV[VO],v2 분할 그대로
+TCS_s001_i098_r01,train,v2,TCS[VC],v2 분할 그대로
+TCS_s001_i137_r02,train,v2,TCS[VC],v2 분할 그대로
+TCS_s002_i071_r01,train,v2,TCS[VC],v2 분할 그대로
+TCS_s003_i114_r01,val,v2,TCS[VC],v2 분할 그대로
+TCS_s003_i083_r02,val,v2,TCS[VC],v2 분할 그대로
+TCS_s004_i127_r01,train,v2,TCS[VC],v2 분할 그대로
+TCS_s005_i112_r01,train,v2,TCS[VC],v2 분할 그대로
+TCS_s007_i095_r01,test,v2,TCS[VC],v2 분할 그대로
+TCS_s010_i085_r01,val,v2,TCS[VC],v2 분할 그대로
+TCS_s015_i162_r01,train,v2,TCS[VC],v2 분할 그대로
+TCS_s020_i069_r01,test,v2,TCS[VC],v2 분할 그대로
+TCS_s030_i136_r01,train,v2,TCS[VC],v2 분할 그대로
+TCS_s040_i149_r01,val,v2,TCS[VC],v2 분할 그대로
+TCS_s060_i121_r01,train,v2,TCS[VC],v2 분할 그대로
+TCS_s075_i174_r01,train,v2,TCS[VC],v2 분할 그대로
+TCS_s090_i093_r01,train,v2,TCS[VC],v2 분할 그대로
+NORMAL_r02,val,v2,NORMAL,v2 분할 그대로
+NORMAL_long1500_r01,train,v3,NORMAL,startA 정상 1500초. 600초 뒤 상태를 학습(현재 모델은 약 1160초에 TCS 오경보)
+NORMAL_long1500_r01_o150,exclude,v3,NORMAL,NORMAL_long1500_r01(train)의 조각이라 학습 행과 겹침. long1500을 val로 옮길 때만 씀
+NORMAL_long1500_r01_o300,exclude,v3,NORMAL,NORMAL_long1500_r01(train)의 조각이라 학습 행과 겹침. long1500을 val로 옮길 때만 씀
+NORMAL_long1500_r01_o450,exclude,v3,NORMAL,NORMAL_long1500_r01(train)의 조각이라 학습 행과 겹침. long1500을 val로 옮길 때만 씀
+NORMAL_long1500_r01_o600,exclude,v3,NORMAL,NORMAL_long1500_r01(train)의 조각이라 학습 행과 겹침. long1500을 val로 옮길 때만 씀
+NORMAL_long1500_r01_o750,exclude,v3,NORMAL,NORMAL_long1500_r01(train)의 조각이라 학습 행과 겹침. long1500을 val로 옮길 때만 씀
+NORMAL_long1500_r01_o896,exclude,v3,NORMAL,NORMAL_long1500_r01(train)의 조각이라 학습 행과 겹침. long1500을 val로 옮길 때만 씀
+NORMAL_pPORV060_r01,train,v3,NORMAL,수동 전환만 있는 정상(60초 전환). 같은 상황의 150초 전환(v4)은 val
+NORMAL_pTBN060_r01,train,v3,NORMAL,수동 전환만 있는 정상(60초 전환). 같은 상황의 150초 전환(v4)은 val
+AXBD_s005_i097_r01_d300,train,v3,AXBD[LK],기록 시작이 늦은 고장(_d300). 늦은 상태에서의 고장을 학습
+LTDN_s003_i128_r01_d300,train,v3,LTDN[LK],기록 시작이 늦은 고장(_d300). 늦은 상태에서의 고장을 학습
+LTHX_s002_i110_r01_d300,val,v3,LTHX[LK],기록 시작이 늦은 고장(_d300). 현재 모델이 놓친 run이라 개선 여부를 잼
+POSRV_s0.03_i140_r01_d300,train,v3,POSRV[VO],기록 시작이 늦은 고장(_d300). 늦은 상태에서의 고장을 학습
+TCS_s005_i075_r01_d300,val,v3,TCS[VC],기록 시작이 늦은 고장(_d300). 현재 모델이 놓친 run이라 개선 여부를 잼
+POSRV_s0.02_i175_r03_p000,train,v3,POSRV[VO],고장과 수동 전환 간격이 다른 run(_p000·_p030·_p040)
+POSRV_s0.1_i090_r02_p030,train,v3,POSRV[VO],고장과 수동 전환 간격이 다른 run(_p000·_p030·_p040)
+POSRV_s0.5_i120_r02_p060,val,v3,POSRV[VO],주입 9초 뒤 트립하는 강한 POSRV. v2에서 빨리 트립하는 POSRV 3개는 모두 train이라 val에서 잰 적이 없음. 15초 확정 규칙으로는 못 잡는 경우를 드러냄
+TCS_s003_i150_r03_p000,val,v3,TCS[VC],Run 전에 수동 전환한 TCS. 같은 방식의 POSRV(p000)는 train
+TCS_s010_i110_r02_p030,train,v3,TCS[VC],고장과 수동 전환 간격이 다른 run(_p000·_p030·_p040)
+TCS_s040_i100_r02_p040,train,v3,TCS[VC],고장과 수동 전환 간격이 다른 run(_p000·_p030·_p040)
+AXBD_s001_i072_r02,train,v3,AXBD[LK],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+AXBD_s002_i140_r02,train,v3,AXBD[LK],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+AXBD_s004_i178_r02,train,v3,AXBD[LK],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+LTDN_s001_i168_r02,train,v3,LTDN[LK],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+LTDN_s002_i150_r02,train,v3,LTDN[LK],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+LTDN_s004_i066_r02,train,v3,LTDN[LK],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+LTDN_s005_i104_r01,train,v3,LTDN[LK],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+LTHX_s001_i159_r02,train,v3,LTHX[LK],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+LTHX_s002_i139_r02,train,v3,LTHX[LK],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+POSRV_s0.005_i061_r02,train,v3,POSRV[VO],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+POSRV_s0.01_i097_r02,train,v3,POSRV[VO],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+TCS_s001_i176_r03,train,v3,TCS[VC],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+TCS_s002_i150_r02,train,v3,TCS[VC],"약한 고장 보강(같은 강도, 다른 주입 시각)"
+NORMAL_long900_r01_ic1,extra,v3,NORMAL,snapshot1(UDP ic 2)에서 시작한 정상. 평가는 startA에서 시작하므로 학습·규칙 선택에서 빼고 다른 초기조건 오경보 점검에만 씀
+NORMAL_r01_snap0,exclude,v3,NORMAL,snapshot0은 공기 추출 펌프가 꺼진 채 저장된 상태라 복수기 진공을 잃고 106.6초에 트립. 정상 데이터 아님
+NORMAL_pPORV150_r01,val,v4,NORMAL,수동 전환만 있는 정상(150초 전환). 전환 직후 오경보 점검. 같은 상황의 60초 전환(v3)은 train
+NORMAL_pTBN150_r01,val,v4,NORMAL,수동 전환만 있는 정상(150초 전환). 전환 직후 오경보 점검. 같은 상황의 60초 전환(v3)은 train
+AXBD_s003_i163_r03,train,v4,AXBD[LK],약한 AXBD s003 보강. v2의 s003 두 개는 모두 val이라 train에 없었음
+AXBD_s006_i131_r02,val,v4,AXBD[LK],AXBD s006. v2의 s006은 test에만 있어서 val에서 잴 run이 필요

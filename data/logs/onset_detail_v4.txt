@@ -1,0 +1,4 @@
+AXBD_s003_i163_r03	strict(84개 변수): [(162.6, 'QPRZ'), (162.6, 'QPRZP'), (163.6, 'PLETDB'), (163.6, 'PPRZ'), (163.6, 'PPRZN'), (163.6, 'PPRZW'), (163.6, 'ZINST55'), (168.6, 'PHPTIN')]
+	noise1(20개): [(164.6, 'QPRZ'), (164.6, 'QPRZP'), (164.6, 'ZINST55'), (199.8, 'QPRZH'), (226.8, 'ZINST56')]
+AXBD_s006_i131_r02	strict(103개 변수): [(131.6, 'PPRZ'), (131.6, 'PPRZW'), (132.6, 'PPRZN'), (135.6, 'PLETIN'), (136.6, 'PLETDB'), (136.6, 'PSG1'), (136.6, 'PSG3'), (136.6, 'ZINST58')]
+	noise1(24개): [(149.6, 'QPRZ'), (149.6, 'QPRZP'), (149.6, 'ZINST55'), (152.6, 'QPRZH'), (162.6, 'ZINST56')]
