@@ -7,7 +7,10 @@ NE37001 "AI사고진단" 팀 프로젝트. CNS 시뮬레이터 데이터로 AOP 
 aop_local/
 ├── README.md                    이 파일
 ├── train.ipynb                  학습 전체 (위에서부터 셀 단위로 실행)
-├── Team5/                       제출 폴더 (5조)
+├── Team5_variables.txt          제출용 사용 변수 목록 (31개)
+├── Team5/                       제출 폴더 (5조), 압축본은 Team5.zip
+│   ├── README.md                1쪽 설명 (사용 변수, 전처리, 모델, 확정 규칙, 생산 데이터)
+│   ├── train.ipynb              루트 train.ipynb의 복사본
 │   ├── diagnoser.py             대회 제출 코드 + 새 시나리오 진단
 │   └── model/
 │       ├── model.npz            정규화 기준 + CNN 3개(시드 0·1·2)의 가중치
@@ -60,9 +63,12 @@ aop_local/
 - 제출 점검: `python kit/aop_contest_kit/contest.py check Team5`
 
 ## 제출할 때
-대회 제출 zip에는 `Team5/` 안에 다음도 넣는다.
-- `train.ipynb`
-- 1쪽 `README.md`: 사용 변수, 전처리, 모델, 확정 규칙, 생산 데이터
-- 발표 PDF
+`Team5/`가 곧 제출 폴더다: `diagnoser.py`, `model/`, `README.md`(1쪽: 사용 변수, 전처리, 모델, 확정 규칙, 생산 데이터), `train.ipynb`(루트 노트북의 복사본). 최종 제출(12/13) 때는 발표 PDF를 추가한다.
+사용 변수 목록은 `Team5_variables.txt`(한 줄에 하나, `variables()`와 같은 순서)로 따로 낸다.
 
-제출 파일은 `Team5.zip`이고, 압축 안 맨 위에 `Team5/` 폴더가 있다.
+제출 파일은 `Team5.zip`이고, 압축 안 맨 위에 `Team5/` 폴더가 있다. 다시 학습했거나 파일을 바꿨으면 아래 순서로 다시 만든다.
+```bash
+cp train.ipynb Team5/
+rm -f Team5.zip && zip -r -X Team5.zip Team5 -x '*/__pycache__/*' '*.DS_Store'
+python kit/aop_contest_kit/contest.py check Team5
+```
