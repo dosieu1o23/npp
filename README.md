@@ -7,7 +7,7 @@ NE37001 "AI사고진단" 팀 프로젝트. CNS 시뮬레이터 데이터로 AOP 
 aop_local/
 ├── README.md                    이 파일
 ├── train.ipynb                  학습 전체 (위에서부터 셀 단위로 실행)
-├── TeamN/                       제출 폴더 (조 번호가 정해지면 이름 변경)
+├── Team5/                       제출 폴더 (5조)
 │   ├── diagnoser.py             대회 제출 코드 + 새 시나리오 진단
 │   └── model/
 │       ├── model.npz            정규화 기준 + CNN 3개(시드 0·1·2)의 가중치
@@ -39,7 +39,7 @@ aop_local/
 셀 순서는 설정 → 데이터 확인 → 분할 → 정규화·윈도우 → 모델 구조 → 윈도우 길이 비교 → 학습 → 확정 규칙 선택 → test 평가 → 저장이다.
 - 결과(학습 로그, 그래프, 점수표)는 노트북 출력과 `outputs/`에서 확인한다.
 - 바꿀 만한 설정은 모두 1장 설정 셀에 있다: 창 길이 `W`, 노이즈 증강 `NOISE_TRAIN`, NORMAL 가중치 `NORMAL_WEIGHT`, 확정 규칙 `RULE_P`·`RULE_N`
-- 실행하면 `TeamN/model/`과 `outputs/`를 덮어쓴다.
+- 실행하면 `Team5/model/`과 `outputs/`를 덮어쓴다.
 
 ## 모델
 | 항목 | 내용 |
@@ -54,15 +54,15 @@ aop_local/
 - 대회 양식: `Diagnoser(folder)` → `variables()` / `reset()` / `step(x)` / `probs()`. TensorFlow 없이 numpy로 계산한다.
 - 새 시나리오 진단:
   ```bash
-  python TeamN/diagnoser.py 시나리오.csv              # 첫 판정 + 30초 간격 확률 요약
-  python TeamN/diagnoser.py 시나리오.csv 결과.csv     # 초별 확률·판정을 CSV로 저장
+  python Team5/diagnoser.py 시나리오.csv              # 첫 판정 + 30초 간격 확률 요약
+  python Team5/diagnoser.py 시나리오.csv 결과.csv     # 초별 확률·판정을 CSV로 저장
   ```
-- 제출 점검: `python kit/aop_contest_kit/contest.py check TeamN`
+- 제출 점검: `python kit/aop_contest_kit/contest.py check Team5`
 
 ## 제출할 때
-대회 제출 zip에는 `TeamN/` 안에 다음도 넣는다.
+대회 제출 zip에는 `Team5/` 안에 다음도 넣는다.
 - `train.ipynb`
 - 1쪽 `README.md`: 사용 변수, 전처리, 모델, 확정 규칙, 생산 데이터
 - 발표 PDF
 
-폴더 이름은 조 번호로 바꾼다.
+제출 파일은 `Team5.zip`이고, 압축 안 맨 위에 `Team5/` 폴더가 있다.
