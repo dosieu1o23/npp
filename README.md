@@ -38,13 +38,9 @@ aop_local/
 ```
 
 ## train.ipynb 실행
-1. 이 폴더를 Google Drive에 올리고 `train.ipynb`를 Colab에서 연다.
-2. 맨 위에 아래 셀을 추가해 노트북 폴더로 이동한다.
-   ```python
-   from google.colab import drive; drive.mount('/content/drive')
-   %cd /content/drive/MyDrive/aop_local
-   ```
-3. 위에서부터 차례로 실행한다(CPU 기준 약 30분).
+- 로컬: `.venv`(TensorFlow, scikit-learn 설치) 커널로 `train.ipynb`를 열고 위에서부터 차례로 실행한다. 첫 코드 셀(Drive 연결)은 로컬에서는 아무것도 하지 않는다.
+- Colab: 이 폴더를 Google Drive의 `MyDrive/aop_local`에 올리고 `train.ipynb`를 열어 위에서부터 실행한다. 첫 코드 셀이 Drive 연결과 폴더 이동을 한다.
+- 5-1 윈도우 비교와 9-1 속도 비교는 건너뛰어도 된다.
 
 셀 순서는 설정 → 데이터 확인 → 분할 → 정규화·윈도우 → 모델 구조 → 윈도우 길이 비교 → 학습 → 확정 규칙 선택 → test 평가 → 저장이다.
 - 실험마다 1장 설정 셀 맨 위의 `EXP`(이름)·`EXP_NOTE`(메모)를 바꾼다. 결과는 `outputs/<EXP>/`에 따로 저장되고 `outputs/experiments.csv`에 한 줄이 추가된다. 같은 이름이 이미 있으면 멈춘다(`OVERWRITE = True`면 덮어씀).
