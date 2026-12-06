@@ -1,0 +1,13 @@
+											Operator Action Logging Data							
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Sys. Time	Sim. Time	                	C/N	SourcePage                               		DestinationPage                           	Object
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+10:43:03	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+10:43:05	0 : 0 : 0				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+10:43:09	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+10:58:10	0 : 15 : 1				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE
+10:58:14	0 : 15 : 2				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+10:58:16	0 : 15 : 2				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 1
+10:58:20	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+11:00:23	0 : 2 : 2				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE

@@ -1,0 +1,26 @@
+[21:13:39] === 테스트 2 시작 ===
+[21:13:39] 현재 목록은 backup/...test_20261127 과 동일 (백업 있음)
+[21:13:39] ParameterLogGroupList.dat ← lists/log_vars_v1.dat (984개)
+[21:13:39] startA
+[21:14:00] CNS 프로세스: 7개
+2335120       00:20 bihs_main
+2335121       00:20 AlarmList
+2335122       00:20 ParamLogger
+2335123       00:20 DCSReadComm
+2335124       00:20 DCSSendComm
+2335127       00:20 HSIL
+2335129       00:20 RtScheduler
+sent FREEZE -> 127.0.0.1:7002
+sent IC ic_num=3 (loads snapshot2.snap) -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+[21:14:05] ic 3 Run 30초
+sent FREEZE -> 127.0.0.1:7002
+[21:14:38] ic 3 구간 로그 사본 저장 (3002줄)
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+sent RUN -> 127.0.0.1:7002
+[21:14:41] ic 2 Run 480초
+sent FREEZE -> 127.0.0.1:7002
+[21:22:44] stopA
+[21:22:47] stopA 후 CNS 프로세스: 0개
+[21:22:47] PARAMLOG.log → raw/TEST_normal_ic3-ic2_480s_r01.log
+[21:22:47] === 테스트 2 끝 ===

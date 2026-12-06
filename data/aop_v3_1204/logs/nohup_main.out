@@ -1,0 +1,860 @@
+[2026-11-28 11:59:51] 배치 시작: 계획 62개 중 남은 62개 (dry=False) 로그 logs/batch_20261128_1159.log
+[2026-11-28 11:59:51] startA
+[2026-11-28 12:00:12] CNS 프로세스 7개
+[2026-11-28 12:00:12] === LTDN_s002_i082_r01 (LTDN[LK], MALF 36=2, inject 82s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:00:12]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 12:00:14]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=2 delay=82 -> 127.0.0.1:7002
+[2026-11-28 12:00:18]   UDP MALF num=36 opt=2 delay=82
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 12:00:19]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:06:44]   UDP FREEZE
+[2026-11-28 12:06:47]   PARAMLOG.log → raw/LTDN_s002_i082_r01.log
+[2026-11-28 12:06:47]   QC: rows=383, bad_rows=0, gaps=0, dup=0, dur_s=383.6, trip_s=, inject_obs_s=81.4, inject_obs_var=URHXUT
+[2026-11-28 12:06:47] === AXBD_s006_i086_r01 (AXBD[LK], MALF 38=6, inject 86s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:06:47]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 12:06:49]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=6 delay=86 -> 127.0.0.1:7002
+[2026-11-28 12:06:53]   UDP MALF num=38 opt=6 delay=86
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 12:06:54]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:13:24]   UDP FREEZE
+[2026-11-28 12:13:27]   PARAMLOG.log → raw/AXBD_s006_i086_r01.log
+[2026-11-28 12:13:27]   QC: rows=386, bad_rows=0, gaps=0, dup=0, dur_s=386.6, trip_s=, inject_obs_s=124.4, inject_obs_var=ZINST39
+[2026-11-28 12:13:27] === LTDN_s004_i131_r01 (LTDN[LK], MALF 36=4, inject 131s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:13:27]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 12:13:29]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=4 delay=131 -> 127.0.0.1:7002
+[2026-11-28 12:13:33]   UDP MALF num=36 opt=4 delay=131
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 12:13:34]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:20:46]   UDP FREEZE
+[2026-11-28 12:20:49]   PARAMLOG.log → raw/LTDN_s004_i131_r01.log
+[2026-11-28 12:20:49]   QC: rows=431, bad_rows=0, gaps=0, dup=0, dur_s=431.8, trip_s=, inject_obs_s=130.6, inject_obs_var=URHXUT
+[2026-11-28 12:20:49] === TCS_s007_i095_r01 (TCS[VC], SET BHTV=0.8091, inject 95s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:20:49]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 12:20:51]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 12:20:54]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 12:20:55]   UDP RUN
+sent SET BHTV=0.8091 -> 127.0.0.1:7002
+[2026-11-28 12:22:30]   UDP SET BHTV=0.8091
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:27:32]   UDP FREEZE
+[2026-11-28 12:27:35]   PARAMLOG.log → raw/TCS_s007_i095_r01.log
+[2026-11-28 12:27:35]   QC: rows=396, bad_rows=0, gaps=0, dup=0, dur_s=396.6, trip_s=, inject_obs_s=95.4, inject_obs_var=BHTV
+[2026-11-28 12:27:35] === TCS_s040_i149_r01 (TCS[VC], SET BHTV=0.522, inject 149s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:27:35]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 12:27:37]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 12:27:40]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 12:27:41]   UDP RUN
+sent SET BHTV=0.522 -> 127.0.0.1:7002
+[2026-11-28 12:30:10]   UDP SET BHTV=0.522
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:35:11]   UDP FREEZE
+[2026-11-28 12:35:14]   PARAMLOG.log → raw/TCS_s040_i149_r01.log
+[2026-11-28 12:35:15]   QC: rows=448, bad_rows=0, gaps=0, dup=0, dur_s=449.0, trip_s=, inject_obs_s=148.6, inject_obs_var=BHTV
+[2026-11-28 12:35:15] === AXBD_s005_i171_r01 (AXBD[LK], MALF 38=5, inject 171s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:35:15]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 12:35:17]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=5 delay=171 -> 127.0.0.1:7002
+[2026-11-28 12:35:21]   UDP MALF num=38 opt=5 delay=171
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 12:35:22]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:43:15]   UDP FREEZE
+[2026-11-28 12:43:18]   PARAMLOG.log → raw/AXBD_s005_i171_r01.log
+[2026-11-28 12:43:18]   QC: rows=470, bad_rows=0, gaps=0, dup=0, dur_s=471.0, trip_s=, inject_obs_s=211.8, inject_obs_var=WCHGNO
+[2026-11-28 12:43:18] === LTHX_s020_i143_r02 (LTHX[LK], MALF 37=20, inject 143s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:43:18]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 12:43:20]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=20 delay=143 -> 127.0.0.1:7002
+[2026-11-28 12:43:24]   UDP MALF num=37 opt=20 delay=143
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 12:43:25]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:50:49]   UDP FREEZE
+[2026-11-28 12:50:52]   PARAMLOG.log → raw/LTHX_s020_i143_r02.log
+[2026-11-28 12:50:53]   QC: rows=442, bad_rows=0, gaps=0, dup=0, dur_s=443.0, trip_s=, inject_obs_s=142.6, inject_obs_var=UNRHXUT
+[2026-11-28 12:50:53] === AXBD_s003_i101_r02 (AXBD[LK], MALF 38=3, inject 101s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:50:53]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 12:50:55]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=3 delay=101 -> 127.0.0.1:7002
+[2026-11-28 12:50:59]   UDP MALF num=38 opt=3 delay=101
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 12:51:00]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:57:43]   UDP FREEZE
+[2026-11-28 12:57:46]   PARAMLOG.log → raw/AXBD_s003_i101_r02.log
+[2026-11-28 12:57:46]   QC: rows=401, bad_rows=0, gaps=0, dup=0, dur_s=401.8, trip_s=, inject_obs_s=137.6, inject_obs_var=ZINST39
+[2026-11-28 12:57:46] === LTHX_s070_i162_r01 (LTHX[LK], MALF 37=70, inject 162s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 12:57:46]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 12:57:48]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=70 delay=162 -> 127.0.0.1:7002
+[2026-11-28 12:57:52]   UDP MALF num=37 opt=70 delay=162
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 12:57:53]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:05:38]   UDP FREEZE
+[2026-11-28 13:05:41]   PARAMLOG.log → raw/LTHX_s070_i162_r01.log (+분할 조각 1개)
+[2026-11-28 13:05:42]   QC: rows=463, bad_rows=0, gaps=0, dup=0, dur_s=463.8, trip_s=, inject_obs_s=161.6, inject_obs_var=UNRHXUT
+[2026-11-28 13:05:42] === LTHX_s003_i119_r02 (LTHX[LK], MALF 37=3, inject 119s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:05:42]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 13:05:44]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=3 delay=119 -> 127.0.0.1:7002
+[2026-11-28 13:05:48]   UDP MALF num=37 opt=3 delay=119
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 13:05:49]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:12:51]   UDP FREEZE
+[2026-11-28 13:12:54]   PARAMLOG.log → raw/LTHX_s003_i119_r02.log
+[2026-11-28 13:12:54]   QC: rows=419, bad_rows=0, gaps=0, dup=0, dur_s=419.8, trip_s=, inject_obs_s=125.6, inject_obs_var=UNRHXUT
+[2026-11-28 13:12:54] === LTDN_s003_i166_r02 (LTDN[LK], MALF 36=3, inject 166s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:12:54]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 13:12:56]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=3 delay=166 -> 127.0.0.1:7002
+[2026-11-28 13:13:00]   UDP MALF num=36 opt=3 delay=166
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 13:13:01]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:20:47]   UDP FREEZE
+[2026-11-28 13:20:50]   PARAMLOG.log → raw/LTDN_s003_i166_r02.log
+[2026-11-28 13:20:51]   QC: rows=465, bad_rows=0, gaps=0, dup=0, dur_s=466.0, trip_s=, inject_obs_s=173.6, inject_obs_var=UCHGUT
+[2026-11-28 13:20:51] === TCS_s020_i069_r01 (TCS[VC], SET BHTV=0.696, inject 69s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:20:51]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 13:20:53]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 13:20:56]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 13:20:57]   UDP RUN
+sent SET BHTV=0.696 -> 127.0.0.1:7002
+[2026-11-28 13:22:06]   UDP SET BHTV=0.696
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:27:08]   UDP FREEZE
+[2026-11-28 13:27:11]   PARAMLOG.log → raw/TCS_s020_i069_r01.log
+[2026-11-28 13:27:11]   QC: rows=370, bad_rows=0, gaps=0, dup=0, dur_s=370.4, trip_s=, inject_obs_s=69.2, inject_obs_var=BHTV
+[2026-11-28 13:27:11] === LTDN_s001_i106_r01 (LTDN[LK], MALF 36=1, inject 106s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:27:11]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 13:27:13]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=1 delay=106 -> 127.0.0.1:7002
+[2026-11-28 13:27:17]   UDP MALF num=36 opt=1 delay=106
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 13:27:18]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:34:06]   UDP FREEZE
+[2026-11-28 13:34:09]   PARAMLOG.log → raw/LTDN_s001_i106_r01.log
+[2026-11-28 13:34:09]   QC: rows=407, bad_rows=0, gaps=0, dup=0, dur_s=407.4, trip_s=, inject_obs_s=105.4, inject_obs_var=URHXUT
+[2026-11-28 13:34:09] === LTHX_s085_i166_r01 (LTHX[LK], MALF 37=85, inject 166s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:34:09]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 13:34:11]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=85 delay=166 -> 127.0.0.1:7002
+[2026-11-28 13:34:15]   UDP MALF num=37 opt=85 delay=166
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 13:34:16]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:42:05]   UDP FREEZE
+[2026-11-28 13:42:08]   PARAMLOG.log → raw/LTHX_s085_i166_r01.log
+[2026-11-28 13:42:08]   QC: rows=466, bad_rows=0, gaps=0, dup=0, dur_s=466.8, trip_s=, inject_obs_s=165.6, inject_obs_var=UNRHXUT
+[2026-11-28 13:42:08] === LTHX_s015_i084_r01 (LTHX[LK], MALF 37=15, inject 84s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:42:08]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 13:42:10]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=15 delay=84 -> 127.0.0.1:7002
+[2026-11-28 13:42:14]   UDP MALF num=37 opt=15 delay=84
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 13:42:15]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:48:41]   UDP FREEZE
+[2026-11-28 13:48:44]   PARAMLOG.log → raw/LTHX_s015_i084_r01.log
+[2026-11-28 13:48:44]   QC: rows=385, bad_rows=0, gaps=0, dup=0, dur_s=385.6, trip_s=, inject_obs_s=83.4, inject_obs_var=UNRHXUT
+[2026-11-28 13:48:44] === LTHX_s040_i127_r01 (LTHX[LK], MALF 37=40, inject 127s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:48:44]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 13:48:46]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=40 delay=127 -> 127.0.0.1:7002
+[2026-11-28 13:48:50]   UDP MALF num=37 opt=40 delay=127
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 13:48:51]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:56:00]   UDP FREEZE
+[2026-11-28 13:56:03]   PARAMLOG.log → raw/LTHX_s040_i127_r01.log
+[2026-11-28 13:56:04]   QC: rows=428, bad_rows=0, gaps=0, dup=0, dur_s=428.4, trip_s=, inject_obs_s=126.4, inject_obs_var=UNRHXUT
+[2026-11-28 13:56:04] === AXBD_s007_i157_r01 (AXBD[LK], MALF 38=7, inject 157s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 13:56:04]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 13:56:06]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=7 delay=157 -> 127.0.0.1:7002
+[2026-11-28 13:56:10]   UDP MALF num=38 opt=7 delay=157
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 13:56:11]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:03:49]   UDP FREEZE
+[2026-11-28 14:03:52]   PARAMLOG.log → raw/AXBD_s007_i157_r01.log (+분할 조각 1개)
+[2026-11-28 14:03:52]   QC: rows=456, bad_rows=0, gaps=0, dup=0, dur_s=457.0, trip_s=, inject_obs_s=222.0, inject_obs_var=ZINST39
+[2026-11-28 14:03:52] === AXBD_s030_i067_r01 (AXBD[LK], MALF 38=30, inject 67s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:03:52]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 14:03:54]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=30 delay=67 -> 127.0.0.1:7002
+[2026-11-28 14:03:58]   UDP MALF num=38 opt=30 delay=67
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 14:03:59]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:10:09]   UDP FREEZE
+[2026-11-28 14:10:12]   PARAMLOG.log → raw/AXBD_s030_i067_r01.log
+[2026-11-28 14:10:12]   QC: rows=368, bad_rows=0, gaps=0, dup=0, dur_s=368.6, trip_s=, inject_obs_s=241.0, inject_obs_var=WCHGNO
+[2026-11-28 14:10:12] === LTDN_s008_i096_r01 (LTDN[LK], MALF 36=8, inject 96s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:10:12]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 14:10:14]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=8 delay=96 -> 127.0.0.1:7002
+[2026-11-28 14:10:18]   UDP MALF num=36 opt=8 delay=96
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 14:10:19]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:16:58]   UDP FREEZE
+[2026-11-28 14:17:01]   PARAMLOG.log → raw/LTDN_s008_i096_r01.log
+[2026-11-28 14:17:01]   QC: rows=396, bad_rows=0, gaps=0, dup=0, dur_s=396.6, trip_s=, inject_obs_s=95.4, inject_obs_var=URHXUT
+[2026-11-28 14:17:01] === LTDN_s040_i157_r01 (LTDN[LK], MALF 36=40, inject 157s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:17:01]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 14:17:03]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=40 delay=157 -> 127.0.0.1:7002
+[2026-11-28 14:17:07]   UDP MALF num=36 opt=40 delay=157
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 14:17:08]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:24:47]   UDP FREEZE
+[2026-11-28 14:24:50]   PARAMLOG.log → raw/LTDN_s040_i157_r01.log
+[2026-11-28 14:24:50]   QC: rows=457, bad_rows=0, gaps=0, dup=0, dur_s=457.8, trip_s=, inject_obs_s=156.6, inject_obs_var=URHXUT
+[2026-11-28 14:24:50] === LTHX_s006_i178_r01 (LTHX[LK], MALF 37=6, inject 178s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:24:50]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 14:24:52]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=6 delay=178 -> 127.0.0.1:7002
+[2026-11-28 14:24:56]   UDP MALF num=37 opt=6 delay=178
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 14:24:57]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:32:58]   UDP FREEZE
+[2026-11-28 14:33:01]   PARAMLOG.log → raw/LTHX_s006_i178_r01.log
+[2026-11-28 14:33:01]   QC: rows=477, bad_rows=0, gaps=0, dup=0, dur_s=478.0, trip_s=, inject_obs_s=177.8, inject_obs_var=UNRHXUT
+[2026-11-28 14:33:01] === AXBD_s010_i110_r03 (AXBD[LK], MALF 38=10, inject 110s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:33:01]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 14:33:03]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=10 delay=110 -> 127.0.0.1:7002
+[2026-11-28 14:33:07]   UDP MALF num=38 opt=10 delay=110
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 14:33:08]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:40:00]   UDP FREEZE
+[2026-11-28 14:40:03]   PARAMLOG.log → raw/AXBD_s010_i110_r03.log
+[2026-11-28 14:40:03]   QC: rows=410, bad_rows=0, gaps=0, dup=0, dur_s=410.8, trip_s=, inject_obs_s=149.6, inject_obs_var=WCHGNO
+[2026-11-28 14:40:03] === LTDN_s020_i073_r02 (LTDN[LK], MALF 36=20, inject 73s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:40:03]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 14:40:05]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=20 delay=73 -> 127.0.0.1:7002
+[2026-11-28 14:40:09]   UDP MALF num=36 opt=20 delay=73
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 14:40:10]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:46:25]   UDP FREEZE
+[2026-11-28 14:46:28]   PARAMLOG.log → raw/LTDN_s020_i073_r02.log
+[2026-11-28 14:46:28]   QC: rows=373, bad_rows=0, gaps=0, dup=0, dur_s=373.6, trip_s=, inject_obs_s=73.2, inject_obs_var=URHXUT
+[2026-11-28 14:46:28] === AXBD_s020_i129_r03 (AXBD[LK], MALF 38=20, inject 129s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:46:28]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 14:46:30]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=20 delay=129 -> 127.0.0.1:7002
+[2026-11-28 14:46:34]   UDP MALF num=38 opt=20 delay=129
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 14:46:35]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:53:46]   UDP FREEZE
+[2026-11-28 14:53:49]   PARAMLOG.log → raw/AXBD_s020_i129_r03.log
+[2026-11-28 14:53:49]   QC: rows=430, bad_rows=0, gaps=0, dup=0, dur_s=430.8, trip_s=, inject_obs_s=194.8, inject_obs_var=WCHGNO
+[2026-11-28 14:53:49] === LTHX_s010_i147_r02 (LTHX[LK], MALF 37=10, inject 147s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 14:53:49]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 14:53:51]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=10 delay=147 -> 127.0.0.1:7002
+[2026-11-28 14:53:55]   UDP MALF num=37 opt=10 delay=147
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 14:53:56]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:01:26]   UDP FREEZE
+[2026-11-28 15:01:29]   PARAMLOG.log → raw/LTHX_s010_i147_r02.log
+[2026-11-28 15:01:29]   QC: rows=448, bad_rows=0, gaps=0, dup=0, dur_s=448.6, trip_s=, inject_obs_s=146.6, inject_obs_var=UNRHXUT
+[2026-11-28 15:01:29] === POSRV_s0.07_i078_r01 (POSRV[VO], SET BPORV=0.07, inject 78s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:01:29]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:01:31]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 15:01:34]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:01:35]   UDP RUN
+sent SET BPORV=0.07 -> 127.0.0.1:7002
+[2026-11-28 15:02:53]   UDP SET BPORV=0.07
+[2026-11-28 15:07:29]   트립 감지: t≈352s
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:07:44]   UDP FREEZE
+[2026-11-28 15:07:47]   PARAMLOG.log → raw/POSRV_s0.07_i078_r01.log (+분할 조각 1개)
+[2026-11-28 15:07:47]   QC: rows=367, bad_rows=0, gaps=0, dup=0, dur_s=367.4, trip_s=352.4, inject_obs_s=77.2, inject_obs_var=BPORV
+[2026-11-28 15:07:47] === LTHX_s004_i100_r01 (LTHX[LK], MALF 37=4, inject 100s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:07:47]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:07:49]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=4 delay=100 -> 127.0.0.1:7002
+[2026-11-28 15:07:53]   UDP MALF num=37 opt=4 delay=100
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:07:54]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:14:36]   UDP FREEZE
+[2026-11-28 15:14:39]   PARAMLOG.log → raw/LTHX_s004_i100_r01.log
+[2026-11-28 15:14:39]   QC: rows=401, bad_rows=0, gaps=0, dup=0, dur_s=401.6, trip_s=, inject_obs_s=99.4, inject_obs_var=UNRHXUT
+[2026-11-28 15:14:39] === LTHX_s030_i069_r01 (LTHX[LK], MALF 37=30, inject 69s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:14:39]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:14:41]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=30 delay=69 -> 127.0.0.1:7002
+[2026-11-28 15:14:45]   UDP MALF num=37 opt=30 delay=69
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:14:46]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:20:57]   UDP FREEZE
+[2026-11-28 15:21:00]   PARAMLOG.log → raw/LTHX_s030_i069_r01.log
+[2026-11-28 15:21:00]   QC: rows=369, bad_rows=0, gaps=0, dup=0, dur_s=369.4, trip_s=, inject_obs_s=68.2, inject_obs_var=UNRHXUT
+[2026-11-28 15:21:00] === LTHX_s008_i107_r01 (LTHX[LK], MALF 37=8, inject 107s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:21:00]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:21:02]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=8 delay=107 -> 127.0.0.1:7002
+[2026-11-28 15:21:06]   UDP MALF num=37 opt=8 delay=107
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:21:07]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:27:57]   UDP FREEZE
+[2026-11-28 15:28:00]   PARAMLOG.log → raw/LTHX_s008_i107_r01.log
+[2026-11-28 15:28:00]   QC: rows=407, bad_rows=0, gaps=0, dup=0, dur_s=407.8, trip_s=, inject_obs_s=106.4, inject_obs_var=UNRHXUT
+[2026-11-28 15:28:00] === POSRV_s0.5_i166_r01 (POSRV[VO], SET BPORV=0.5, inject 166s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:28:00]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:28:02]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 15:28:05]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:28:06]   UDP RUN
+sent SET BPORV=0.5 -> 127.0.0.1:7002
+[2026-11-28 15:30:52]   UDP SET BPORV=0.5
+[2026-11-28 15:30:57]   트립 감지: t≈170s
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:31:12]   UDP FREEZE
+[2026-11-28 15:31:15]   PARAMLOG.log → raw/POSRV_s0.5_i166_r01.log
+[2026-11-28 15:31:15]   QC: rows=185, bad_rows=0, gaps=0, dup=0, dur_s=184.6, trip_s=169.6, inject_obs_s=165.6, inject_obs_var=BPORV
+[2026-11-28 15:31:15] === LTDN_s015_i064_r01 (LTDN[LK], MALF 36=15, inject 64s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:31:15]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:31:17]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=15 delay=64 -> 127.0.0.1:7002
+[2026-11-28 15:31:21]   UDP MALF num=36 opt=15 delay=64
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:31:22]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:37:27]   UDP FREEZE
+[2026-11-28 15:37:30]   PARAMLOG.log → raw/LTDN_s015_i064_r01.log
+[2026-11-28 15:37:30]   QC: rows=364, bad_rows=0, gaps=0, dup=0, dur_s=364.6, trip_s=, inject_obs_s=83.4, inject_obs_var=UCHGUT
+[2026-11-28 15:37:30] === POSRV_s0.2_i128_r01 (POSRV[VO], SET BPORV=0.2, inject 128s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:37:30]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:37:32]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 15:37:35]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:37:36]   UDP RUN
+sent SET BPORV=0.2 -> 127.0.0.1:7002
+[2026-11-28 15:39:44]   UDP SET BPORV=0.2
+[2026-11-28 15:39:55]   트립 감지: t≈139s
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:40:10]   UDP FREEZE
+[2026-11-28 15:40:13]   PARAMLOG.log → raw/POSRV_s0.2_i128_r01.log
+[2026-11-28 15:40:13]   QC: rows=154, bad_rows=0, gaps=0, dup=0, dur_s=153.8, trip_s=138.6, inject_obs_s=128.6, inject_obs_var=BPORV
+[2026-11-28 15:40:14] === POSRV_s0.03_i093_r01 (POSRV[VO], SET BPORV=0.03, inject 93s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:40:14]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:40:16]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 15:40:19]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:40:20]   UDP RUN
+sent SET BPORV=0.03 -> 127.0.0.1:7002
+[2026-11-28 15:41:53]   UDP SET BPORV=0.03
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:46:55]   UDP FREEZE
+[2026-11-28 15:46:58]   PARAMLOG.log → raw/POSRV_s0.03_i093_r01.log
+[2026-11-28 15:46:58]   QC: rows=394, bad_rows=0, gaps=0, dup=0, dur_s=394.4, trip_s=, inject_obs_s=92.4, inject_obs_var=BPORV
+[2026-11-28 15:46:58] === TCS_s003_i083_r02 (TCS[VC], SET BHTV=0.8439, inject 83s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:46:58]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:47:00]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 15:47:03]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:47:04]   UDP RUN
+sent SET BHTV=0.8439 -> 127.0.0.1:7002
+[2026-11-28 15:48:27]   UDP SET BHTV=0.8439
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:53:29]   UDP FREEZE
+[2026-11-28 15:53:32]   PARAMLOG.log → raw/TCS_s003_i083_r02.log
+[2026-11-28 15:53:32]   QC: rows=383, bad_rows=0, gaps=0, dup=0, dur_s=383.6, trip_s=, inject_obs_s=82.4, inject_obs_var=BHTV
+[2026-11-28 15:53:32] === AXBD_s002_i079_r01 (AXBD[LK], MALF 38=2, inject 79s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 15:53:32]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 15:53:34]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=2 delay=79 -> 127.0.0.1:7002
+[2026-11-28 15:53:38]   UDP MALF num=38 opt=2 delay=79
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 15:53:39]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:00:01]   UDP FREEZE
+[2026-11-28 16:00:04]   PARAMLOG.log → raw/AXBD_s002_i079_r01.log
+[2026-11-28 16:00:04]   QC: rows=379, bad_rows=0, gaps=0, dup=0, dur_s=379.6, trip_s=, inject_obs_s=113.4, inject_obs_var=ZINST39
+[2026-11-28 16:00:04] === LTDN_s006_i123_r01 (LTDN[LK], MALF 36=6, inject 123s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:00:04]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 16:00:06]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=6 delay=123 -> 127.0.0.1:7002
+[2026-11-28 16:00:10]   UDP MALF num=36 opt=6 delay=123
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 16:00:11]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:07:15]   UDP FREEZE
+[2026-11-28 16:07:18]   PARAMLOG.log → raw/LTDN_s006_i123_r01.log (+분할 조각 1개)
+[2026-11-28 16:07:19]   QC: rows=423, bad_rows=0, gaps=0, dup=0, dur_s=423.8, trip_s=, inject_obs_s=122.6, inject_obs_var=URHXUT
+[2026-11-28 16:07:19] === AXBD_s012_i070_r01 (AXBD[LK], MALF 38=12, inject 70s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:07:19]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 16:07:21]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=12 delay=70 -> 127.0.0.1:7002
+[2026-11-28 16:07:25]   UDP MALF num=38 opt=12 delay=70
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 16:07:26]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:13:37]   UDP FREEZE
+[2026-11-28 16:13:40]   PARAMLOG.log → raw/AXBD_s012_i070_r01.log
+[2026-11-28 16:13:40]   QC: rows=370, bad_rows=0, gaps=0, dup=0, dur_s=370.4, trip_s=, inject_obs_s=106.4, inject_obs_var=ZINST39
+[2026-11-28 16:13:40] === POSRV_s0.015_i154_r01 (POSRV[VO], SET BPORV=0.015, inject 154s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:13:40]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 16:13:42]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 16:13:45]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 16:13:46]   UDP RUN
+sent SET BPORV=0.015 -> 127.0.0.1:7002
+[2026-11-28 16:16:20]   UDP SET BPORV=0.015
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:21:22]   UDP FREEZE
+[2026-11-28 16:21:25]   PARAMLOG.log → raw/POSRV_s0.015_i154_r01.log
+[2026-11-28 16:21:25]   QC: rows=455, bad_rows=0, gaps=0, dup=0, dur_s=455.4, trip_s=, inject_obs_s=153.6, inject_obs_var=BPORV
+[2026-11-28 16:21:25] === POSRV_s0.04_i082_r01 (POSRV[VO], SET BPORV=0.04, inject 82s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:21:25]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 16:21:27]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 16:21:30]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 16:21:31]   UDP RUN
+sent SET BPORV=0.04 -> 127.0.0.1:7002
+[2026-11-28 16:22:53]   UDP SET BPORV=0.04
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:27:56]   UDP FREEZE
+[2026-11-28 16:27:59]   PARAMLOG.log → raw/POSRV_s0.04_i082_r01.log
+[2026-11-28 16:27:59]   QC: rows=383, bad_rows=0, gaps=0, dup=0, dur_s=383.6, trip_s=, inject_obs_s=81.4, inject_obs_var=BPORV
+[2026-11-28 16:27:59] === LTDN_s030_i138_r01 (LTDN[LK], MALF 36=30, inject 138s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:27:59]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 16:28:01]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=30 delay=138 -> 127.0.0.1:7002
+[2026-11-28 16:28:05]   UDP MALF num=36 opt=30 delay=138
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 16:28:06]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:35:27]   UDP FREEZE
+[2026-11-28 16:35:30]   PARAMLOG.log → raw/LTDN_s030_i138_r01.log
+[2026-11-28 16:35:30]   QC: rows=438, bad_rows=0, gaps=0, dup=0, dur_s=438.8, trip_s=, inject_obs_s=137.6, inject_obs_var=URHXUT
+[2026-11-28 16:35:30] === LTHX_s001_i093_r01 (LTHX[LK], MALF 37=1, inject 93s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:35:30]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 16:35:32]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=1 delay=93 -> 127.0.0.1:7002
+[2026-11-28 16:35:36]   UDP MALF num=37 opt=1 delay=93
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 16:35:37]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:42:11]   UDP FREEZE
+[2026-11-28 16:42:14]   PARAMLOG.log → raw/LTHX_s001_i093_r01.log
+[2026-11-28 16:42:14]   QC: rows=393, bad_rows=0, gaps=0, dup=0, dur_s=393.8, trip_s=, inject_obs_s=174.8, inject_obs_var=UNRHXUT
+[2026-11-28 16:42:14] === LTDN_s070_i111_r01 (LTDN[LK], MALF 36=70, inject 111s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:42:14]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 16:42:16]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=70 delay=111 -> 127.0.0.1:7002
+[2026-11-28 16:42:20]   UDP MALF num=36 opt=70 delay=111
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 16:42:21]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:49:13]   UDP FREEZE
+[2026-11-28 16:49:16]   PARAMLOG.log → raw/LTDN_s070_i111_r01.log
+[2026-11-28 16:49:16]   QC: rows=411, bad_rows=0, gaps=0, dup=0, dur_s=411.6, trip_s=, inject_obs_s=110.4, inject_obs_var=URHXUT
+[2026-11-28 16:49:16] === LTDN_s085_i144_r01 (LTDN[LK], MALF 36=85, inject 144s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:49:16]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 16:49:18]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=85 delay=144 -> 127.0.0.1:7002
+[2026-11-28 16:49:22]   UDP MALF num=36 opt=85 delay=144
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 16:49:23]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:56:49]   UDP FREEZE
+[2026-11-28 16:56:52]   PARAMLOG.log → raw/LTDN_s085_i144_r01.log
+[2026-11-28 16:56:52]   QC: rows=444, bad_rows=0, gaps=0, dup=0, dur_s=444.8, trip_s=, inject_obs_s=143.6, inject_obs_var=URHXUT
+[2026-11-28 16:56:52] === TCS_s004_i127_r01 (TCS[VC], SET BHTV=0.8352, inject 127s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 16:56:52]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 16:56:54]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 16:56:57]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 16:56:58]   UDP RUN
+sent SET BHTV=0.8352 -> 127.0.0.1:7002
+[2026-11-28 16:59:05]   UDP SET BHTV=0.8352
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:04:07]   UDP FREEZE
+[2026-11-28 17:04:10]   PARAMLOG.log → raw/TCS_s004_i127_r01.log
+[2026-11-28 17:04:10]   QC: rows=427, bad_rows=0, gaps=0, dup=0, dur_s=427.8, trip_s=, inject_obs_s=126.6, inject_obs_var=BHTV
+[2026-11-28 17:04:10] === TCS_s075_i174_r01 (TCS[VC], SET BHTV=0.2175, inject 174s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:04:10]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 17:04:12]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 17:04:15]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 17:04:16]   UDP RUN
+sent SET BHTV=0.2175 -> 127.0.0.1:7002
+[2026-11-28 17:07:10]   UDP SET BHTV=0.2175
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:12:12]   UDP FREEZE
+[2026-11-28 17:12:15]   PARAMLOG.log → raw/TCS_s075_i174_r01.log (+분할 조각 1개)
+[2026-11-28 17:12:15]   QC: rows=473, bad_rows=0, gaps=0, dup=0, dur_s=474.0, trip_s=, inject_obs_s=172.8, inject_obs_var=BHTV
+[2026-11-28 17:12:15] === AXBD_s015_i130_r01 (AXBD[LK], MALF 38=15, inject 130s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:12:15]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 17:12:17]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=15 delay=130 -> 127.0.0.1:7002
+[2026-11-28 17:12:21]   UDP MALF num=38 opt=15 delay=130
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 17:12:22]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:19:35]   UDP FREEZE
+[2026-11-28 17:19:38]   PARAMLOG.log → raw/AXBD_s015_i130_r01.log
+[2026-11-28 17:19:38]   QC: rows=431, bad_rows=0, gaps=0, dup=0, dur_s=431.8, trip_s=, inject_obs_s=171.8, inject_obs_var=WCHGNO
+[2026-11-28 17:19:38] === TCS_s060_i121_r01 (TCS[VC], SET BHTV=0.348, inject 121s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:19:38]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 17:19:40]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 17:19:43]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 17:19:44]   UDP RUN
+sent SET BHTV=0.348 -> 127.0.0.1:7002
+[2026-11-28 17:21:45]   UDP SET BHTV=0.348
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:26:47]   UDP FREEZE
+[2026-11-28 17:26:50]   PARAMLOG.log → raw/TCS_s060_i121_r01.log
+[2026-11-28 17:26:50]   QC: rows=422, bad_rows=0, gaps=0, dup=0, dur_s=422.2, trip_s=, inject_obs_s=120.4, inject_obs_var=BHTV
+[2026-11-28 17:26:50] === POSRV_s0.005_i122_r01 (POSRV[VO], SET BPORV=0.005, inject 122s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:26:50]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 17:26:52]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 17:26:55]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 17:26:56]   UDP RUN
+sent SET BPORV=0.005 -> 127.0.0.1:7002
+[2026-11-28 17:28:58]   UDP SET BPORV=0.005
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:34:01]   UDP FREEZE
+[2026-11-28 17:34:04]   PARAMLOG.log → raw/POSRV_s0.005_i122_r01.log
+[2026-11-28 17:34:04]   QC: rows=422, bad_rows=0, gaps=0, dup=0, dur_s=422.8, trip_s=, inject_obs_s=0.0, inject_obs_var=BPORV
+[2026-11-28 17:34:04] === POSRV_s0.01_i179_r01 (POSRV[VO], SET BPORV=0.01, inject 179s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:34:04]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 17:34:06]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 17:34:09]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 17:34:10]   UDP RUN
+sent SET BPORV=0.01 -> 127.0.0.1:7002
+[2026-11-28 17:37:09]   UDP SET BPORV=0.01
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:42:11]   UDP FREEZE
+[2026-11-28 17:42:14]   PARAMLOG.log → raw/POSRV_s0.01_i179_r01.log
+[2026-11-28 17:42:14]   QC: rows=479, bad_rows=0, gaps=0, dup=0, dur_s=480.0, trip_s=, inject_obs_s=178.8, inject_obs_var=BPORV
+[2026-11-28 17:42:14] === LTDN_s010_i173_r02 (LTDN[LK], MALF 36=10, inject 173s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:42:14]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 17:42:16]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=10 delay=173 -> 127.0.0.1:7002
+[2026-11-28 17:42:20]   UDP MALF num=36 opt=10 delay=173
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 17:42:21]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:50:16]   UDP FREEZE
+[2026-11-28 17:50:19]   PARAMLOG.log → raw/LTDN_s010_i173_r02.log
+[2026-11-28 17:50:19]   QC: rows=472, bad_rows=0, gaps=0, dup=0, dur_s=473.0, trip_s=, inject_obs_s=173.8, inject_obs_var=URHXUT
+[2026-11-28 17:50:19] === POSRV_s0.15_i137_r01 (POSRV[VO], SET BPORV=0.15, inject 137s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:50:19]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 17:50:21]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 17:50:24]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 17:50:25]   UDP RUN
+sent SET BPORV=0.15 -> 127.0.0.1:7002
+[2026-11-28 17:52:42]   UDP SET BPORV=0.15
+[2026-11-28 17:52:56]   트립 감지: t≈151s
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:53:11]   UDP FREEZE
+[2026-11-28 17:53:14]   PARAMLOG.log → raw/POSRV_s0.15_i137_r01.log
+[2026-11-28 17:53:14]   QC: rows=166, bad_rows=0, gaps=0, dup=0, dur_s=165.8, trip_s=150.8, inject_obs_s=137.6, inject_obs_var=BPORV
+[2026-11-28 17:53:14] === TCS_s002_i071_r01 (TCS[VC], SET BHTV=0.8526, inject 71s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:53:14]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 17:53:16]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 17:53:19]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 17:53:20]   UDP RUN
+sent SET BHTV=0.8526 -> 127.0.0.1:7002
+[2026-11-28 17:54:31]   UDP SET BHTV=0.8526
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:59:33]   UDP FREEZE
+[2026-11-28 17:59:36]   PARAMLOG.log → raw/TCS_s002_i071_r01.log
+[2026-11-28 17:59:36]   QC: rows=372, bad_rows=0, gaps=0, dup=0, dur_s=372.2, trip_s=, inject_obs_s=70.2, inject_obs_var=BHTV
+[2026-11-28 17:59:36] === AXBD_s001_i152_r01 (AXBD[LK], MALF 38=1, inject 152s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 17:59:36]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 17:59:38]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=1 delay=152 -> 127.0.0.1:7002
+[2026-11-28 17:59:42]   UDP MALF num=38 opt=1 delay=152
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 17:59:43]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:07:16]   UDP FREEZE
+[2026-11-28 18:07:19]   PARAMLOG.log → raw/AXBD_s001_i152_r01.log
+[2026-11-28 18:07:20]   QC: rows=452, bad_rows=0, gaps=0, dup=0, dur_s=452.2, trip_s=, inject_obs_s=195.8, inject_obs_var=ZINST39
+[2026-11-28 18:07:20] === POSRV_s0.05_i066_r02 (POSRV[VO], SET BPORV=0.05, inject 66s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:07:20]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 18:07:22]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 18:07:25]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 18:07:26]   UDP RUN
+sent SET BPORV=0.05 -> 127.0.0.1:7002
+[2026-11-28 18:08:32]   UDP SET BPORV=0.05
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:13:35]   UDP FREEZE
+[2026-11-28 18:13:38]   PARAMLOG.log → raw/POSRV_s0.05_i066_r02.log (+분할 조각 1개)
+[2026-11-28 18:13:38]   QC: rows=366, bad_rows=0, gaps=0, dup=0, dur_s=366.6, trip_s=, inject_obs_s=65.2, inject_obs_var=BPORV
+[2026-11-28 18:13:38] === AXBD_s070_i141_r01 (AXBD[LK], MALF 38=70, inject 141s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:13:38]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 18:13:40]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=70 delay=141 -> 127.0.0.1:7002
+[2026-11-28 18:13:44]   UDP MALF num=38 opt=70 delay=141
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 18:13:45]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:21:07]   UDP FREEZE
+[2026-11-28 18:21:10]   PARAMLOG.log → raw/AXBD_s070_i141_r01.log
+[2026-11-28 18:21:10]   QC: rows=441, bad_rows=0, gaps=0, dup=0, dur_s=441.8, trip_s=, inject_obs_s=172.8, inject_obs_var=WCHGNO
+[2026-11-28 18:21:10] === POSRV_s0.02_i110_r02 (POSRV[VO], SET BPORV=0.02, inject 110s, preop 'KSWO115=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:21:10]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 18:21:12]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-11-28 18:21:15]   UDP SET KSWO115=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 18:21:16]   UDP RUN
+sent SET BPORV=0.02 -> 127.0.0.1:7002
+[2026-11-28 18:23:06]   UDP SET BPORV=0.02
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:28:08]   UDP FREEZE
+[2026-11-28 18:28:11]   PARAMLOG.log → raw/POSRV_s0.02_i110_r02.log
+[2026-11-28 18:28:11]   QC: rows=411, bad_rows=0, gaps=0, dup=0, dur_s=411.6, trip_s=, inject_obs_s=110.4, inject_obs_var=BPORV
+[2026-11-28 18:28:11] === TCS_s001_i137_r02 (TCS[VC], SET BHTV=0.8613, inject 137s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:28:11]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 18:28:13]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 18:28:16]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 18:28:17]   UDP RUN
+sent SET BHTV=0.8613 -> 127.0.0.1:7002
+[2026-11-28 18:30:34]   UDP SET BHTV=0.8613
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:35:36]   UDP FREEZE
+[2026-11-28 18:35:39]   PARAMLOG.log → raw/TCS_s001_i137_r02.log
+[2026-11-28 18:35:39]   QC: rows=437, bad_rows=0, gaps=0, dup=0, dur_s=437.8, trip_s=, inject_obs_s=136.6, inject_obs_var=BHTV
+[2026-11-28 18:35:39] === TCS_s015_i162_r01 (TCS[VC], SET BHTV=0.7395, inject 162s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:35:39]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 18:35:41]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 18:35:44]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 18:35:45]   UDP RUN
+sent SET BHTV=0.7395 -> 127.0.0.1:7002
+[2026-11-28 18:38:28]   UDP SET BHTV=0.7395
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:43:29]   UDP FREEZE
+[2026-11-28 18:43:32]   PARAMLOG.log → raw/TCS_s015_i162_r01.log
+[2026-11-28 18:43:33]   QC: rows=461, bad_rows=0, gaps=0, dup=0, dur_s=462.0, trip_s=, inject_obs_s=160.8, inject_obs_var=BHTV
+[2026-11-28 18:43:33] === AXBD_s008_i176_r01 (AXBD[LK], MALF 38=8, inject 176s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:43:33]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 18:43:35]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=8 delay=176 -> 127.0.0.1:7002
+[2026-11-28 18:43:39]   UDP MALF num=38 opt=8 delay=176
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 18:43:40]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:51:37]   UDP FREEZE
+[2026-11-28 18:51:40]   PARAMLOG.log → raw/AXBD_s008_i176_r01.log
+[2026-11-28 18:51:40]   QC: rows=476, bad_rows=0, gaps=0, dup=0, dur_s=477.0, trip_s=, inject_obs_s=277.2, inject_obs_var=WCHGNO
+[2026-11-28 18:51:40] === LTHX_s002_i078_r01 (LTHX[LK], MALF 37=2, inject 78s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:51:40]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 18:51:42]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=2 delay=78 -> 127.0.0.1:7002
+[2026-11-28 18:51:46]   UDP MALF num=37 opt=2 delay=78
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 18:51:47]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:58:07]   UDP FREEZE
+[2026-11-28 18:58:10]   PARAMLOG.log → raw/LTHX_s002_i078_r01.log
+[2026-11-28 18:58:11]   QC: rows=379, bad_rows=0, gaps=0, dup=0, dur_s=379.4, trip_s=, inject_obs_s=78.2, inject_obs_var=UNRHXUT
+[2026-11-28 18:58:11] === AXBD_s004_i117_r01 (AXBD[LK], MALF 38=4, inject 117s, preop '') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 18:58:11]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 18:58:13]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=4 delay=117 -> 127.0.0.1:7002
+[2026-11-28 18:58:17]   UDP MALF num=38 opt=4 delay=117
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 18:58:18]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 19:05:17]   UDP FREEZE
+[2026-11-28 19:05:20]   PARAMLOG.log → raw/AXBD_s004_i117_r01.log
+[2026-11-28 19:05:20]   QC: rows=418, bad_rows=0, gaps=0, dup=0, dur_s=418.4, trip_s=, inject_obs_s=157.6, inject_obs_var=ZINST39
+[2026-11-28 19:05:20] === TCS_s005_i112_r01 (TCS[VC], SET BHTV=0.8265, inject 112s, preop 'KSWO228=1') ===
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 19:05:20]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-11-28 19:05:22]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-11-28 19:05:25]   UDP SET KSWO228=1
+sent RUN -> 127.0.0.1:7002
+[2026-11-28 19:05:26]   UDP RUN
+sent SET BHTV=0.8265 -> 127.0.0.1:7002
+[2026-11-28 19:07:18]   UDP SET BHTV=0.8265
+sent FREEZE -> 127.0.0.1:7002
+[2026-11-28 19:12:21]   UDP FREEZE
+[2026-11-28 19:12:24]   PARAMLOG.log → raw/TCS_s005_i112_r01.log (+분할 조각 1개)
+[2026-11-28 19:12:24]   QC: rows=412, bad_rows=0, gaps=0, dup=0, dur_s=412.6, trip_s=, inject_obs_s=111.4, inject_obs_var=BHTV
+[2026-11-28 19:12:24] stopA
+[2026-11-28 19:12:27] stopA 후 CNS 프로세스 0개
+[2026-11-28 19:12:27] 배치 끝: 성공 62, 실패 0

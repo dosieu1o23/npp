@@ -1,0 +1,10 @@
+											Operator Action Logging Data							
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Sys. Time	Sim. Time	                	C/N	SourcePage                               		DestinationPage                           	Object
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+23:29:40	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+23:29:43	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+23:31:55	0 : 2 : 11				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=KSWO228VALUE=1
+23:32:00	0 : 2 : 16				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=BHTVVALUE=0.861300
+23:37:01	0 : 7 : 18				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE

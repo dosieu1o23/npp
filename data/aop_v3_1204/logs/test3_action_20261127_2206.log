@@ -1,0 +1,54 @@
+											Operator Action Logging Data							
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Sys. Time	Sim. Time	                	C/N	SourcePage                               		DestinationPage                           	Object
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+22:07:05	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+22:07:07	0 : 0 : 0				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+22:07:10	0 : 0 : 0				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=KPORVMVALUE=1
+22:07:10	0 : 0 : 0				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=KLDMVALUE=1
+22:07:11	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+22:07:21	0 : 0 : 9				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=BPORVVALUE=0.050000
+22:07:21	0 : 0 : 9				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=BHTVVALUE=0.800000
+22:08:21	0 : 1 : 9				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE
+22:08:24	0 : 1 : 10				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+22:08:26	0 : 1 : 10				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+22:08:29	0 : 0 : 0				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=KSWO115VALUE=1
+22:08:29	0 : 0 : 0				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=KSWO228VALUE=1
+22:08:30	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+22:08:40	0 : 0 : 9				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=BPORVVALUE=0.050000
+22:08:40	0 : 0 : 9				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=BHTVVALUE=0.800000
+22:09:40	0 : 1 : 9				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE
+22:09:43	0 : 1 : 10				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+22:09:45	0 : 1 : 10				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+	0 : 0 : 0				N   	REMOTE CLIENT                           		MALFUNCTION                 			Malf Num = 15  Option = 5  Delay = 10
+22:09:49	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+22:10:59	0 : 1 : 9				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE
+22:11:02	0 : 1 : 10				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+22:11:04	0 : 1 : 10				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+	0 : 0 : 0				N   	REMOTE CLIENT                           		MALFUNCTION                 			Malf Num = 57  Option = 1  Delay = 5
+22:11:08	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+22:11:18	0 : 0 : 10				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=BHTVVALUE=0.800000
+22:12:18	0 : 1 : 10				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE
+22:12:21	0 : 1 : 10				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+22:12:23	0 : 1 : 10				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+22:12:26	0 : 0 : 0				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=KSWO115VALUE=1
+22:12:26	0 : 0 : 0				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=KSWO228VALUE=1
+22:12:27	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+22:20:27	0 : 7 : 59				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE
+22:20:30	0 : 8 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+22:20:32	0 : 8 : 0				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+22:20:35	0 : 0 : 0				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=KSWO115VALUE=1
+22:20:36	0 : 0 : 0				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=KSWO228VALUE=1
+22:20:37	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+22:21:37	0 : 0 : 59				Y   	REMOTE CLIENT                           		DIRECT CHANGE               			PID=BHTVVALUE=0.783000
+22:25:37	0 : 4 : 59				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE
+22:25:40	0 : 5 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+22:25:42	0 : 5 : 0				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+	0 : 0 : 0				N   	REMOTE CLIENT                           		MALFUNCTION                 			Malf Num =  Option = 50  Delay = 90
+22:25:46	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+22:32:16	0 : 6 : 29				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE
+22:32:19	0 : 6 : 30				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+22:32:21	0 : 6 : 30				N   	REMOTE CLIENT                           		INITIAL_CONDITION           			IC = 2
+22:32:24	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+22:34:54	0 : 2 : 29				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE
