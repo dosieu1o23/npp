@@ -1,0 +1,5 @@
+order,name,label,kind,method,target,severity,value,inject_s,preop,preop_s,rep,max_s,seed,note
+1,NORMAL_pPORV150_r01,NORMAL,NORMAL,NONE,,,,0,KSWO115=1,150,1,600,20261204,P1; 전환 시점 다양화
+2,NORMAL_pTBN150_r01,NORMAL,NORMAL,NONE,,,,0,KSWO228=1,150,1,600,20261204,P1; 전환 시점 다양화
+3,AXBD_s003_i163_r03,AXBD[LK],AXBD,MALF,38,3,3,163,,,3,463,20261204,P5; 약한 AXBD 보강
+4,AXBD_s006_i131_r02,AXBD[LK],AXBD,MALF,38,6,6,131,,,2,431,20261204,P5; 약한 AXBD 보강 (test s006 지연 91~119초)
