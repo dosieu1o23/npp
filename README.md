@@ -15,16 +15,23 @@ aop_local/
 │   └── model/
 │       ├── model.npz            정규화 기준 + CNN 3개(시드 0·1·2)의 가중치
 │       └── config.json          입력 변수, 창 길이, 확정 규칙, 학습 설정
-├── outputs/                     train.ipynb 실행 결과
-│   ├── learning_curves.png      학습 곡선
-│   ├── confusion_matrix.png     test confusion matrix
-│   ├── test_probabilities.png   test 시나리오별 확률 그래프
-│   └── results.json             모든 수치
-├── data/                        입력 데이터 (수정하지 않음)
-│   ├── runs_v2/                 91개 시나리오 (1초 1행, 학습용)
-│   ├── contest_format_v2/       같은 시나리오의 평가 형식 CSV + answers.csv
-│   ├── metadata_v2.csv          시나리오별 라벨, 강도, 주입·증상 시작 시각, 트립 여부
-│   └── split_v2.csv             시나리오 단위 분할 (train 58 / val 23 / test 10)
+├── memo.md                      모델 개선 계획·체크리스트·실험 기록
+├── outputs/                     train.ipynb 실행 결과 (실험마다 폴더 하나)
+│   ├── experiments.csv          실험마다 한 줄 요약 (val·test 점수, 오경보, 지연 등)
+│   └── <실험 이름>/              예: baseline_v2, A_v234
+│       ├── learning_curves.png  학습 곡선
+│       ├── confusion_matrix.png test confusion matrix
+│       ├── test_probabilities.png test 시나리오별 확률 그래프
+│       ├── results.json         모든 수치 (설정, 분할, 규칙 표, run별 결과)
+│       ├── train.ipynb          출력이 들어 있는 노트북 사본
+│       └── Team5/               이 실험의 제출 형식 폴더 (diagnoser.py + model/)
+├── preprocess/                  원본 로그 → 학습 데이터 (make_metadata_v3.py, make_split.py)
+├── data/                        입력 데이터 (버전별로 추가만 하고 고치지 않음)
+│   ├── aop_*/                   서버에서 가져온 원본 로그·계획·실행 기록
+│   ├── runs_v{2,3,4}/           시나리오 CSV (1초 1행, 학습용)
+│   ├── contest_format_v{2,3,4}/ 같은 시나리오의 평가 형식 CSV + answers.csv
+│   ├── metadata_v{2,3,4}.csv    시나리오별 라벨, 강도, 주입·증상 시작 시각, 트립 여부
+│   └── split_all.csv            시나리오 단위 분할 (train 82 / val 30 / test 10 / extra 1 / exclude 7)
 └── kit/aop_contest_kit/         대회 스타터 키트 (수정하지 않음)
     ├── contest.py               점검·채점 프로그램
     └── samples/                 공식 샘플 (sample_NORMAL, sample_LTDN)
@@ -40,9 +47,10 @@ aop_local/
 3. 위에서부터 차례로 실행한다(CPU 기준 약 30분).
 
 셀 순서는 설정 → 데이터 확인 → 분할 → 정규화·윈도우 → 모델 구조 → 윈도우 길이 비교 → 학습 → 확정 규칙 선택 → test 평가 → 저장이다.
-- 결과(학습 로그, 그래프, 점수표)는 노트북 출력과 `outputs/`에서 확인한다.
-- 바꿀 만한 설정은 모두 1장 설정 셀에 있다: 창 길이 `W`, 노이즈 증강 `NOISE_TRAIN`, NORMAL 가중치 `NORMAL_WEIGHT`, 확정 규칙 `RULE_P`·`RULE_N`
-- 실행하면 `Team5/model/`과 `outputs/`를 덮어쓴다.
+- 실험마다 1장 설정 셀 맨 위의 `EXP`(이름)·`EXP_NOTE`(메모)를 바꾼다. 결과는 `outputs/<EXP>/`에 따로 저장되고 `outputs/experiments.csv`에 한 줄이 추가된다. 같은 이름이 이미 있으면 멈춘다(`OVERWRITE = True`면 덮어씀).
+- 마지막에 노트북을 저장(Cmd+S)하고 맨 끝 셀을 실행하면 출력이 들어 있는 노트북 사본이 `outputs/<EXP>/`에 남는다.
+- 바꿀 만한 설정은 모두 1장 설정 셀에 있다: 데이터 `DATA_VERS`, 변수 `VARS`, 창 길이 `W`, 노이즈 증강 `NOISE_TRAIN`, NORMAL 가중치 `NORMAL_WEIGHT`, 확정 규칙 `RULE_P`·`RULE_N`
+- 제출 폴더 `Team5/model/`은 `SUBMIT = True`로 실행하고 대회 `check`가 PASS일 때만 바뀐다.
 
 ## 모델
 | 항목 | 내용 |
