@@ -1,0 +1,75 @@
+nohup: ignoring input
+[2026-12-07 11:39:02] v2 배치 시작: 계획 6개 중 남은 6개 (dry=False) 로그 logs/batch_v5_20261207_1139.log
+[2026-12-07 11:39:02] === AXBD_s003_i062_r06 (AXBD[LK], MALF 38=3, inject 62s, preop '' @) ===
+[2026-12-07 11:39:23]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 11:39:23]   UDP FREEZE
+sent MALF num=38 opt=3 delay=62 -> 127.0.0.1:7002
+[2026-12-07 11:39:25]   UDP MALF num=38 opt=3 delay=62
+sent RUN -> 127.0.0.1:7002
+[2026-12-07 11:39:26]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 11:45:31]   UDP FREEZE
+[2026-12-07 11:45:38]   stopA
+[2026-12-07 11:45:38]   QC: rows=363, bad_rows=0, gaps=0, dup=0, dur_s=363.6, trip_s=, inject_obs_s=99.4, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-07 11:45:38] === AXBD_s003_i180_r06 (AXBD[LK], MALF 38=3, inject 180s, preop '' @) ===
+[2026-12-07 11:45:59]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 11:45:59]   UDP FREEZE
+sent MALF num=38 opt=3 delay=180 -> 127.0.0.1:7002
+[2026-12-07 11:46:01]   UDP MALF num=38 opt=3 delay=180
+sent RUN -> 127.0.0.1:7002
+[2026-12-07 11:46:02]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 11:54:05]   UDP FREEZE
+[2026-12-07 11:54:12]   stopA
+[2026-12-07 11:54:12]   QC: rows=479, bad_rows=0, gaps=0, dup=0, dur_s=480.0, trip_s=, inject_obs_s=202.8, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-07 11:54:12] === AXBD_s002_i105_r06 (AXBD[LK], MALF 38=2, inject 105s, preop '' @) ===
+[2026-12-07 11:54:33]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 11:54:33]   UDP FREEZE
+sent MALF num=38 opt=2 delay=105 -> 127.0.0.1:7002
+[2026-12-07 11:54:35]   UDP MALF num=38 opt=2 delay=105
+sent RUN -> 127.0.0.1:7002
+[2026-12-07 11:54:36]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 12:01:24]   UDP FREEZE
+[2026-12-07 12:01:31]   stopA
+[2026-12-07 12:01:32]   QC: rows=406, bad_rows=0, gaps=0, dup=0, dur_s=406.8, trip_s=, inject_obs_s=139.6, inject_obs_var=WCHGNO, kswo115_on_s=
+[2026-12-07 12:01:32] === AXBD_s002_i170_r06 (AXBD[LK], MALF 38=2, inject 170s, preop '' @) ===
+[2026-12-07 12:01:53]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 12:01:53]   UDP FREEZE
+sent MALF num=38 opt=2 delay=170 -> 127.0.0.1:7002
+[2026-12-07 12:01:55]   UDP MALF num=38 opt=2 delay=170
+sent RUN -> 127.0.0.1:7002
+[2026-12-07 12:01:56]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 12:09:47]   UDP FREEZE
+[2026-12-07 12:09:54]   stopA
+[2026-12-07 12:09:54]   QC: rows=469, bad_rows=0, gaps=0, dup=0, dur_s=470.0, trip_s=, inject_obs_s=198.8, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-07 12:09:54] === AXBD_s004_i140_r06 (AXBD[LK], MALF 38=4, inject 140s, preop '' @) ===
+[2026-12-07 12:10:15]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 12:10:15]   UDP FREEZE
+sent MALF num=38 opt=4 delay=140 -> 127.0.0.1:7002
+[2026-12-07 12:10:17]   UDP MALF num=38 opt=4 delay=140
+sent RUN -> 127.0.0.1:7002
+[2026-12-07 12:10:18]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 12:17:42]   UDP FREEZE
+[2026-12-07 12:17:49]   stopA
+[2026-12-07 12:17:49]   QC: rows=441, bad_rows=0, gaps=0, dup=0, dur_s=441.8, trip_s=, inject_obs_s=169.8, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-07 12:17:49] === AXBD_s005_i125_r06 (AXBD[LK], MALF 38=5, inject 125s, preop '' @) ===
+[2026-12-07 12:18:10]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 12:18:10]   UDP FREEZE
+sent MALF num=38 opt=5 delay=125 -> 127.0.0.1:7002
+[2026-12-07 12:18:12]   UDP MALF num=38 opt=5 delay=125
+sent RUN -> 127.0.0.1:7002
+[2026-12-07 12:18:13]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-07 12:25:20]   UDP FREEZE
+[2026-12-07 12:25:28]   stopA
+[2026-12-07 12:25:28]   QC: rows=426, bad_rows=0, gaps=0, dup=0, dur_s=426.4, trip_s=, inject_obs_s=151.6, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-07 12:25:28] v2 배치 끝: 성공 6, 실패 0

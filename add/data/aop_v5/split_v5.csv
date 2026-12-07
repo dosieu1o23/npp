@@ -1,0 +1,16 @@
+file,split,label,grp,source
+NORMAL_long3000_r01_a,train,NORMAL,long3000,v5
+NORMAL_long3000_r01_b,train,NORMAL,long3000,v5
+NORMAL_long3000_r01_c,train,NORMAL,long3000,v5
+NORMAL_long3000_r01_d,test,NORMAL,long3000,v5
+NORMAL_long3000_r01_e,train,NORMAL,long3000,v5
+AXBD_s004_i062_r01_d900,test,AXBD[LK],late,v5
+LTDN_s003_i141_r01_d900,test,LTDN[LK],late,v5
+LTHX_s003_i165_r01_d900,test,LTHX[LK],late,v5
+POSRV_s0.015_i110_r01_d900,test,POSRV[VO],late,v5
+TCS_s003_i116_r01_d900,test,TCS[VC],late,v5
+AXBD_s003_i165_r01_d1350,train,AXBD[LK],late,v5
+LTDN_s002_i131_r01_d1350,train,LTDN[LK],late,v5
+LTHX_s002_i143_r01_d1350,train,LTHX[LK],late,v5
+POSRV_s0.01_i147_r01_d1350,train,POSRV[VO],late,v5
+TCS_s002_i069_r01_d1350,train,TCS[VC],late,v5

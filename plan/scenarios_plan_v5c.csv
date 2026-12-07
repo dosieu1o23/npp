@@ -1,0 +1,7 @@
+order,name,label,kind,method,target,severity,value,inject_s,preop,preop_s,rep,max_s,seed,note
+1,AXBD_s003_i062_r06,AXBD[LK],AXBD,MALF,38,3,3,62,,,1,362,20261207,v5c; startA 직후; v5b AXBD_s003_i099_r05 대체 (test i101·val i124와 너무 가까움)
+2,AXBD_s003_i180_r06,AXBD[LK],AXBD,MALF,38,3,3,180,,,1,480,20261207,v5c; startA 직후; v5b AXBD_s003_i110_r05 대체 (test i101·val i124와 너무 가까움)
+3,AXBD_s002_i105_r06,AXBD[LK],AXBD,MALF,38,2,2,105,,,1,405,20261207,v5c; startA 직후; v5b AXBD_s002_i147_r05 대체 (val i140과 너무 가까움)
+4,AXBD_s002_i170_r06,AXBD[LK],AXBD,MALF,38,2,2,170,,,1,470,20261207,v5c; startA 직후; v5b AXBD_s002_i151_r05 대체 (val i140과 너무 가까움)
+5,AXBD_s004_i140_r06,AXBD[LK],AXBD,MALF,38,4,4,140,,,1,440,20261207,v5c; startA 직후; v5b AXBD_s004_i168_r05와 다른 시각 (train i178과 가까움)
+6,AXBD_s005_i125_r06,AXBD[LK],AXBD,MALF,38,5,5,125,,,1,425,20261207,v5c; startA 직후; v5b AXBD_s005_i081_r05와 다른 시각 (v5b i069와 가까움)

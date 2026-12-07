@@ -1,3 +1,0 @@
-order,name,label,kind,method,target,severity,value,inject_s,preop,rep,max_s,seed,ic_udp,note
-1,NORMAL_long900_r01_ic1,NORMAL,NORMAL,NONE,,,,0,,1,900,20261204,2,P2; UDP ic 2 = snapshot1.snap
-2,NORMAL_r01_snap0,NORMAL,NORMAL,NONE,,,,0,,1,600,20261204,1,P2; UDP ic 1 = snapshot0.snap

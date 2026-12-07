@@ -1,0 +1,215 @@
+idx	name	group	category	decision	reason	desc
+0	KCNTOMS	status	status	exclude	시뮬레이터 시간·Run/Freeze·time step. 평가 CSV에는 시간 열이 없음	SIMULATION TIME COUNTER, 1 SEC = 5 COUNT
+1	KFZRUN	status	status	exclude	시뮬레이터 시간·Run/Freeze·time step. 평가 CSV에는 시간 열이 없음	
+2	KRXTRIP	status	status	exclude	트립 신호. 평가가 트립에서 끝나므로 종료 표시로만 쓴다(5-1)	REACTOR TRIP SIGNAL.
+3	KTBTRIP	status	status	exclude	트립 신호. 평가가 트립에서 끝나므로 종료 표시로만 쓴다(5-1)	TURBIN TRIP.
+4	KMALFU	status	malf	exclude	malfunction 상태 배열 첫 칸. 시뮬레이터 강사 기능	STATUS OF INSTRUCTOR SET MALFUNCTIONS.
+5	KTIMSC	status	status	exclude	시뮬레이터 시간·Run/Freeze·time step. 평가 CSV에는 시간 열이 없음	TIME SCALE.
+6	TDELTA	status	status	exclude	시뮬레이터 시간·Run/Freeze·time step. 평가 CSV에는 시간 열이 없음	TIME-STEP.
+7	KPORVM	status	preop	exclude	PORV MANUAL 전환 흔적(테스트 3 C에서 사전 조작 여부만으로 처음부터 값이 다름)	PORV CONTROL MODE(0:AUTOMATIC, 1:MANUAL)
+8	KLJ13	status	preop	exclude	PORV / MW ACTUAL AUTO-MANUAL 선택 변수(사전 조작 관련 모드 변수, 소스에서 경로 주석 처리)	PORV AUTO/MANUAL
+9	KSWO115	status	preop	exclude	PORV MANUAL 전환 흔적(테스트 3 C에서 사전 조작 여부만으로 처음부터 값이 다름)	PORV AUTO/MANUAL
+10	KLDM	status	preop	exclude	터빈 부하 제어 MANUAL 전환 흔적(테스트 3 C)	LOAD CONTROL IN MANUAL.
+11	KLJ38	status	preop	exclude	PORV / MW ACTUAL AUTO-MANUAL 선택 변수(사전 조작 관련 모드 변수, 소스에서 경로 주석 처리)	MW ACTUAL AUTO/MANUAL
+12	BPORV	status	inject_target	review	POSRV 주입 대상(PORV 개도). 실제로도 개도 지시는 측정 가능하지만, 평가에서 SET 값이 그대로 보이면 POSRV 가 이 한 변수로 판별됨	POWER OPERATED RELIEF VALVE (PV445)POSITION.
+13	BHTV	status	inject_target	review	TCS 주입 대상(HP 터빈 제어밸브 개도). 측정 가능(ZINST104 와 같은 계열). 위와 같은 이유로 검토	HP TURBIN CONTROL VALVE POSITION.
+21	ZINST8	ZINST	internal	exclude	CNS 계기 패널에는 있지만 실제로는 측정 불가(연료 온도, 순 반응도, 요오드·제논 농도)	FUEL TEMP
+22	ZINST9	ZINST	internal	exclude	CNS 계기 패널에는 있지만 실제로는 측정 불가(연료 온도, 순 반응도, 요오드·제논 농도)	NET REACTIVITY
+23	ZINST10	ZINST	internal	exclude	CNS 계기 패널에는 있지만 실제로는 측정 불가(연료 온도, 순 반응도, 요오드·제논 농도)	IODINE CONCENTRATION
+24	ZINST11	ZINST	internal	exclude	CNS 계기 패널에는 있지만 실제로는 측정 불가(연료 온도, 순 반응도, 요오드·제논 농도)	XENON CONCENTRATION
+119	ZINST107	ZINST	run_varying	exclude	복수기 압력·진공·비응축가스: 같은 조건에서도 실행마다 값이 다름(테스트 2 vs 2b)	CONDENSER VACUUM
+147	KMOVBNK	VREACT	internal	exclude	제어봉 구동 제어기 내부 변수·선택 카운터	BANK TO BE MOVED WHEN OVERLAP.
+148	KRDSELM	VREACT	internal	exclude	제어봉 구동 제어기 내부 변수·선택 카운터	MEMORY FOR ROD SELECTION ETC.
+150	UCOOL	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	CORE COOLANT TEMPERATURE.
+151	VOID	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	VOID.
+152	QTHNOR	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	NORMALIZED THERMAL POWER DISTRIBUTION.
+153	CIOD	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	IODINE CONCENTRATION.
+154	CRETIV	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	REACTIVITY.
+155	CXENON	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	XENON CONCENTRATION.
+156	DECH	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	RELATIVE DECAY HEAT.
+157	DENEUO	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	CONCENTRATION OF DELAYED NEUTRONS, FOR REACTIVITY CALCULATION.
+158	DNEUTR	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	CONCENTRATION OF DELAYED NEUTRON PRECURSORS.
+159	DECH1	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	RELATIVE DECAY HEAT (INDIVIDUAL COMPONENTS)
+160	QPRONOR	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	NORMALIZED PROMPT POWER.
+162	QPROLD	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	OLD VALUE OF QPROREL.
+163	SIGMAA	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	TOTAL ABSORPTION CROSS-SECTION, REACTIVITY CALCULATION.
+166	XPIRM	VREACT	internal	exclude	IRM/SRM 출력의 지수부(내부 표현). 출력은 ZINST2/3 으로 기록	EXPONENT OF OUTPUT FROM IRM.
+167	XPSRM	VREACT	internal	exclude	IRM/SRM 출력의 지수부(내부 표현). 출력은 ZINST2/3 으로 기록	EXPONENT OF OUTPUT FROM SRM.
+168	CIODMPC	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	AVERAGE IODINE CONCENTRATION(%)
+169	CXEMPCM	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	AVERAGE XENON CONCENTRATION (PCM)
+170	CXENOR	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	NORMALIZED XENON DISTRIBUTION, FOR DISPLAY ONLY.
+171	UFUELM	VREACT	internal	exclude	노심 모델 내부값(지발중성자, 붕괴열, 단면적, 제논·요오드, 반응도, 기포율, 노심 평균·연료 온도): 직접 측정 불가	AVERAGE FUEL TEMPERATURE.
+174	CVRDC	VREACT	internal	exclude	제어봉 구동 제어기 내부 변수·선택 카운터	CONTROL ROD DRIVE CONTROLLER VARIABLES.
+175	TCIRCD	VREACT	run_varying	exclude	제어봉 스텝 타이머: 실행마다 위상이 다름	TIME ELAPSED SINCE LATEST ROD STEP (S)
+176	TRDSEL	VREACT	internal	exclude	제어봉 구동 제어기 내부 변수·선택 카운터	COUNTER FOR CHOOSING CONTROL ROD BANKS ETC.
+178	TRBUNC	VREACT	malf	exclude	제어봉 malfunction 시간 카운터	TIME COUNTER FOR MALFUNCTIONS IN THE CONTROL ROD SYSTEM.
+181	CSURDPM	VREACT	internal	exclude	필터 시간상수 파라미터	TIME SCALE DEPENDENT PARAMETERS FOR FILTRATION OF START-UP RATE.
+182	DNBMRG	VREACT	internal	review	DNB 여유: 실제로는 노심 감시계통이 계산해서 표시하지만 CNS 계산식과 같다는 보장이 없음	"DEPARTURE FROM NUCLEATE BOINLING"""" MARGINAL FOR CORE."
+190	KOILTM	VSTGRC	internal	exclude	시퀀스·지연 타이머(내부 카운터)	OIL PUMP TIMER
+199	BFWBYP	VSTGRC	internal	review	PI 제어기 출력(밸브 개도 요구 신호): DCS 에는 보이지만 밸브 개도 변수와 중복	FW BYPASS CONTROL VALVE PI-CONTROLLER OUTPUT.
+200	BFWMAI	VSTGRC	internal	review	PI 제어기 출력(밸브 개도 요구 신호): DCS 에는 보이지만 밸브 개도 변수와 중복	MAIN FW CONTROL VALVE PI-CONTROLLER OUTPUT
+201	BFWBYI	VSTGRC	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	BYPASS FW CONTROL PI-CONTROLLER INTEGRATOR OUTPUT.
+202	ZSGLER	VSTGRC	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	S/G LEVEL ERROR SIGNAL.
+203	ZSGLEI	VSTGRC	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	MAIN FW CONTROL LEVEL ERROR INTEGRATOR OUTPUT.
+204	ZSGLS	VSTGRC	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	S/G LEVEL ERROR SIGNAL.
+205	ZSGNOR1	VSTGRC	internal	exclude	0~1 정규화 값: 같은 물리량의 계측값(ZSGN*, ZPRZ, UMAXDT, QNET)과 중복	NORMALIZED S/G #1 NARROW LEVEL (0.0 - 1.0).
+206	ZSGNOR2	VSTGRC	internal	exclude	0~1 정규화 값: 같은 물리량의 계측값(ZSGN*, ZPRZ, UMAXDT, QNET)과 중복	NORMALIZED S/G #2 NARROW LEVEL (0.0 - 1.0).
+207	ZSGNOR3	VSTGRC	internal	exclude	0~1 정규화 값: 같은 물리량의 계측값(ZSGN*, ZPRZ, UMAXDT, QNET)과 중복	NORMALIZED S/G #3 NARROW LEVEL (0.0 - 1.0).
+209	WHV311A	VSTGRC	dummy	exclude	설명이 DUMMY/NOT USED/없음	NOT USED
+210	WHV311B	VSTGRC	dummy	exclude	설명이 DUMMY/NOT USED/없음	NOT USED
+235	WSPRCS1	VSTGRC	internal	review	루프별 살수 유량 분배: 합계(WSPRAY, ZINST66)만 계측	LOOP #1 TO PRZ SPRAY FLOW RATE.
+236	WSPRCS2	VSTGRC	internal	review	루프별 살수 유량 분배: 합계(WSPRAY, ZINST66)만 계측	LOOP #2 TO PRZ SPRAY FLOW RATE.
+237	CBACCT	VSTGRC	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	ASSUMED ACCUMULATOR TANK BORON CONCENTRATION
+240	WSURGE	VSTGRC	internal	exclude	가압기 밀림관 유량: 실제 계측기 없음	PRZ SURGE FLOW RTE.
+244	WSTMFWE	VSTGRC	internal	exclude	제어기 오차·편차 신호(내부 계산)	FLOW ERROR BTWN MAIN STM AND FW FLOW.
+251	PSGWM	VSTGRC	malf	exclude	'WITHOUT MALFUNCTION' 압력. 고장을 뺀 가상값	S/G PRESSURE WITHOUT MALFUNCTION (PA)
+252	PTINWM	VSTGRC	malf	exclude	'WITHOUT MALFUNCTION' 압력. 고장을 뺀 가상값	STEAM HEADER PRESSURE WITHOUT MALFUNCTION (PA)
+253	WMLOCA	VSTGRC	malf	exclude	LOCA/누설 유량·엔탈피·경과시간 등 고장 전용 계산값. 실제로는 직접 측정 불가	LOCA FLOW AS KG/S FOR DISPLAY, LOCA IN ANY PLACE
+263	PPRZCI	VPRZSY	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	PRZ PRESSURE INTEGRATOR OUTPUT.
+264	PPRZCO	VPRZSY	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	PRZ PRESSURE PI-REG PUTPUT.
+270	ZPRZNO	VPRZSY	internal	exclude	0~1 정규화 값: 같은 물리량의 계측값(ZSGN*, ZPRZ, UMAXDT, QNET)과 중복	NORMALIZED PRZ LEVEL (0.0-1.0).
+277	PPRZLP	VPRZSY	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	PRZ MASTER CONTROLLER LASTPASS.
+278	WPORV	VPRZSY	internal	review	가압기 방출 유량: 실제로는 유량계가 없고 음향 감시·PRT 온도/압력으로 간접 확인. 쓰면 POSRV 판별이 이 값에 크게 기댐	PRZ PORV FLOW RATE TO PRT (KG/SEC)
+279	HPRT	VPRZSY	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPY FROM PRT (J/KG)
+280	WPRT	VPRZSY	dummy	exclude	설명이 DUMMY/NOT USED/없음	X
+284	EPRTL	VPRZSY	internal	exclude	질량·배치량(내부 적산값): 직접 측정 불가	MASS OF LIQUID (KG).
+286	HPORV	VPRZSY	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPY OF PROV FLOW (J/KG)
+287	WPRZSV	VPRZSY	internal	review	가압기 방출 유량: 실제로는 유량계가 없고 음향 감시·PRT 온도/압력으로 간접 확인. 쓰면 POSRV 판별이 이 값에 크게 기댐	PRZ SAFETY VALVE FLOW (KG/SEC)
+288	HPRZSV	VPRZSY	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPY OF PRZ SAFETY VALVE FLOW (J/KG)
+289	EPRTBL	VPRZSY	internal	exclude	질량·배치량(내부 적산값): 직접 측정 불가	WATER MASS OUT (KG)
+291	WPRTBL	VPRZSY	internal	review	가압기 방출 유량: 실제로는 유량계가 없고 음향 감시·PRT 온도/압력으로 간접 확인. 쓰면 POSRV 판별이 이 값에 크게 기댐	PRT BLOWOUT FLOW (KG/SEC)
+335	KTLV459	VCVCSY	internal	exclude	시퀀스·지연 타이머(내부 카운터)	LV459 CLOSE 10 SEC. TIME DELAY
+336	KTHV1	VCVCSY	internal	exclude	시퀀스·지연 타이머(내부 카운터)	HV1 OPEN 10 SEC. TIME DELAY
+345	CBINTR	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION INTEGRATION IN CVCS
+346	CBVOLM	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION FLOW CALCULATION.
+347	CBRWIN	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	RWST BORON INTEGRATION
+348	CBVCT	VCVCSY	internal	review	탱크 붕소 농도: 실제로는 시료 분석(지연·저빈도). 실시간 입력으로는 애매함	VCT BORON CONCENTRATION (PPM)
+349	CBV243	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION VIA V243 (PPM)
+350	CBRWST	VCVCSY	internal	review	탱크 붕소 농도: 실제로는 시료 분석(지연·저빈도). 실시간 입력으로는 애매함	RWST BORON CONCENTRATION (PPM)
+357	BFV122I	VCVCSY	internal	review	PI 제어기 출력(밸브 개도 요구 신호): DCS 에는 보이지만 밸브 개도 변수와 중복	FV122 PI-CONTROLLER INTEGRATOR OUTPUT
+375	BPV145I	VCVCSY	internal	review	PI 제어기 출력(밸브 개도 요구 신호): DCS 에는 보이지만 밸브 개도 변수와 중복	PV145 VALVE POSITION INTEGRATOR
+376	CBCVCS	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION AT CVCS (PPM)
+377	CBSISH	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION OF HOT-LED SI(PPM)
+378	CBSISC	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION OF COLD-LEG SI(PPM)
+379	CBRHR	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION VIA FV612 (PPM)
+380	EBOAC	VCVCSY	internal	exclude	질량·배치량(내부 적산값): 직접 측정 불가	BORIC ACID BATCH
+381	EDEWT	VCVCSY	internal	exclude	질량·배치량(내부 적산값): 직접 측정 불가	DEMI.WATER BATCH
+383	PLDBINT	VCVCSY	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	LETDOWN BACKPRESSURE PI INTEGRATOR
+402	WCMINI	VCVCSY	internal	review	최소유량·연결관 유량·설명이 애매한 유량: 계측기 여부 불확실	CHARGING PUMP MINIFLOW
+410	WNETLD	VCVCSY	malf	exclude	순 유출유량 = RWPLHX*(1-KMALFU(37)%) (cvcsyd_norlsd.f:379). #37 누설을 바로 보여 주는 내부값	NET LETDOWN FLOW.
+429	WRHRSUMP	VCVCSY	dummy	exclude	설명이 DUMMY/NOT USED/없음	NOT USED
+441	CBFV611	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION VIA FV611
+442	CBFV612	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION VIA FV612 (PPM)
+443	WSGLEAK	VCVCSY	malf	exclude	LOCA/누설 유량·엔탈피·경과시간 등 고장 전용 계산값. 실제로는 직접 측정 불가	STEAM GENERATOR LEAK FLWO FROM TO CVCS
+448	WNETCH	VCVCSY	malf	exclude	순 충전유량 = WCHGNO + .. - WCHGNO*KMALFU(38)% (cvcsyd_norlsd.f:743). #38 누설을 바로 보여 주는 내부 수지값, 실제 계측기 없음 [팀 결정]	NET CHARGING FLOW TO RCS (KG/SEC)
+459	WLETD	VCVCSY	dummy	exclude	설명이 DUMMY/NOT USED/없음	DUMMY
+460	WNETUT	VCVCSY	dummy	exclude	설명이 DUMMY/NOT USED/없음	DUMMY
+461	BHV14	VCVCSY	internal	exclude	가상(VIRTUAL) 밸브와 그 유량	HV14(VIRTUAL) VALVE POSITION
+462	WHV14	VCVCSY	internal	exclude	가상(VIRTUAL) 밸브와 그 유량	FLOW RATE VIA HV14
+465	CBKAERI	VCVCSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON CONCENTRATION, ARBITRARY CHANGE
+484	CBSMIN	VAUXSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	BORON INTEGRATION IN SUMP
+485	CBSUMP	VAUXSY	internal	review	탱크 붕소 농도: 실제로는 시료 분석(지연·저빈도). 실시간 입력으로는 애매함	BORON CONCENTRATION IN CONTAIN SUMP (PPM)
+493	XPEINP	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE BALANCE CHECK.
+494	XSEINP	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+495	XPEOUT	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+496	XSEOUT	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+497	XPMBAL	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+498	XSMBAL	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+499	XPEBAL	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+500	XSEBAL	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+501	XPMINJ	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+502	XSMINJ	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+503	XPMOUT	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+504	XSMOUT	VAUXSY	internal	exclude	SMABRE 질량·에너지 수지 검사값	SMABRE  BALANCE CHECK.
+505	ECVAG	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	CONTAINMENT VESSEL AIR MASS (KG)
+506	ECVSG	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	STEAM IN GAS PHASE (KG)
+507	ECVWL	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	DW=SUMP WATER, WW=POOL WATER (KG)
+508	HCVWL	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	ENTHALPY OF WATER IN LIQUID PHASE (J/KG)
+509	PCVRT	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	TOTAL ROOM PRESSURE(PA)
+510	TCVLOC	VAUXSY	malf	exclude	LOCA/누설 유량·엔탈피·경과시간 등 고장 전용 계산값. 실제로는 직접 측정 불가	TIME AFTER LOCA ETC.(S)
+511	UCVRG	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	GAS PHASE TEMPERATURE.
+512	UCVRL	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	LIQUID PAHSE TEMPERATURE (DEG.C)
+513	YCVHG	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	GAS HUMIDITY(-)
+514	YCVH2	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	H2 CONCENTRATION, C(P) PERCENT.
+515	YCVRAD	VAUXSY	internal	review	격납건물 방사선(패널 단위): DCTMT/ZINST22 와 중복 가능	CONTAINMENT VESSEL RADIATION(PANEL UNIT)
+516	YCVRR	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	AMOUNT OF RADIOACTIVITY, ETC.
+517	ZCVLP	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	HEIGHT OF LIQUID PHASE(M)
+518	HCSRWST	VAUXSY	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPY OF CTMT SPRAY FLOW FROM RWST (J/KG)
+519	HCSSUMP	VAUXSY	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPY OF WATER IN LIQUID PHASE (J/KG)
+520	QCSLOC	VAUXSY	malf	exclude	LOCA/누설 유량·엔탈피·경과시간 등 고장 전용 계산값. 실제로는 직접 측정 불가	LOCA ENTHALPY
+521	WCSLOC	VAUXSY	malf	exclude	LOCA/누설 유량·엔탈피·경과시간 등 고장 전용 계산값. 실제로는 직접 측정 불가	LOCA FLOW
+522	PCVSG	VAUXSY	internal	exclude	격납건물 모델 내부 상태(질량, 엔탈피, 상별 온도, 분압 등). 계측값은 PCTMT, UCTMT, HUCTMT, H2CONC, DCTMT	PARTIAL STEAM PRESSURE, PA
+523	DRADRE	VAUXSY	internal	exclude	배관·적분용 붕소 농도 계산값: 온라인 측정 불가	FOR H2 CONCENTRATION CALCULATION
+528	HRHTR	VSTEAM	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPHY OF STEAM IN REHEATER
+531	HRHDRN	VSTEAM	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPHY OF REHEATER DRAIN STEAM
+532	HTIN	VSTEAM	internal	exclude	엔탈피(J/kg): 직접 측정 불가	STEAM ENTHALPHY FROM GENERATOR
+547	HRHDT	VSTEAM	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPHY OF REHEATER STEAM TO HTR DRN TK
+563	HSDMP	VSTEAM	internal	exclude	엔탈피(J/kg): 직접 측정 불가	STEAM ENTHALPY TO STEAM DUMP.
+567	UERRI	VSTEAM	internal	exclude	제어기 오차·편차 신호(내부 계산)	PROGRAMMED CORE TEMP ERROR.
+571	BDMPER	VSTEAM	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	STEAM DUMP VALVE ERROR IN PRESS MODE.
+572	BDMPIE	VSTEAM	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	STEAM DUMP VALVE ERROR INTEG. IN PRESS MODE.
+580	KELECF	VTURBS	malf	exclude	전기 계통 malfunction 플래그	ELECTRICAL MALFUNCTION.
+586	QLOAD	VTURBS	internal	exclude	0~1 정규화 값: 같은 물리량의 계측값(ZSGN*, ZPRZ, UMAXDT, QNET)과 중복	NORMALIZED LOAD (1.0 = FULL LOAD).
+603	FERR	VTURBS	internal	exclude	제어기 오차·편차 신호(내부 계산)	TURBINE SPEED ERROR.
+604	FAERR	VTURBS	internal	exclude	제어기 오차·편차 신호(내부 계산)	TURBINE ECCELERATION ERROR.
+605	FAINTG	VTURBS	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	INTEGRATION OF TURBIN ACC ERROR.
+606	FDEV	VTURBS	internal	exclude	제어기 오차·편차 신호(내부 계산)	TURBINE SPEED DEVIATION.
+608	QLERR	VTURBS	internal	exclude	제어기 오차·편차 신호(내부 계산)	TURBINE LOAD ERROR.
+609	QLRERR	VTURBS	internal	exclude	제어기 오차·편차 신호(내부 계산)	TURBINE LOAD RATE ERROR.
+610	QLRINTG	VTURBS	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	INTEGRATIONOF TURB LOAD RATE ERROR.
+611	QLDEV	VTURBS	internal	exclude	제어기 오차·편차 신호(내부 계산)	TURBINE LOAD DEVIATION.
+612	BFDEV	VTURBS	internal	exclude	제어기 오차·편차 신호(내부 계산)	TURBINE SPEED DEVIATION.
+613	BLDEV	VTURBS	internal	exclude	제어기 오차·편차 신호(내부 계산)	TURBINE LOAD DEVIATION.
+614	BDEV	VTURBS	internal	exclude	제어기 오차·편차 신호(내부 계산)	TURBINE CONT VLV POSI DEVIATION.
+615	BIDEV	VTURBS	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	INTEGRATION OF TB CNT VLV DEVIATION.
+635	KTLOVS	VELSYS	internal	exclude	시퀀스·지연 타이머(내부 카운터)	BLACK OUT SEQUENCE TIMER (LOSS OF OFF-SITE POWER).
+636	KTSIS	VELSYS	internal	exclude	시퀀스·지연 타이머(내부 카운터)	LOCA SEQUENCE TIMER (SAFETY INJECTION).
+639	KTLOVSC	VELSYS	internal	exclude	시퀀스·지연 타이머(내부 카운터)	BLACKOUT SEQUENCE TIMER IN CYCLE.
+640	KTSISC	VELSYS	internal	exclude	시퀀스·지연 타이머(내부 카운터)	LOCA SEQUENCE TIMER IN CYCLE.
+674	PCOND	VCONDV	run_varying	exclude	복수기 압력·진공·비응축가스: 같은 조건에서도 실행마다 값이 다름(테스트 2 vs 2b)	CONDENSER PRESS(PASCAL)
+681	HVXT	VCONDV	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPY OF STEAM TO VAC EXTINGUISHER (J/KG)
+688	ECOND	VCONDV	internal	exclude	질량·배치량(내부 적산값): 직접 측정 불가	MASS OF CONDENSATED WATER
+691	PVAC	VCONDV	run_varying	exclude	복수기 압력·진공·비응축가스: 같은 조건에서도 실행마다 값이 다름(테스트 2 vs 2b)	VACCUM PRESSURE (MM HG)
+693	FEICDP	VCONDV	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	INTEG. OF CDP SPEED ERROR.
+696	ECNDTK	VCONDV	internal	exclude	질량·배치량(내부 적산값): 직접 측정 불가	MASS OF WATER IN COND STOR TK (KG)
+697	EAFWTK	VCONDV	internal	exclude	질량·배치량(내부 적산값): 직접 측정 불가	MASS OF WATER IN AFW STOR TK(KG)
+704	PNCGAS	VCONDV	run_varying	exclude	복수기 압력·진공·비응축가스: 같은 조건에서도 실행마다 값이 다름(테스트 2 vs 2b)	PRESSURE OF NON CONDENSABLE GASES (KG/SM2)
+718	WFDW	VCDTFW	internal	review	최소유량·연결관 유량·설명이 애매한 유량: 계측기 여부 불확실	FOR FLOW TO EACH STM GENERATOR
+719	WHDTP	VCDTFW	internal	review	최소유량·연결관 유량·설명이 애매한 유량: 계측기 여부 불확실	FOR FLOW TO EACH STM GENERATOR
+758	WHPSRQA	VCDTFW	internal	exclude	요구 추기 증기유량(내부 계산)	REQUIRED HP A TB EXT STEAM FLOW (KG/SEC)
+759	WHPSRQB	VCDTFW	internal	exclude	요구 추기 증기유량(내부 계산)	REQUIRED HP B TB EXT STEAM FLOW (KG/SEC)
+762	TMPOMS	VCDTFW	internal	exclude	이전 스텝 값(lastpass/old)·임시 변수	TEMPORAY USE IN PROGRAM
+764	DELTAT	VCDTFW	status	exclude	시뮬레이터 시간·Run/Freeze·time step. 평가 CSV에는 시간 열이 없음	DELTA T * TIME SCALE
+787	WAFW12	VCDTFW	internal	review	최소유량·연결관 유량·설명이 애매한 유량: 계측기 여부 불확실	FLOW THROUGH THE LINE BTWN AFWP 1 AND 2.
+788	WAFW23	VCDTFW	internal	review	최소유량·연결관 유량·설명이 애매한 유량: 계측기 여부 불확실	FLOW THROUGH THE LINE BTWN AFWP 2 AND 3 (KG/SEC).
+832	FEIFWP	VCDTFW	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	FWP SPEED ERROR INTEGRATION
+833	FEIHDP	VCDTFW	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	INTEG. OF HT DRP PUMP SPEED.
+834	ZHDTKL	VCDTFW	internal	exclude	이전 스텝 값(lastpass/old)·임시 변수	LAST VALVE OF HTR DR TK LEVEL.
+840	DFFSGL	VCDTFW	internal	exclude	제어기 오차·편차 신호(내부 계산)	DIFFERENCE STM GEN LEVEL WITH SET PNT.
+841	DFFFW	VCDTFW	internal	exclude	제어기 오차·편차 신호(내부 계산)	DOFFEREMCE BTWN FW AND MAIN STM FLOW.
+843	EHDTK	VCDTFW	internal	exclude	질량·배치량(내부 적산값): 직접 측정 불가	TOTAL MASS OF WATER IN HTR DRN TK (KG)
+848	HAFWTB	VCDTFW	internal	exclude	엔탈피(J/kg): 직접 측정 불가	ENTHALPY OF STEAM TO AFW TB.
+849	WAFWS1	VCDTFW	internal	review	AFW 유량 설정값(제어기 설정)	AFW #1 FLOW SETPOINT
+850	WAFWS2	VCDTFW	internal	review	AFW 유량 설정값(제어기 설정)	AFW #2 FLOW SETPOINT
+851	WAFWS3	VCDTFW	internal	review	AFW 유량 설정값(제어기 설정)	AFW #3 FLOW SETPOINT
+855	WAWIER	VCDTFW	internal	exclude	제어기 적분기·오차·lastpass 값(내부 신호)	INTEGRATION OF AFW FLOW ERROR.
+856	CNTFW	VCDTFW	internal	exclude	시퀀스·지연 타이머(내부 카운터)	COUNTER OF TIME AFTER FW PUMP TRIP.
+857	RKCMV	VCDTFW	internal	exclude	유동 저항 계수	RESISTANCE OF MINIMUM FLOW VALVE OF CONDENSER PUMP.
+858	RKFMV	VCDTFW	internal	exclude	유동 저항 계수	RESISTANCE OF MINIMUM FLOW VALVE OF FW PUMP.
+859	WCPMIN	VCDTFW	dummy	exclude	설명이 DUMMY/NOT USED/없음	DUMMY.
+860	WCDP	VCDTFW	dummy	exclude	설명이 DUMMY/NOT USED/없음	DUMMY.
+861	WFPMIN	VCDTFW	dummy	exclude	설명이 DUMMY/NOT USED/없음	DUMMY.
+862	PAFWP	VCDTFW	dummy	exclude	설명이 DUMMY/NOT USED/없음	DUMMY.
+863	WGLST	VCDTFW	dummy	exclude	설명이 DUMMY/NOT USED/없음	DUMMY.
+872	KPRHFT	VPRTEC	internal	exclude	시퀀스·지연 타이머(내부 카운터)	HIGH FLUX POWER RATE TIMER.
+873	KBNETM	VPRTEC	internal	exclude	시퀀스·지연 타이머(내부 카운터)	LOSS OF VOLTAGE IN RCP TIME DELAY COUNTER.
+876	PWRHFX	VPRTEC	internal	exclude	이전 스텝 값(lastpass/old)·임시 변수	POWER RANGE FLUX LASTPASS FOR HIGH RATE.
+877	PSGLP	VPRTEC	internal	exclude	이전 스텝 값(lastpass/old)·임시 변수	S/G PRESSURE LASTPASS FOR PRESS RATE.
+879	UNORDT	VPRTEC	internal	exclude	0~1 정규화 값: 같은 물리량의 계측값(ZSGN*, ZPRZ, UMAXDT, QNET)과 중복	NORMALIZED AUCTIONEERED HIGH DELTA-T
+881	UAVLMO	VPRTEC	internal	exclude	이전 스텝 값(lastpass/old)·임시 변수	OLD AVERAGE LEG TEMPERATURE.
+884	TDTOLD	VMIXED	status	exclude	시뮬레이터 시간·Run/Freeze·time step. 평가 CSV에는 시간 열이 없음	OLD VALUE OF TDELTA.
+885	TDELTAM	VMIXED	status	exclude	시뮬레이터 시간·Run/Freeze·time step. 평가 CSV에는 시간 열이 없음	AMIN(TDELTAO, TDELTA).
+886	TIMSIM	VMIXED	status	exclude	시뮬레이터 시간·Run/Freeze·time step. 평가 CSV에는 시간 열이 없음	SIMULATOR TIME(S)
+889	KLAMPO110	lamp	preop	exclude	PORV MANUAL 전환 흔적(테스트 3 C에서 사전 조작 여부만으로 처음부터 값이 다름)	PORV MANUAL
+897	KLAMPO250	alarm	preop	exclude	터빈 부하 제어 MANUAL 전환 흔적(테스트 3 C)	MW ACTUAL(GEN OUTPUT) MANUAL
+900	KLAMPO253	alarm	run_varying	exclude	깜빡이는 경보(BANK D FULL ROD WITHDRAWN): 실행마다 위상이 다름	ALARM: CONTROL BANK D FULL ROD WITHDRAWL(220 STEPS)
