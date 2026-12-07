@@ -1,0 +1,5 @@
+file,reason
+AXBD_s002_i151_r05,val AXBD_s002_i140_r02와 11초 차이
+AXBD_s002_i147_r05,val AXBD_s002_i140_r02와 7초 차이
+AXBD_s003_i099_r05,test AXBD_s003_i101_r02와 주입 2초 차이 (같은 강도·startA 직후)
+AXBD_s003_i110_r05,"test AXBD_s003_i101_r02와 9초, val AXBD_s003_i124_r01과 14초 차이"
