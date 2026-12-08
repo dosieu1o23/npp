@@ -129,3 +129,90 @@ NORMAL_pPORV150_r01,val,v4,NORMAL,수동 전환만 있는 정상(150초 전환).
 NORMAL_pTBN150_r01,val,v4,NORMAL,수동 전환만 있는 정상(150초 전환). 전환 직후 오경보 점검. 같은 상황의 60초 전환(v3)은 train
 AXBD_s003_i163_r03,train,v4,AXBD[LK],약한 AXBD s003 보강. v2의 s003 두 개는 모두 val이라 train에 없었음
 AXBD_s006_i131_r02,val,v4,AXBD[LK],AXBD s006. v2의 s006은 test에만 있어서 val에서 잴 run이 필요
+NORMAL_long3000_r01_a,train,v5,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_long3000_r01_b,train,v5,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_long3000_r01_c,train,v5,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_long3000_r01_d,late,v5,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+NORMAL_long3000_r01_e,train,v5,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s004_i062_r01_d900,late,v5,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+LTDN_s003_i141_r01_d900,late,v5,LTDN[LK],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+LTHX_s003_i165_r01_d900,late,v5,LTHX[LK],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+POSRV_s0.015_i110_r01_d900,late,v5,POSRV[VO],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+TCS_s003_i116_r01_d900,late,v5,TCS[VC],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+AXBD_s003_i165_r01_d1350,train,v5,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTDN_s002_i131_r01_d1350,train,v5,LTDN[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTHX_s002_i143_r01_d1350,train,v5,LTHX[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+POSRV_s0.01_i147_r01_d1350,train,v5,POSRV[VO],기록 시작이 늦은 고장·정상(팀원 분할 train)
+TCS_s002_i069_r01_d1350,train,v5,TCS[VC],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s004_i136_r05_d500,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_AXBD_s004_i136_r05_d500,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTDN_s003_i166_r05_d500,train,v5b,LTDN[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTDN_s003_i166_r05_d500,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTHX_s003_i068_r05_d500,train,v5b,LTHX[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTHX_s003_i068_r05_d500,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+POSRV_s0.02_i156_r05_d500,train,v5b,POSRV[VO],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_POSRV_s0.02_i156_r05_d500,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+TCS_s002_i094_r05_d500,train,v5b,TCS[VC],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_TCS_s002_i094_r05_d500,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s005_i143_r05_d700,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_AXBD_s005_i143_r05_d700,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTDN_s004_i170_r05_d700,train,v5b,LTDN[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTDN_s004_i170_r05_d700,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTHX_s004_i100_r05_d700,train,v5b,LTHX[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTHX_s004_i100_r05_d700,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+POSRV_s0.01_i129_r05_d700,train,v5b,POSRV[VO],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_POSRV_s0.01_i129_r05_d700,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+TCS_s003_i163_r05_d700,train,v5b,TCS[VC],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_TCS_s003_i163_r05_d700,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s003_i171_r05_d1150,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_AXBD_s003_i171_r05_d1150,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTDN_s002_i175_r05_d1150,train,v5b,LTDN[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTDN_s002_i175_r05_d1150,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTHX_s002_i104_r05_d1150,train,v5b,LTHX[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTHX_s002_i104_r05_d1150,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+POSRV_s0.015_i109_r05_d1150,train,v5b,POSRV[VO],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_POSRV_s0.015_i109_r05_d1150,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+TCS_s004_i154_r05_d1150,train,v5b,TCS[VC],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_TCS_s004_i154_r05_d1150,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s004_i091_r05_d1600,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_AXBD_s004_i091_r05_d1600,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTDN_s003_i062_r05_d1600,train,v5b,LTDN[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTDN_s003_i062_r05_d1600,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTHX_s003_i118_r05_d1600,train,v5b,LTHX[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTHX_s003_i118_r05_d1600,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+POSRV_s0.02_i141_r05_d1600,train,v5b,POSRV[VO],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_POSRV_s0.02_i141_r05_d1600,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+TCS_s002_i164_r05_d1600,train,v5b,TCS[VC],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_TCS_s002_i164_r05_d1600,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s005_i099_r05_d2000,late,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+NORMAL_pre_AXBD_s005_i099_r05_d2000,late,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+LTDN_s004_i067_r05_d2000,late,v5b,LTDN[LK],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+NORMAL_pre_LTDN_s004_i067_r05_d2000,late,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+LTHX_s004_i119_r05_d2000,late,v5b,LTHX[LK],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+NORMAL_pre_LTHX_s004_i119_r05_d2000,late,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+POSRV_s0.01_i123_r05_d2000,late,v5b,POSRV[VO],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+NORMAL_pre_POSRV_s0.01_i123_r05_d2000,late,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+TCS_s003_i142_r05_d2000,late,v5b,TCS[VC],기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+NORMAL_pre_TCS_s003_i142_r05_d2000,late,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점
+AXBD_s006_i169_r05_d1150,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_AXBD_s006_i169_r05_d1150,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTDN_s008_i141_r05_d1150,train,v5b,LTDN[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTDN_s008_i141_r05_d1150,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTHX_s005_i153_r05_d1150,train,v5b,LTHX[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTHX_s005_i153_r05_d1150,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s006_i175_r05_d1600,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_AXBD_s006_i175_r05_d1600,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTDN_s008_i160_r05_d1600,train,v5b,LTDN[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTDN_s008_i160_r05_d1600,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+LTHX_s008_i166_r05_d1600,train,v5b,LTHX[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_pre_LTHX_s008_i166_r05_d1600,train,v5b,NORMAL,기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s004_i086_r05,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s004_i168_r05,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s005_i081_r05,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s005_i069_r05,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s003_i062_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s003_i180_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s002_i105_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s002_i170_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s004_i140_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+AXBD_s005_i125_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)

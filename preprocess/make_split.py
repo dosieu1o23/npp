@@ -1,14 +1,19 @@
 #!/usr/bin/env python3
-"""train/val/test 분할: v2 + v3 + v4 → data/split_all.csv (열: file, split, ver, label, reason)
+"""train/val/test 분할: v2 + v3 + v4 + v5 + v5b → data/split_all.csv (열: file, split, ver, label, reason)
 
 원칙
 - v2 91개는 data/split_v2.csv 그대로 둔다(train 58 / val 23 / test 10).
   test 10개는 기준선(391pt)과 비교하려고 고정한다. 새 데이터는 test 에 넣지 않는다.
 - v3·v4 는 새 상황마다 "train 에서 가르칠 run" 과 "val 에서 잴 run" 을 나눈다. 같은 run 은 한 곳에만 둔다.
+- v5·v5b(v5c 포함)는 팀원(psh)의 후처리 결과(add/data/aop_v5/, add/scripts/make_metadata_v5*.py)를 쓴다.
+  팀원 분할(split_v5.csv, split_v5b.csv)의 train 은 train, test 는 late 로 둔다.
+  val 30개와 test(v2 10개)는 바꾸지 않는다. v5b 중 기존 val·test 와 거의 같은 AXBD 4개는
+  팀원 후처리에서 이미 빠져 있다(add/data/aop_v5/logs_v5b/excluded_v5b.csv).
 - split 값
     train   : 학습
     val     : early stopping, 확정 규칙 선택, 실험 비교
     test    : 마지막에 한 번 채점
+    late    : 기록이 늦게 시작한 held-out(v5 d900, v5b d2000 위상). 학습·선택에 쓰지 않고 따로 채점만 한다
     extra   : 학습·규칙 선택에 쓰지 않고 따로 점검만 한다(평가와 다른 조건)
     exclude : 쓰지 않는다
 
@@ -21,6 +26,8 @@ import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
+ADD_V5 = os.path.join(ROOT, "add", "data", "aop_v5")
+META_DIR = {"v5": ADD_V5, "v5b": ADD_V5}   # 버전별 metadata 폴더. 여기에 없는 버전은 data/
 
 R_SWITCH_TR = "수동 전환만 있는 정상(60초 전환). 같은 상황의 150초 전환(v4)은 val"
 R_SWITCH_VA = "수동 전환만 있는 정상(150초 전환). 전환 직후 오경보 점검. 같은 상황의 60초 전환(v3)은 train"
@@ -71,6 +78,10 @@ V4 = {  # 팀원 제안(aop_v4/SCENARIOS_V4.md) 그대로
 }
 
 
+R_TEAM = {"train": ("train", "기록 시작이 늦은 고장·정상(팀원 분할 train)"),
+          "test": ("late", "기록 시작이 늦은 고장·정상(팀원 분할 test). test(v2 10개)는 고정이라 late 로 따로 채점")}
+
+
 def assign(ver, rules):
     m = pd.read_csv(os.path.join(DATA, f"metadata_{ver}.csv"), usecols=["file", "label"])
     rows, unknown = [], []
@@ -89,18 +100,36 @@ def assign(ver, rules):
     return rows
 
 
+def assign_team(ver):
+    # 팀원 분할(split_{ver}.csv)을 따른다: train → train, test → late
+    d = META_DIR[ver]
+    m = pd.read_csv(os.path.join(d, f"metadata_{ver}.csv"), usecols=["file", "label"])
+    sp = pd.read_csv(os.path.join(d, f"split_{ver}.csv"), usecols=["file", "split"]).set_index("file").split
+    rows, bad = [], []
+    for f, lab in zip(m.file, m.label):
+        if sp.get(f) not in R_TEAM:
+            bad.append((f, sp.get(f)))
+            continue
+        s, why = R_TEAM[sp[f]]
+        rows.append(dict(file=f, split=s, ver=ver, label=lab, reason=why))
+    stale = set(sp.index) - set(m.file)
+    if bad or stale:
+        sys.exit(f"{ver}: 분할 없는(또는 모르는) run {bad}, metadata에 없는 분할 {sorted(stale)}")
+    return rows
+
+
 def main():
     v2 = pd.read_csv(os.path.join(DATA, "split_v2.csv"))
     rows = [dict(file=f, split=s, ver="v2", label=lab, reason="v2 분할 그대로")
             for f, s, lab in zip(v2.file, v2.split, v2.label)]
-    rows += assign("v3", V3) + assign("v4", V4)
+    rows += assign("v3", V3) + assign("v4", V4) + assign_team("v5") + assign_team("v5b")
     out = pd.DataFrame(rows)
     if out.file.duplicated().any():
         sys.exit(f"이름 중복: {out.file[out.file.duplicated()].tolist()}")
     path = os.path.join(DATA, "split_all.csv")
     out.to_csv(path, index=False, lineterminator="\n", encoding="utf-8-sig")  # BOM: Excel에서 한글이 깨지지 않게
     print(f"{os.path.relpath(path, ROOT)}: {len(out)}행")
-    order = ["train", "val", "test", "extra", "exclude"]
+    order = ["train", "val", "test", "late", "extra", "exclude"]
     print(pd.crosstab(out.label, out.split, margins=True).reindex(columns=order + ["All"], fill_value=0))
     print(pd.crosstab(out.ver, out.split, margins=True).reindex(columns=order + ["All"], fill_value=0))
 

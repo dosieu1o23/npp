@@ -19,6 +19,7 @@
 | 지킬 조건 | 정상 오경보 합(val 정상 3개 + NORMAL_r01 노이즈 2 % + sample_NORMAL)이 늘지 않을 것. 목표는 0 | 7장 표, `experiments.csv` |
 | 실험별 목표 | 아래 계획 표의 "목표" | 7장 마지막 표(val에서 틀린 run) |
 | 보조 | val 정답·미탐지·오경보 수, 평균 지연, AXBD 지연, extra(ic1) 오경보(참고만) | `experiments.csv` |
+| 보조(C부터) | late 점수: 기록이 늦게 시작한 held-out 16개(v5 d900 · v5b d2000 위상, 고장 10 + 정상 6), 노이즈 0/1/2 % 평균, 만점 150. 선택에 쓰지 않고 늦게 시작한 run에 강해졌는지만 본다 | 7장, `experiments.csv` |
 | 기록만 | test 점수(노이즈 3종 합, 만점 450), test 지연 | 8장, `experiments.csv` |
 
 - **채택**: 주 지표가 오르고 + 정상 오경보가 늘지 않고 + 목표가 좋아지면 채택. 다음 실험의 기준이 된다. 아니면 기각하고 이유를 실험 기록에 적는다.
@@ -82,10 +83,10 @@
 - 참고: 정상에서 WCHGNO − WNETCH ≈ −0.94로 거의 일정하고, v2 AXBD 21개는 모두 주입 1초 안에 벗어나며, 다른 고장에서는 움직이지 않는다. 차이를 직접 계산해 넣는 방식은 `diagnoser.py`도 바꿔야 하므로, 두 변수를 그대로 넣어서 충분하면 하지 않는다.
 
 ### C_v5
-- [ ] v5b 생산이 끝났는지 확인하고 원본을 `data/aop_v5/`로 가져온다
-- [ ] `preprocess/make_metadata_v3.py`에 v5 추가: 앞부분 자르기(d500~d2000), NORMAL_long3000 조각
-- [ ] 분할 결정: val은 그대로 둔다. 늦게 시작한 고장 일부를 별도 test로 둘지 정한다(그러면 노트북에 따로 채점하는 부분이 필요)
-- [ ] `preprocess/make_split.py`에 v5 규칙 추가 → `split_all.csv`
+- [x] v5b 생산이 끝났는지 확인하고 원본을 `data/aop_v5/`로 가져온다(12/7 팀원 커밋으로 들어옴. v5b 39개 + v5c 6개)
+- [x] ~~`preprocess/make_metadata_v3.py`에 v5 추가~~ → 팀원(psh) 후처리 결과(`add/data/aop_v5/`, `add/scripts/make_metadata_v5*.py`)를 그 자리에서 읽기로 함(12/8). 열과 onset 계산이 우리 v3 결과와 같고, d300 자르는 위치만 1행 다르다. 늦게 시작한 정상 조각(`NORMAL_pre_*`), v5b 중복 4개 제외도 들어 있다
+- [x] 분할 결정: val·test는 그대로. 팀원 분할의 test(v5 d900, v5b d2000 위상)는 `late`로 두고 7장에서 따로 채점한다(선택에 안 씀). 노트북에 `DATA_DIRS`(버전별 폴더)와 late 채점 추가
+- [x] `preprocess/make_split.py`에 v5·v5b 규칙 추가 → `split_all.csv`(train 82 → 153, late 16. 기존 행은 그대로)
 - [ ] 실행하고 기록
 
 ### D_rule
