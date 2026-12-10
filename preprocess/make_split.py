@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""train/val/test 분할: v2 + v3 + v4 + v5 + v5b → data/split_all.csv (열: file, split, ver, label, reason)
+"""train/val/test 분할: v2 + v3 + v4 + v5 + v5b + v1 → data/split_all.csv (열: file, split, ver, label, reason)
 
 원칙
 - v2 91개는 data/split_v2.csv 그대로 둔다(train 58 / val 23 / test 10).
@@ -9,10 +9,14 @@
   팀원 분할(split_v5.csv, split_v5b.csv)의 train 은 train, test 는 late 로 둔다.
   val 30개와 test(v2 10개)는 바꾸지 않는다. v5b 중 기존 val·test 와 거의 같은 AXBD 4개는
   팀원 후처리에서 이미 빠져 있다(add/data/aop_v5/logs_v5b/excluded_v5b.csv).
+- v1(snapshot1 = ic1에서 시작한 v2와 같은 시나리오, preprocess/make_v1.py가 data/에 복사, 이름 끝 _ic1)은 v2 짝의 분할을 따른다
+  (같은 시나리오가 학습과 시험에 함께 들어가지 않게). v2 짝이 val·test → test(ic1 고장 시험, 12/10 계획 6),
+  v2 짝이 train → train_ic1, NORMAL_r01_ic1 → exclude(NORMAL_long900_r01_ic1과 같은 ic1 정상 궤적).
 - split 값
     train   : 학습
     val     : early stopping, 확정 규칙 선택, 실험 비교
-    test    : 마지막에 한 번 채점
+    test    : 마지막에 한 번 채점(v2 10개 + v1 ic1 고장 32개. 노트북은 late·extra와 함께 채점한다)
+    train_ic1 : v2 짝이 train인 v1. 기본은 학습에 안 쓰고, train.ipynb 설정 TRAIN_IC1 = True일 때만 학습
     late    : 기록이 늦게 시작한 held-out(v5 d900, v5b d2000 위상). 학습·선택에 쓰지 않고 따로 채점만 한다
     extra   : 학습·규칙 선택에 쓰지 않고 따로 점검만 한다(평가와 다른 조건)
     exclude : 쓰지 않는다
@@ -118,18 +122,35 @@ def assign_team(ver):
     return rows
 
 
+def assign_v1():
+    # v1(이름 끝 _ic1)은 v2 짝의 분할을 따른다: val·test → test, train → train_ic1
+    m = pd.read_csv(os.path.join(DATA, "metadata_v1.csv"), usecols=["file", "label"])
+    v2 = pd.read_csv(os.path.join(DATA, "split_v2.csv")).set_index("file").split
+    rows = []
+    for f, lab in zip(m.file, m.label):
+        twin = f[:-len("_ic1")]
+        if f == "NORMAL_r01_ic1":
+            sp, why = "exclude", "v1 정상(snapshot1, 478초). NORMAL_long900_r01_ic1(extra)과 같은 궤적이라 쓰지 않음"
+        elif v2[twin] in ("val", "test"):
+            sp, why = "test", f"ic1(snapshot1)에서 시작한 고장. v2 짝 {twin}이 {v2[twin]}라 ic1 고장 시험으로 둠"
+        else:
+            sp, why = "train_ic1", f"ic1(snapshot1)에서 시작한 고장. v2 짝 {twin}이 train. TRAIN_IC1 = True일 때만 학습"
+        rows.append(dict(file=f, split=sp, ver="v1", label=lab, reason=why))
+    return rows
+
+
 def main():
     v2 = pd.read_csv(os.path.join(DATA, "split_v2.csv"))
     rows = [dict(file=f, split=s, ver="v2", label=lab, reason="v2 분할 그대로")
             for f, s, lab in zip(v2.file, v2.split, v2.label)]
-    rows += assign("v3", V3) + assign("v4", V4) + assign_team("v5") + assign_team("v5b")
+    rows += assign("v3", V3) + assign("v4", V4) + assign_team("v5") + assign_team("v5b") + assign_v1()
     out = pd.DataFrame(rows)
     if out.file.duplicated().any():
         sys.exit(f"이름 중복: {out.file[out.file.duplicated()].tolist()}")
     path = os.path.join(DATA, "split_all.csv")
     out.to_csv(path, index=False, lineterminator="\n", encoding="utf-8-sig")  # BOM: Excel에서 한글이 깨지지 않게
     print(f"{os.path.relpath(path, ROOT)}: {len(out)}행")
-    order = ["train", "val", "test", "late", "extra", "exclude"]
+    order = ["train", "val", "test", "late", "extra", "train_ic1", "exclude"]
     print(pd.crosstab(out.label, out.split, margins=True).reindex(columns=order + ["All"], fill_value=0))
     print(pd.crosstab(out.ver, out.split, margins=True).reindex(columns=order + ["All"], fill_value=0))
 

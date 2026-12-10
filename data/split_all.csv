@@ -216,3 +216,93 @@ AXBD_s002_i105_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀
 AXBD_s002_i170_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
 AXBD_s004_i140_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
 AXBD_s005_i125_r06,train,v5b,AXBD[LK],기록 시작이 늦은 고장·정상(팀원 분할 train)
+NORMAL_r01_ic1,exclude,v1,NORMAL,"v1 정상(snapshot1, 478초). NORMAL_long900_r01_ic1(extra)과 같은 궤적이라 쓰지 않음"
+POSRV_s0.1_i120_r01_ic1,test,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.1_i120_r01이 test라 ic1 고장 시험으로 둠
+TCS_s030_i136_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s030_i136_r01이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s001_i098_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s001_i098_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s010_i090_r02_ic1,test,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s010_i090_r02이 val라 ic1 고장 시험으로 둠
+LTHX_s020_i075_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s020_i075_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s050_i106_r01_ic1,test,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s050_i106_r01이 val라 ic1 고장 시험으로 둠
+LTDN_s050_i067_r01_ic1,test,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s050_i067_r01이 val라 ic1 고장 시험으로 둠
+LTDN_s010_i060_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s010_i060_r01이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.3_i150_r01_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.3_i150_r01이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s1_i079_r01_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s1_i079_r01이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.05_i166_r01_ic1,test,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.05_i166_r01이 val라 ic1 고장 시험으로 둠
+AXBD_s003_i124_r01_ic1,test,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s003_i124_r01이 val라 ic1 고장 시험으로 둠
+LTDN_s003_i101_r01_ic1,test,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s003_i101_r01이 val라 ic1 고장 시험으로 둠
+AXBD_s100_i128_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s100_i128_r01이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.02_i146_r01_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.02_i146_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTDN_s100_i140_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s100_i140_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTDN_s020_i113_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s020_i113_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s050_i173_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s050_i173_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s020_i071_r02_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s020_i071_r02이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s003_i114_r01_ic1,test,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s003_i114_r01이 val라 ic1 고장 시험으로 둠
+LTHX_s003_i142_r01_ic1,test,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s003_i142_r01이 val라 ic1 고장 시험으로 둠
+TCS_s010_i085_r01_ic1,test,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s010_i085_r01이 val라 ic1 고장 시험으로 둠
+LTHX_s100_i171_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s100_i171_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s010_i177_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s010_i177_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s020_i163_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s020_i163_r01이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s090_i093_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s090_i093_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s010_i158_r01_ic1,test,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s010_i158_r01이 val라 ic1 고장 시험으로 둠
+LTDN_s002_i082_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s002_i082_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s006_i086_r01_ic1,test,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s006_i086_r01이 test라 ic1 고장 시험으로 둠
+LTDN_s004_i131_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s004_i131_r01이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s007_i095_r01_ic1,test,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s007_i095_r01이 test라 ic1 고장 시험으로 둠
+TCS_s040_i149_r01_ic1,test,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s040_i149_r01이 val라 ic1 고장 시험으로 둠
+AXBD_s005_i171_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s005_i171_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s020_i143_r02_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s020_i143_r02이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s003_i101_r02_ic1,test,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s003_i101_r02이 val라 ic1 고장 시험으로 둠
+LTHX_s070_i162_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s070_i162_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s003_i119_r02_ic1,test,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s003_i119_r02이 val라 ic1 고장 시험으로 둠
+LTDN_s003_i166_r02_ic1,test,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s003_i166_r02이 val라 ic1 고장 시험으로 둠
+TCS_s020_i069_r01_ic1,test,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s020_i069_r01이 test라 ic1 고장 시험으로 둠
+LTDN_s001_i106_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s001_i106_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s085_i166_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s085_i166_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s015_i084_r01_ic1,test,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s015_i084_r01이 val라 ic1 고장 시험으로 둠
+LTHX_s040_i127_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s040_i127_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s007_i157_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s007_i157_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s030_i067_r01_ic1,test,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s030_i067_r01이 val라 ic1 고장 시험으로 둠
+LTDN_s008_i096_r01_ic1,test,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s008_i096_r01이 test라 ic1 고장 시험으로 둠
+LTDN_s040_i157_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s040_i157_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s006_i178_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s006_i178_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s010_i110_r03_ic1,test,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s010_i110_r03이 val라 ic1 고장 시험으로 둠
+LTDN_s020_i073_r02_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s020_i073_r02이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s020_i129_r03_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s020_i129_r03이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s010_i147_r02_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s010_i147_r02이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.07_i078_r01_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.07_i078_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s004_i100_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s004_i100_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s030_i069_r01_ic1,test,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s030_i069_r01이 test라 ic1 고장 시험으로 둠
+LTHX_s008_i107_r01_ic1,test,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s008_i107_r01이 test라 ic1 고장 시험으로 둠
+POSRV_s0.5_i166_r01_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.5_i166_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTDN_s015_i064_r01_ic1,test,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s015_i064_r01이 val라 ic1 고장 시험으로 둠
+POSRV_s0.2_i128_r01_ic1,test,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.2_i128_r01이 val라 ic1 고장 시험으로 둠
+POSRV_s0.03_i093_r01_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.03_i093_r01이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s003_i083_r02_ic1,test,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s003_i083_r02이 val라 ic1 고장 시험으로 둠
+AXBD_s002_i079_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s002_i079_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTDN_s006_i123_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s006_i123_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s012_i070_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s012_i070_r01이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.015_i154_r01_ic1,test,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.015_i154_r01이 val라 ic1 고장 시험으로 둠
+POSRV_s0.04_i082_r01_ic1,test,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.04_i082_r01이 test라 ic1 고장 시험으로 둠
+LTDN_s030_i138_r01_ic1,test,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s030_i138_r01이 test라 ic1 고장 시험으로 둠
+LTHX_s001_i093_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s001_i093_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTDN_s070_i111_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s070_i111_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTDN_s085_i144_r01_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s085_i144_r01이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s004_i127_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s004_i127_r01이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s075_i174_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s075_i174_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s015_i130_r01_ic1,test,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s015_i130_r01이 test라 ic1 고장 시험으로 둠
+TCS_s060_i121_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s060_i121_r01이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.005_i122_r01_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.005_i122_r01이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.01_i179_r01_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.01_i179_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTDN_s010_i173_r02_ic1,train_ic1,v1,LTDN[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTDN_s010_i173_r02이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.15_i137_r01_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.15_i137_r01이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s002_i071_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s002_i071_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s001_i152_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s001_i152_r01이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.05_i066_r02_ic1,test,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.05_i066_r02이 val라 ic1 고장 시험으로 둠
+AXBD_s070_i141_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s070_i141_r01이 train. TRAIN_IC1 = True일 때만 학습
+POSRV_s0.02_i110_r02_ic1,train_ic1,v1,POSRV[VO],ic1(snapshot1)에서 시작한 고장. v2 짝 POSRV_s0.02_i110_r02이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s001_i137_r02_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s001_i137_r02이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s015_i162_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s015_i162_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s008_i176_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s008_i176_r01이 train. TRAIN_IC1 = True일 때만 학습
+LTHX_s002_i078_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s002_i078_r01이 train. TRAIN_IC1 = True일 때만 학습
+AXBD_s004_i117_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s004_i117_r01이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s005_i112_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s005_i112_r01이 train. TRAIN_IC1 = True일 때만 학습
