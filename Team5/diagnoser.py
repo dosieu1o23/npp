@@ -9,12 +9,12 @@ AI사고진단 경진대회 제출 코드 (Team5, 5조)
      값 채널은 기본이 (값 − train 최소 기준) / 범위다. config input.value_channel = 'relative'이면
      "시나리오 처음 10초 평균(기준값)과의 차이"로 바꾼다(센서가 통째로 치우치거나 배율이 걸려도 기준값에 같이 들어가 빠진다).
   3) CNN 3개에 넣고 확률을 평균한다.      → 라벨 6개의 확률
-  4) 확정 규칙을 적용한다.               → 같은 고장이 확률 0.9 이상으로 15초 연속 1위면 확정
+  4) 확정 규칙을 적용한다.               → 같은 고장이 확률 0.9 이상으로 12초 연속 1위면 확정
      config에 confirm_rule.fast가 있으면 예외를 둔다(예: POSRV는 확률 0.99 이상으로 3초 연속 1위여도 확정.
-     POSRV가 크게 열리면 15초가 되기 전에 원자로가 트립해 평가가 끝나기 때문이다).
+     POSRV가 크게 열리면 12초가 되기 전에 원자로가 트립해 평가가 끝나기 때문이다).
      config에 confirm_rule.clean이 있으면 처음 60초로 노이즈 유무를 한 번 판단한다(대회는 60~180초에 고장을
      주입하므로 이 60초는 반드시 정상이다). 어느 변수에도 노이즈가 없으면(깨끗) 60초부터는 확률 0.9 이상으로
-     3초 연속 1위여도 확정한다(깨끗한 데이터에서는 확률이 흔들리지 않아 15초를 기다릴 이유가 없다).
+     3초 연속 1위여도 확정한다(깨끗한 데이터에서는 확률이 흔들리지 않아 12초를 기다릴 이유가 없다).
   config에 위 키(raw_variables·derived·value_channel·fast·clean)가 없으면 예전 진단기와 똑같이 계산한다.
 
 필요한 파일
@@ -90,7 +90,7 @@ class Diagnoser:
         self.value_mode = cfg['input'].get('value_channel', 'absolute')
         self.base_sec = cfg['input'].get('base_sec', 10)
         self.p_min = cfg['confirm_rule']['min_prob']      # 0.9
-        self.n_sec = cfg['confirm_rule']['consecutive_sec']   # 15
+        self.n_sec = cfg['confirm_rule']['consecutive_sec']   # 12
         # 빠른 확정 예외 {라벨: (최소 확률, 연속 초)}. 없으면(예전 config) 예외 없음
         self.fast = {k: (v['min_prob'], v['consecutive_sec']) for k, v in cfg['confirm_rule'].get('fast', {}).items()}
         # 깨끗할 때 규칙 {gate_sec, min_prob, consecutive_sec}. 없으면(예전 config) 쓰지 않음
@@ -207,7 +207,7 @@ class Diagnoser:
         return np.hstack([value, change])                        # (10, 2F)
 
     def _update_decision(self, prob):
-        """같은 고장 라벨이 확률 ≥ 0.9로 1위인 초가 15초 이어지면 확정.
+        """같은 고장 라벨이 확률 ≥ 0.9로 1위인 초가 12초(config의 consecutive_sec) 이어지면 확정.
         예외: fast에 있는 라벨(POSRV)은 확률 ≥ 0.99로 1위인 초가 3초 이어져도 확정.
         깨끗할 때(clean): gate_sec초부터는 확률 ≥ 0.9로 1위인 초가 3초 이어져도 확정."""
         top = int(prob.argmax())

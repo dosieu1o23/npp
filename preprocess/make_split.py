@@ -10,15 +10,16 @@
   val 30개와 test(v2 10개)는 바꾸지 않는다. v5b 중 기존 val·test 와 거의 같은 AXBD 4개는
   팀원 후처리에서 이미 빠져 있다(add/data/aop_v5/logs_v5b/excluded_v5b.csv).
 - v1(snapshot1 = ic1에서 시작한 v2와 같은 시나리오, preprocess/make_v1.py가 data/에 복사, 이름 끝 _ic1)은 v2 짝의 분할을 따른다
-  (같은 시나리오가 학습과 시험에 함께 들어가지 않게). v2 짝이 val·test → test(ic1 고장 시험, 12/10 계획 6),
+  (같은 시나리오가 학습과 시험에 함께 들어가지 않게). v2 짝이 val → val_ic1(12/11 계획 9-f), test → test(ic1 고장 시험, 12/10 계획 6),
   v2 짝이 train → train_ic1, NORMAL_r01_ic1 → exclude(NORMAL_long900_r01_ic1과 같은 ic1 정상 궤적).
 - split 값
     train   : 학습
     val     : early stopping, 확정 규칙 선택, 실험 비교
-    test    : 마지막에 한 번 채점(v2 10개 + v1 ic1 고장 32개. 노트북은 late·extra와 함께 채점한다)
+    val_ic1 : v2 짝이 val인 v1 고장 22개. 실험 비교에 쓴다(early stopping에는 안 씀)
+    test    : 마지막에 한 번 채점(v2 10개 + v1 ic1 고장 10개. 노트북은 late·extra와 함께 채점한다)
     train_ic1 : v2 짝이 train인 v1. 기본은 학습에 안 쓰고, train.ipynb 설정 TRAIN_IC1 = True일 때만 학습
     late    : 기록이 늦게 시작한 held-out(v5 d900, v5b d2000 위상). 학습·선택에 쓰지 않고 따로 채점만 한다
-    extra   : 학습·규칙 선택에 쓰지 않고 따로 점검만 한다(평가와 다른 조건)
+    extra   : 따로 점검만 한다(ic1 정상 900초). train.ipynb 설정 TRAIN_IC1_NORMAL > 0이면 학습에도 씀
     exclude : 쓰지 않는다
 
 사용 (저장소 맨 위에서): python preprocess/make_split.py
@@ -123,7 +124,7 @@ def assign_team(ver):
 
 
 def assign_v1():
-    # v1(이름 끝 _ic1)은 v2 짝의 분할을 따른다: val·test → test, train → train_ic1
+    # v1(이름 끝 _ic1)은 v2 짝의 분할을 따른다: val → val_ic1, test → test, train → train_ic1
     m = pd.read_csv(os.path.join(DATA, "metadata_v1.csv"), usecols=["file", "label"])
     v2 = pd.read_csv(os.path.join(DATA, "split_v2.csv")).set_index("file").split
     rows = []
@@ -131,7 +132,9 @@ def assign_v1():
         twin = f[:-len("_ic1")]
         if f == "NORMAL_r01_ic1":
             sp, why = "exclude", "v1 정상(snapshot1, 478초). NORMAL_long900_r01_ic1(extra)과 같은 궤적이라 쓰지 않음"
-        elif v2[twin] in ("val", "test"):
+        elif v2[twin] == "val":
+            sp, why = "val_ic1", f"ic1(snapshot1)에서 시작한 고장. v2 짝 {twin}이 val이라 ic1 val로 둠(계획 9-f)"
+        elif v2[twin] == "test":
             sp, why = "test", f"ic1(snapshot1)에서 시작한 고장. v2 짝 {twin}이 {v2[twin]}라 ic1 고장 시험으로 둠"
         else:
             sp, why = "train_ic1", f"ic1(snapshot1)에서 시작한 고장. v2 짝 {twin}이 train. TRAIN_IC1 = True일 때만 학습"
@@ -150,7 +153,7 @@ def main():
     path = os.path.join(DATA, "split_all.csv")
     out.to_csv(path, index=False, lineterminator="\n", encoding="utf-8-sig")  # BOM: Excel에서 한글이 깨지지 않게
     print(f"{os.path.relpath(path, ROOT)}: {len(out)}행")
-    order = ["train", "val", "test", "late", "extra", "train_ic1", "exclude"]
+    order = ["train", "val", "val_ic1", "test", "late", "extra", "train_ic1", "exclude"]
     print(pd.crosstab(out.label, out.split, margins=True).reindex(columns=order + ["All"], fill_value=0))
     print(pd.crosstab(out.ver, out.split, margins=True).reindex(columns=order + ["All"], fill_value=0))
 

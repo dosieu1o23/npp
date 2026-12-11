@@ -34,7 +34,7 @@ aop_local/
 │   ├── runs_v{1,2,3,4}/         시나리오 CSV (1초 1행, 학습용). v5·v5b는 add/data/aop_v5/
 │   ├── contest_format_v{1,2,3,4}/ 같은 시나리오의 평가 형식 CSV + answers.csv
 │   ├── metadata_v{1,2,3,4}.csv  시나리오별 라벨, 강도, 주입·증상 시작 시각, 트립 여부
-│   └── split_all.csv            시나리오 단위 분할 (train 153 / val 30 / test 42 / late 16 / extra 1 / train_ic1 57 / exclude 8)
+│   └── split_all.csv            시나리오 단위 분할 (train 153 / val 30 / val_ic1 22 / test 20 / late 16 / extra 1 / train_ic1 57 / exclude 8)
 └── kit/aop_contest_kit/         대회 스타터 키트 (수정하지 않음)
     ├── contest.py               점검·채점 프로그램
     └── samples/                 공식 샘플 (sample_NORMAL, sample_LTDN)
@@ -45,8 +45,8 @@ aop_local/
 - Colab: 이 폴더를 Google Drive의 `MyDrive/aop_local`에 올리고 `train.ipynb`를 열어 위에서부터 실행한다. 첫 코드 셀이 Drive 연결과 폴더 이동을 한다.
 
 셀 순서는 설정 → 데이터 확인 → 분할 → 정규화·윈도우 → 모델 구조 → 학습(또는 불러오기) → 확정 규칙 선택·val 채점 → test 평가 → 저장·대회 check다.
-- test(8장)는 묶음 4개를 함께 채점한다: v2 test 10(기준선과 같은 문제), late 16(기록이 늦게 시작), ic1 고장 32(v1: snapshot1에서 시작한 v2 짝), ic1 정상 1(900초와 처음 420초). test 전체 점수는 ic1 정상을 뺀 58개(만점 2340)다.
-- v1은 `previous_materials/`의 원본을 `python preprocess/make_v1.py`가 이름 끝에 `_ic1`을 붙여 `data/`로 복사한 것이다. v2 짝이 train인 57개(`train_ic1`)는 설정 `TRAIN_IC1 = True`일 때만 학습한다.
+- test(8장)는 묶음 4개를 함께 채점한다: v2 test 10(기준선과 같은 문제), late 16(기록이 늦게 시작), ic1 고장 10(v1: snapshot1에서 시작한 v2 짝), ic1 정상 1(900초와 처음 420초). test 전체 점수는 ic1 정상을 뺀 36개(만점 1350)다. 12/11까지의 기록은 58개(만점 2340)이고, 그중 ic1 고장 22개는 이제 `val_ic1`이다.
+- v1은 `previous_materials/`의 원본을 `python preprocess/make_v1.py`가 이름 끝에 `_ic1`을 붙여 `data/`로 복사한 것이다. v2 짝이 val인 22개(`val_ic1`)는 7장 끝에서 따로 채점하고, 실험은 val(405점) + ic1 val(330점)로 비교한다. v2 짝이 train인 57개(`train_ic1`)는 설정 `TRAIN_IC1 = True`일 때만 학습한다. ic1 정상 900초(`extra`)는 `TRAIN_IC1_NORMAL` > 0일 때만 학습한다.
 - 학습 없이 저장된 모델로 다시 채점만 하려면 설정의 `LOAD_FROM`에 실험 이름을 넣는다(6장 학습을 건너뛰고 `outputs/<LOAD_FROM>/Team5/model/`을 불러옴).
 - 실험마다 1장 설정 셀 맨 위의 `EXP`(이름)·`EXP_NOTE`(메모)를 바꾼다. 결과는 `outputs/<EXP>/`에 따로 저장되고 `outputs/experiments.csv`에 한 줄이 추가된다. 같은 이름이 이미 있으면 멈춘다(`OVERWRITE = True`면 덮어씀).
 - 마지막에 노트북을 저장(Cmd+S)하고 맨 끝 셀을 실행하면 출력이 들어 있는 노트북 사본이 `outputs/<EXP>/`에 남는다.
