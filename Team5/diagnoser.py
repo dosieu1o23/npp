@@ -12,11 +12,14 @@ AI사고진단 경진대회 제출 코드 (Team5, 5조)
   4) 확정 규칙을 적용한다.               → 같은 고장이 확률 0.9 이상으로 15초 연속 1위면 확정
      config에 confirm_rule.fast가 있으면 예외를 둔다(예: POSRV는 확률 0.99 이상으로 3초 연속 1위여도 확정.
      POSRV가 크게 열리면 15초가 되기 전에 원자로가 트립해 평가가 끝나기 때문이다).
-  config에 위 키(raw_variables·derived·value_channel·fast)가 없으면 예전 진단기와 똑같이 계산한다.
+     config에 confirm_rule.clean이 있으면 처음 60초로 노이즈 유무를 한 번 판단한다(대회는 60~180초에 고장을
+     주입하므로 이 60초는 반드시 정상이다). 어느 변수에도 노이즈가 없으면(깨끗) 60초부터는 확률 0.9 이상으로
+     3초 연속 1위여도 확정한다(깨끗한 데이터에서는 확률이 흔들리지 않아 15초를 기다릴 이유가 없다).
+  config에 위 키(raw_variables·derived·value_channel·fast·clean)가 없으면 예전 진단기와 똑같이 계산한다.
 
 필요한 파일
   model/config.json : 입력 변수, 창 길이, 확정 규칙 등 설정 (사람이 읽는 파일)
-  model/model.npz   : 학습된 숫자 (정규화 기준 + CNN 3개의 가중치)
+  model/model.npz   : 학습된 숫자 (정규화 기준 + CNN 3개의 가중치, clean이 있으면 노이즈 판별 문턱)
 
 TensorFlow 없이 numpy만 쓴다. 파일은 __init__에서 한 번만 읽는다.
 새 시나리오 진단: python diagnoser.py 시나리오.csv [초별결과.csv] → 첫 판정과 30초 간격 확률 요약
@@ -90,11 +93,17 @@ class Diagnoser:
         self.n_sec = cfg['confirm_rule']['consecutive_sec']   # 15
         # 빠른 확정 예외 {라벨: (최소 확률, 연속 초)}. 없으면(예전 config) 예외 없음
         self.fast = {k: (v['min_prob'], v['consecutive_sec']) for k, v in cfg['confirm_rule'].get('fast', {}).items()}
+        # 깨끗할 때 규칙 {gate_sec, min_prob, consecutive_sec}. 없으면(예전 config) 쓰지 않음
+        self.clean_rule = cfg['confirm_rule'].get('clean')
 
         w = np.load(os.path.join(folder, 'model', 'model.npz'))
         # 정규화: (값 − norm_low) / norm_scale. train 데이터의 최소·최대에 범위 10%씩 여유를 둔 값
         self.norm_low = w['norm_low']
         self.norm_scale = w['norm_scale']
+        if self.clean_rule is not None:
+            # 노이즈 판별(변수별): 처음 gate_sec초의 노이즈 크기가 gate_lim을 넘는 변수가 하나라도 있으면 노이즈 있음
+            self.gate_lim = w['gate_lim']
+            self.gate_ref = w['gate_ref']     # 값이 0 근처인 변수(경보·히터)의 크기 기준 = train 범위의 1 %
         # CNN 여러 개: 'm1_conv1_w' 같은 이름을 모델 번호별로 나눠 담는다
         self.models = []
         for i in range(1, cfg['model']['n_models'] + 1):
@@ -115,12 +124,21 @@ class Diagnoser:
         self.streak_sec = 0        # 그 라벨이 연속 1위인 초 수
         self.fast_label = None     # 빠른 확정 예외 라벨이 높은 확률로 연속 1위 중이면 그 라벨
         self.fast_sec = 0          # 그 초 수
+        self.t = -1                # 지금 시각 (시나리오 시작부터 초, 0부터)
+        self.first_rows = []       # 처음 gate_sec초의 값 (노이즈 판별용)
+        self.clean = False         # 처음 gate_sec초에 노이즈가 없었는가 (gate_sec초가 모여야 정해짐)
+        self.clean_label = None    # 깨끗할 때 규칙: 확률 ≥ min_prob로 연속 1위 중인 고장 라벨
+        self.clean_sec = 0         # 그 초 수 (처음부터 센다. 확정은 gate_sec초부터)
         self.decided = None        # 확정된 라벨 (한 번 정하면 끝까지 유지)
         self.prob = None           # 방금 계산한 확률 (probs()용)
 
     def step(self, x):
         # 1) 이번 초의 값 기록 (파생 변수 포함), 기준값 갱신
         self._push(x)
+        self.t += 1
+        # 1-2) 처음 gate_sec초가 다 모이면 노이즈 유무를 한 번 판단
+        if self.clean_rule is not None and self.t == self.clean_rule['gate_sec'] - 1:
+            self.clean = self._is_clean(np.array(self.first_rows))
 
         # 2) 모델 입력 만들기
         inp = self._make_input()
@@ -148,6 +166,17 @@ class Diagnoser:
             self.base_n += 1
         self.history.append(row)
         self.history = self.history[-(self.window + self.lag):]
+        if self.clean_rule is not None and len(self.first_rows) < self.clean_rule['gate_sec']:
+            self.first_rows.append(row)
+
+    def _is_clean(self, x):
+        """처음 gate_sec초 (T, F) → 어느 변수에도 노이즈가 없으면 True.
+        변수별 노이즈 크기 = 2차 차분의 표준편차(MAD로 추정: 밸브·경보가 한 번 바뀌는 계단에는 둔감)
+        / (√6 × max(|평균|, gate_ref)). 곱셈 노이즈 σ이면 약 σ가 된다. 한 변수라도 gate_lim을 넘으면 노이즈 있음."""
+        d2 = np.diff(x, 2, axis=0)
+        s = np.median(np.abs(d2 - np.median(d2, axis=0)), axis=0) * 1.4826
+        sigma = s / (np.sqrt(6) * np.maximum(np.abs(x).mean(axis=0), self.gate_ref))
+        return not bool((sigma > self.gate_lim).any())
 
     def _read(self, x):
         """{CNS 변수: 값} → 모델 입력 변수 순서의 값 목록. 파생 변수는 a − b로 계산."""
@@ -179,7 +208,8 @@ class Diagnoser:
 
     def _update_decision(self, prob):
         """같은 고장 라벨이 확률 ≥ 0.9로 1위인 초가 15초 이어지면 확정.
-        예외: fast에 있는 라벨(POSRV)은 확률 ≥ 0.99로 1위인 초가 3초 이어져도 확정."""
+        예외: fast에 있는 라벨(POSRV)은 확률 ≥ 0.99로 1위인 초가 3초 이어져도 확정.
+        깨끗할 때(clean): gate_sec초부터는 확률 ≥ 0.9로 1위인 초가 3초 이어져도 확정."""
         top = int(prob.argmax())
         f = self.fast.get(LABELS[top])
         if f is not None and prob[top] >= f[0]:             # 예외 라벨이 높은 확률로 1위
@@ -196,10 +226,20 @@ class Diagnoser:
                 self.streak_label, self.streak_sec = LABELS[top], 1
         else:                                               # 조건이 깨지면 처음부터
             self.streak_label, self.streak_sec = None, 0
+        c = self.clean_rule
+        if c is not None and top != 0 and prob[top] >= c['min_prob']:   # 깨끗할 때 규칙의 연속 (판별 전에도 센다)
+            if LABELS[top] == self.clean_label:
+                self.clean_sec += 1
+            else:
+                self.clean_label, self.clean_sec = LABELS[top], 1
+        else:
+            self.clean_label, self.clean_sec = None, 0
         if self.streak_sec >= self.n_sec:
             self.decided = self.streak_label
         elif f is not None and self.fast_sec >= f[1]:
             self.decided = self.fast_label
+        elif self.clean and self.t >= c['gate_sec'] and self.clean_sec >= c['consecutive_sec']:
+            self.decided = self.clean_label
 
 
 # ============================================================

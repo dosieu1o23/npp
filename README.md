@@ -73,6 +73,7 @@ aop_local/
 
 ## diagnoser.py
 - 대회 양식: `Diagnoser(folder)` → `variables()` / `reset()` / `step(x)` / `probs()`. TensorFlow 없이 numpy로 계산한다.
+- `model/config.json`의 `confirm_rule`에 `fast`(예: POSRV는 확률 ≥ 0.99로 3초 연속이어도 확정)나 `clean`(처음 60초에 어느 변수에도 노이즈가 없으면 60초부터 확률 ≥ 0.9로 3초 연속이어도 확정, 문턱은 `model.npz`의 `gate_lim`·`gate_ref`)이 있으면 그 규칙도 쓴다. 지금 `Team5/model/`(위 표)에는 둘 다 없다.
 - 새 시나리오 진단:
   ```bash
   python Team5/diagnoser.py 시나리오.csv              # 첫 판정 + 30초 간격 확률 요약
