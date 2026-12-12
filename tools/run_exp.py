@@ -130,6 +130,12 @@ for suffix, seeds in [('', '[0, 1, 2]'), ('_s345', '[3, 4, 5]')]:
     sd = '·'.join(re.findall(r'[0-9]', seeds))
     EXPS['G1_dchgnet' + suffix] = {'EXP': repr('G1_dchgnet' + suffix), 'LOAD_FROM': 'None', 'SEEDS': seeds, '_vars_add': G2 + ['D_CHG_NET'], '_patch': G1_PATCH,
                                    'EXP_NOTE': repr(f'G2_vars_add 설정(시드 {sd})에서 파생 변수 D_CHG_NET = WCHGNO − WNETCH 추가 (입력 38개, 요청 37개) (계획 10-2)')}
+# 계획 11 약점 6: POSRV 빠른 확정 0.99 × 3초 → 2초. G2 모델을 그대로 불러온다(재학습 없음)
+for suffix, seeds in [('', '[0, 1, 2]'), ('_s345', '[3, 4, 5]')]:
+    sd = '·'.join(re.findall(r'[0-9]', seeds))
+    EXPS['P2_posrv2' + suffix] = {'EXP': repr('P2_posrv2' + suffix), 'LOAD_FROM': repr('G2_vars_add' + suffix), 'SEEDS': seeds, '_vars_add': G2,
+                                  'RULE_FAST': "{'POSRV[VO]': (0.99, 2)}",
+                                  'EXP_NOTE': repr(f'G2_vars_add 모델(시드 {sd}) 그대로, POSRV 빠른 확정만 0.99 × 3초 → 2초 (계획 11 약점 6, 재학습 없음)')}
 VARS_END = "'WCHGNO', 'WNETCH']"
 
 
