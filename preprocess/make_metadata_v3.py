@@ -61,6 +61,9 @@ SRC = {
                slices={"NORMAL_long1500_r01": [150, 300, 450, 600, 750, 896]}),
     "v4": dict(base="psh_1204_shared/aop_v4", ref=("v3", "NORMAL_long1500_r01"),
                parts=[("scenarios_plan_v4.csv", "logs/batch_v4_runs.csv", "logs/v4_action")]),
+    "v6": dict(base="aop_v6", ref=("v3", "NORMAL_long1500_r01"),      # 한 번만 채점할 새 시험 데이터 (aop_v6/실행_지침.md)
+               parts=[("scenarios_plan_v6.csv", "logs/batch_v6_runs.csv", "logs/v6_action")],
+               slices={"NORMAL_long2400_r07_ic1": [900, 1350, 1791]}),   # 기록이 2391행이라 마지막 조각은 1800이 아니라 1791행부터
 }
 SLICE_ROWS = 600
 CUT_RE = re.compile(r"_d(\d+)$")      # _d300 = 앞 300초를 잘라낼 run

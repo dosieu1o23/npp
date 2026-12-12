@@ -1,0 +1,208 @@
+{
+ "input": {
+  "variables": [
+   "ZINST1",
+   "ZINST101",
+   "ZINST104",
+   "ZINST15",
+   "ZINST30",
+   "ZINST36",
+   "ZINST39",
+   "ZINST4",
+   "ZINST41",
+   "ZINST43",
+   "ZINST44",
+   "ZINST47",
+   "ZINST49",
+   "ZINST55",
+   "ZINST56",
+   "ZINST58",
+   "ZINST59",
+   "ZINST63",
+   "ZINST66",
+   "BTV143",
+   "KBHON",
+   "KLAMPO112",
+   "KLAMPO309",
+   "KLAMPO312",
+   "KSARW",
+   "QPRZ",
+   "UCCWNR",
+   "USUBMA",
+   "WDEMI",
+   "WLETDNO",
+   "WRHDT",
+   "WCHGNO",
+   "WNETCH"
+  ],
+  "window_sec": 10,
+  "change_lag_sec": 5,
+  "channels": "변수 33개 × [값, 값 − 5초 전 값] = 66채널",
+  "value_channel": "absolute",
+  "base_sec": 10,
+  "normalize": "값 채널 = (값 − norm_low) / norm_scale. 변화량 채널 = (값 − 5초 전 값) / norm_scale. norm은 train 최소·최대에 범위 10%씩 여유"
+ },
+ "model": {
+  "type": "1D-CNN",
+  "n_models": 6,
+  "ensemble": "같은 구조를 시드만 바꿔 학습한 모델들의 확률 평균",
+  "layers": [
+   "입력 (10, 66)",
+   "Conv1D 필터 32, 커널 3, relu → (8, 32)",
+   "Conv1D 필터 32, 커널 3, relu → (6, 32)",
+   "시간 방향 평균 → (32,)",
+   "Dense 20, relu → (20,)",
+   "Dense 6, softmax → 라벨 6개 확률"
+  ],
+  "params_per_model": 10258
+ },
+ "confirm_rule": {
+  "min_prob": 0.9,
+  "consecutive_sec": 12,
+  "fast": {
+   "POSRV[VO]": {
+    "min_prob": 0.99,
+    "consecutive_sec": 3
+   }
+  },
+  "clean": {
+   "gate_sec": 60,
+   "min_prob": 0.9,
+   "consecutive_sec": 3,
+   "noise_test": "처음 60초의 변수별 노이즈 크기 = 2차 차분의 MAD × 1.4826 / (√6 × max(|평균|, gate_ref))가 gate_lim(model.npz: train·val 깨끗한 데이터의 최대 × 3.0, 최소 0.0005)을 넘는 변수가 하나도 없으면 깨끗"
+  },
+  "rule": "같은 고장 라벨이 확률 ≥ 0.9로 12초 연속 1위면 확정, 이후 유지. 그 전에는 NORMAL. 예외: POSRV[VO]는 확률 ≥ 0.99로 3초 연속 1위여도 확정. 처음 60초에 노이즈가 없으면 60초부터 확률 ≥ 0.9로 3초 연속 1위여도 확정."
+ },
+ "training": {
+  "notebook": "train.ipynb",
+  "experiment": "E8_ic1_normal",
+  "note": "E7_gain_ic1 설정(시드 0·1·2)에 ic1 정상 900초(5벌)를 train에 더해 다시 학습 (계획 9-g)",
+  "data": {
+   "versions": [
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v5b",
+    "v1"
+   ],
+   "split_file": "split_all.csv",
+   "n_runs": {
+    "train": 211,
+    "val": 30,
+    "test": 20,
+    "late": 16
+   },
+   "train_ic1_used": true,
+   "train_ic1_normal_copies": 5
+  },
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "noise_augment": [
+   0.0,
+   0.005,
+   0.01,
+   0.02
+  ],
+  "augment_extra": [
+   [
+    "gain",
+    0.03,
+    0.0
+   ],
+   [
+    "gain",
+    0.03,
+    0.005
+   ],
+   [
+    "gain",
+    0.03,
+    0.01
+   ],
+   [
+    "gain",
+    0.03,
+    0.02
+   ]
+  ],
+  "normal_class_weight_x": 3.0,
+  "labels": "정상 = 정상 운전 + 주입 전 구간, 고장 = 증상 시작부터, 주입 후 증상 전 구간은 제외",
+  "optimizer": "Adam, learning rate 0.001",
+  "loss": "sparse categorical cross-entropy, class weight (balanced, NORMAL ×3.0)",
+  "batch_size": 256,
+  "max_epochs": 200,
+  "early_stopping": "val 중 v2 23개 run의 손실이 15 epoch 동안 낮아지지 않으면 멈추고, 가장 낮았던 epoch의 가중치로 되돌림",
+  "tensorflow": "2.22.0",
+  "per_model": [
+   {
+    "model": "m1",
+    "seed": 0,
+    "epochs_run": 41,
+    "best_epoch_saved": 26,
+    "val_loss": 0.0074,
+    "val_accuracy": 0.9989,
+    "train_seconds": 96.4
+   },
+   {
+    "model": "m2",
+    "seed": 1,
+    "epochs_run": 114,
+    "best_epoch_saved": 99,
+    "val_loss": 0.0033,
+    "val_accuracy": 0.9993,
+    "train_seconds": 271.6
+   },
+   {
+    "model": "m3",
+    "seed": 2,
+    "epochs_run": 68,
+    "best_epoch_saved": 53,
+    "val_loss": 0.0048,
+    "val_accuracy": 0.999,
+    "train_seconds": 157.8
+   },
+   {
+    "model": "m4",
+    "seed": 3,
+    "epochs_run": 77,
+    "best_epoch_saved": 62,
+    "val_loss": 0.0048,
+    "val_accuracy": 0.999,
+    "train_seconds": 177.8
+   },
+   {
+    "model": "m5",
+    "seed": 4,
+    "epochs_run": 71,
+    "best_epoch_saved": 56,
+    "val_loss": 0.0041,
+    "val_accuracy": 0.9992,
+    "train_seconds": 163.9
+   },
+   {
+    "model": "m6",
+    "seed": 5,
+    "epochs_run": 36,
+    "best_epoch_saved": 21,
+    "val_loss": 0.0085,
+    "val_accuracy": 0.9987,
+    "train_seconds": 83.3
+   }
+  ],
+  "loaded_from": [
+   "E8_ic1_normal",
+   "E8_ic1_normal_s345"
+  ],
+  "rescored_in": {
+   "experiment": "E11_ens6",
+   "note": "E8_N12와 같은 설정, 이미 학습한 모델 6개(시드 0~5)의 확률 평균 (계획 10-8, 재학습 없음)"
+  }
+ }
+}
