@@ -1,0 +1,27 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+cell  1    0.0s 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797082418.392660      33 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797082418.558858      33 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797082419.899788      33 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+cell  3    3.6s 
+cell  5    4.4s 
+cell  7    0.0s 
+cell  9    0.2s 
+E0000 00:00:1797082425.511471      33 cuda_platform.cc:57] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+=== Source Location Trace: === 
+external/xla/xla/stream_executor/cuda/cuda_status.cc:50
+
+cell 11    0.1s 
+cell 12    0.0s 
+cell 14    0.0s 
+cell 16    9.5s 
+cell 18    5.2s 
+cell 19    0.0s 
+cell 20    0.6s 
+cell 22    0.3s 
+cell 23   37.8s 
+cell 24   20.1s 
+끝 P2_posrv2 train.ipynb
