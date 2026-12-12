@@ -1,0 +1,9 @@
+											Operator Action Logging Data							
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Sys. Time	Sim. Time	                	C/N	SourcePage                               		DestinationPage                           	Object
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+03:43:32	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => FREEZE
+	0 : 0 : 0				N   	REMOTE CLIENT                           		MALFUNCTION                 			Malf Num =  Option = 16  Delay = 77
+03:43:35	0 : 0 : 0				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			FREEZE => RUN
+03:49:54	0 : 6 : 18				N   	REMOTE CLIENT                           		RUN_FREEZE SET              			RUN => FREEZE

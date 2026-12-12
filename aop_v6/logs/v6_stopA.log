@@ -1,0 +1,2912 @@
+
+### 2026-12-12T00:14:46 TCS_s010_i162_r07
+RtScheduler 3251041 killed...
+DCSReadComm 3251043 killed...
+DCSSendComm 3251044 killed...
+bihs_main 3251037 killed...
+ParamLog 3251042 killed...
+AlarmList 3251040 killed...
+HSIL 3251038 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3014673
+ removed segment:  3014674
+ removed segment:  3014676
+ removed segment:  3014678
+ removed segment:  3014679
+ removed segment:  3014680
+ removed segment:  3014672
+ removed segment:  3014675
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3014681
+ removed segment:  3014682
+ removed segment:  3014683
+ removed segment:  3014684
+ removed segment:  3014685
+ removed segment:  3014686
+ removed segment:  3014689
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3014691
+ removed segment:  3014692
+ removed segment:  3014693
+ removed segment:  3014694
+ removed segment:  3014695
+ removed segment:  3014696
+ removed segment:  3014697
+ removed segment:  3014690
+
+### 2026-12-12T00:27:19 LTDN_s009_i144_r07_d275
+RtScheduler 3251279 killed...
+DCSReadComm 3251283 killed...
+DCSSendComm 3251277 killed...
+bihs_main 3251276 killed...
+ParamLog 3251280 killed...
+AlarmList 3251284 killed...
+HSIL 3251281 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3014699
+ removed segment:  3014700
+ removed segment:  3014702
+ removed segment:  3014703
+ removed segment:  3014704
+ removed segment:  3014707
+ removed segment:  3014698
+ removed segment:  3014701
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3014708
+ removed segment:  3014709
+ removed segment:  3014710
+ removed segment:  3014711
+ removed segment:  3014712
+ removed segment:  3014713
+ removed segment:  3014714
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3014716
+ removed segment:  3014717
+ removed segment:  3014718
+ removed segment:  3014719
+ removed segment:  3047424
+ removed segment:  3047425
+ removed segment:  3047426
+ removed segment:  3014715
+
+### 2026-12-12T00:35:29 AXBD_s100_i158_r07
+RtScheduler 3251574 killed...
+DCSReadComm 3251568 killed...
+DCSSendComm 3251572 killed...
+bihs_main 3251567 killed...
+ParamLog 3251575 killed...
+AlarmList 3251570 killed...
+HSIL 3251569 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3047428
+ removed segment:  3047429
+ removed segment:  3047431
+ removed segment:  3047432
+ removed segment:  3047433
+ removed segment:  3047434
+ removed segment:  3047427
+ removed segment:  3047430
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3047435
+ removed segment:  3047436
+ removed segment:  3047437
+ removed segment:  3047439
+ removed segment:  3047440
+ removed segment:  3047441
+ removed segment:  3047442
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3047444
+ removed segment:  3047446
+ removed segment:  3047447
+ removed segment:  3047448
+ removed segment:  3047449
+ removed segment:  3047450
+ removed segment:  3047451
+ removed segment:  3047443
+
+### 2026-12-12T00:55:03 POSRV_s0.87_i130_r07_d994
+RtScheduler 3251778 killed...
+DCSReadComm 3251783 killed...
+DCSSendComm 3251784 killed...
+bihs_main 3251776 killed...
+ParamLog 3251777 killed...
+AlarmList 3251779 killed...
+HSIL 3251780 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3047453
+ removed segment:  3047454
+ removed segment:  3047458
+ removed segment:  3047459
+ removed segment:  3047460
+ removed segment:  3047461
+ removed segment:  3047452
+ removed segment:  3047457
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3047462
+ removed segment:  3047463
+ removed segment:  3047464
+ removed segment:  3047465
+ removed segment:  3047466
+ removed segment:  3047467
+ removed segment:  3047468
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3047470
+ removed segment:  3047471
+ removed segment:  3047472
+ removed segment:  3047475
+ removed segment:  3047476
+ removed segment:  3047477
+ removed segment:  3047478
+ removed segment:  3047469
+
+### 2026-12-12T01:03:03 POSRV_s0.012_i148_r07
+RtScheduler 3252141 killed...
+DCSReadComm 3252142 killed...
+DCSSendComm 3252137 killed...
+bihs_main 3252133 killed...
+ParamLog 3252134 killed...
+AlarmList 3252136 killed...
+HSIL 3252135 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3047480
+ removed segment:  3047481
+ removed segment:  3047483
+ removed segment:  3047484
+ removed segment:  3047485
+ removed segment:  3047486
+ removed segment:  3047479
+ removed segment:  3047482
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3047487
+ removed segment:  3080192
+ removed segment:  3080193
+ removed segment:  3080194
+ removed segment:  3080195
+ removed segment:  3080196
+ removed segment:  3080197
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3080199
+ removed segment:  3080200
+ removed segment:  3080201
+ removed segment:  3080202
+ removed segment:  3080203
+ removed segment:  3080204
+ removed segment:  3080205
+ removed segment:  3080198
+
+### 2026-12-12T01:28:25 LTHX_s050_i095_r07_d1094
+RtScheduler 3252360 killed...
+DCSReadComm 3252357 killed...
+DCSSendComm 3252358 killed...
+bihs_main 3252356 killed...
+ParamLog 3252362 killed...
+AlarmList 3252359 killed...
+HSIL 3252363 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3080208
+ removed segment:  3080209
+ removed segment:  3080211
+ removed segment:  3080212
+ removed segment:  3080214
+ removed segment:  3080215
+ removed segment:  3080207
+ removed segment:  3080210
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3080216
+ removed segment:  3080217
+ removed segment:  3080218
+ removed segment:  3080219
+ removed segment:  3080220
+ removed segment:  3080221
+ removed segment:  3080222
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3080226
+ removed segment:  3080227
+ removed segment:  3080228
+ removed segment:  3080229
+ removed segment:  3080230
+ removed segment:  3080231
+ removed segment:  3080232
+ removed segment:  3080225
+
+### 2026-12-12T01:35:31 POSRV_s0.081_i118_r07
+RtScheduler 3252807 killed...
+DCSReadComm 3252813 killed...
+DCSSendComm 3252808 killed...
+bihs_main 3252805 killed...
+ParamLog 3252806 killed...
+AlarmList 3252809 killed...
+HSIL 3252811 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3080234
+ removed segment:  3080235
+ removed segment:  3080237
+ removed segment:  3080238
+ removed segment:  3080239
+ removed segment:  3080240
+ removed segment:  3080233
+ removed segment:  3080236
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3080243
+ removed segment:  3080244
+ removed segment:  3080245
+ removed segment:  3080246
+ removed segment:  3080247
+ removed segment:  3080248
+ removed segment:  3080249
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3080251
+ removed segment:  3080252
+ removed segment:  3080253
+ removed segment:  3080254
+ removed segment:  3080255
+ removed segment:  3112960
+ removed segment:  3112961
+ removed segment:  3080250
+
+### 2026-12-12T01:50:12 TCS_s048_i076_r07_d473
+RtScheduler 3253007 killed...
+DCSReadComm 3253006 killed...
+DCSSendComm 3253008 killed...
+bihs_main 3253001 killed...
+ParamLog 3253002 killed...
+AlarmList 3253003 killed...
+HSIL 3253004 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3112963
+ removed segment:  3112964
+ removed segment:  3112966
+ removed segment:  3112967
+ removed segment:  3112968
+ removed segment:  3112969
+ removed segment:  3112962
+ removed segment:  3112965
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3112970
+ removed segment:  3112971
+ removed segment:  3112972
+ removed segment:  3112973
+ removed segment:  3112975
+ removed segment:  3112976
+ removed segment:  3112977
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3112979
+ removed segment:  3112980
+ removed segment:  3112982
+ removed segment:  3112983
+ removed segment:  3112984
+ removed segment:  3112985
+ removed segment:  3112986
+ removed segment:  3112978
+
+### 2026-12-12T01:57:19 LTDN_s001_i094_r07
+RtScheduler 3253295 killed...
+DCSReadComm 3253300 killed...
+DCSSendComm 3253294 killed...
+bihs_main 3253292 killed...
+ParamLog 3253293 killed...
+AlarmList 3253298 killed...
+HSIL 3253299 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3112988
+ removed segment:  3112989
+ removed segment:  3112993
+ removed segment:  3112994
+ removed segment:  3112995
+ removed segment:  3112996
+ removed segment:  3112987
+ removed segment:  3112990
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3112997
+ removed segment:  3112998
+ removed segment:  3112999
+ removed segment:  3113000
+ removed segment:  3113001
+ removed segment:  3113002
+ removed segment:  3113003
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3113005
+ removed segment:  3113006
+ removed segment:  3113007
+ removed segment:  3113008
+ removed segment:  3113011
+ removed segment:  3113012
+ removed segment:  3113013
+ removed segment:  3113004
+
+### 2026-12-12T02:19:12 AXBD_s002_i143_r07_d838
+RtScheduler 3253511 killed...
+DCSReadComm 3253504 killed...
+DCSSendComm 3253507 killed...
+bihs_main 3253502 killed...
+ParamLog 3253508 killed...
+AlarmList 3253505 killed...
+HSIL 3253503 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3113015
+ removed segment:  3113016
+ removed segment:  3113018
+ removed segment:  3113019
+ removed segment:  3113020
+ removed segment:  3113021
+ removed segment:  3113014
+ removed segment:  3113017
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3113022
+ removed segment:  3113023
+ removed segment:  3145728
+ removed segment:  3145729
+ removed segment:  3145730
+ removed segment:  3145731
+ removed segment:  3145732
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3145734
+ removed segment:  3145735
+ removed segment:  3145736
+ removed segment:  3145737
+ removed segment:  3145738
+ removed segment:  3145739
+ removed segment:  3145740
+ removed segment:  3145733
+
+### 2026-12-12T02:23:01 POSRV_s0.35_i173_r07_ic1
+RtScheduler 3253908 killed...
+DCSReadComm 3253909 killed...
+DCSSendComm 3253904 killed...
+bihs_main 3253903 killed...
+ParamLog 3253906 killed...
+AlarmList 3253905 killed...
+HSIL 3253910 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3145743
+ removed segment:  3145744
+ removed segment:  3145746
+ removed segment:  3145747
+ removed segment:  3145748
+ removed segment:  3145750
+ removed segment:  3145741
+ removed segment:  3145745
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3145751
+ removed segment:  3145752
+ removed segment:  3145753
+ removed segment:  3145754
+ removed segment:  3145755
+ removed segment:  3145756
+ removed segment:  3145757
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3145761
+ removed segment:  3145762
+ removed segment:  3145763
+ removed segment:  3145764
+ removed segment:  3145765
+ removed segment:  3145766
+ removed segment:  3145767
+ removed segment:  3145758
+
+### 2026-12-12T02:31:23 LTHX_s001_i166_r07_ic1
+RtScheduler 3254062 killed...
+DCSReadComm 3254064 killed...
+DCSSendComm 3254057 killed...
+bihs_main 3254056 killed...
+ParamLog 3254060 killed...
+AlarmList 3254063 killed...
+HSIL 3254059 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3145769
+ removed segment:  3145770
+ removed segment:  3145772
+ removed segment:  3145773
+ removed segment:  3145774
+ removed segment:  3145775
+ removed segment:  3145768
+ removed segment:  3145771
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3145776
+ removed segment:  3145779
+ removed segment:  3145780
+ removed segment:  3145781
+ removed segment:  3145782
+ removed segment:  3145783
+ removed segment:  3145784
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3145786
+ removed segment:  3145787
+ removed segment:  3145788
+ removed segment:  3145789
+ removed segment:  3145790
+ removed segment:  3145791
+ removed segment:  3178496
+ removed segment:  3145785
+
+### 2026-12-12T02:41:54 AXBD_s032_i128_r07_ic1_d166
+RtScheduler 3254284 killed...
+DCSReadComm 3254281 killed...
+DCSSendComm 3254285 killed...
+bihs_main 3254278 killed...
+ParamLog 3254280 killed...
+AlarmList 3254279 killed...
+HSIL 3254282 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3178498
+ removed segment:  3178499
+ removed segment:  3178501
+ removed segment:  3178502
+ removed segment:  3178503
+ removed segment:  3178504
+ removed segment:  3178497
+ removed segment:  3178500
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3178505
+ removed segment:  3178506
+ removed segment:  3178507
+ removed segment:  3178508
+ removed segment:  3178509
+ removed segment:  3178511
+ removed segment:  3178512
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3178514
+ removed segment:  3178515
+ removed segment:  3178516
+ removed segment:  3178518
+ removed segment:  3178519
+ removed segment:  3178520
+ removed segment:  3178521
+ removed segment:  3178513
+
+### 2026-12-12T03:22:28 NORMAL_long2400_r07_ic1
+RtScheduler 3254517 killed...
+DCSReadComm 3254521 killed...
+DCSSendComm 3254514 killed...
+bihs_main 3254512 killed...
+ParamLog 3254519 killed...
+AlarmList 3254513 killed...
+HSIL 3254518 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3178523
+ removed segment:  3178524
+ removed segment:  3178526
+ removed segment:  3178529
+ removed segment:  3178530
+ removed segment:  3178531
+ removed segment:  3178522
+ removed segment:  3178525
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3178532
+ removed segment:  3178533
+ removed segment:  3178534
+ removed segment:  3178535
+ removed segment:  3178536
+ removed segment:  3178537
+ removed segment:  3178538
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3178540
+ removed segment:  3178541
+ removed segment:  3178542
+ removed segment:  3178543
+ removed segment:  3178544
+ removed segment:  3178547
+ removed segment:  3178548
+ removed segment:  3178539
+
+### 2026-12-12T03:29:27 TCS_s040_i086_r07
+RtScheduler 3255212 killed...
+DCSReadComm 3255209 killed...
+DCSSendComm 3255211 killed...
+bihs_main 3255205 killed...
+ParamLog 3255210 killed...
+AlarmList 3255207 killed...
+HSIL 3255206 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3178550
+ removed segment:  3178551
+ removed segment:  3178553
+ removed segment:  3178554
+ removed segment:  3178555
+ removed segment:  3178556
+ removed segment:  3178549
+ removed segment:  3178552
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3178557
+ removed segment:  3178558
+ removed segment:  3178559
+ removed segment:  3211264
+ removed segment:  3211265
+ removed segment:  3211266
+ removed segment:  3211267
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3211269
+ removed segment:  3211270
+ removed segment:  3211271
+ removed segment:  3211272
+ removed segment:  3211273
+ removed segment:  3211274
+ removed segment:  3211275
+ removed segment:  3211268
+
+### 2026-12-12T03:43:06 LTDN_s076_i113_r07_d373
+RtScheduler 3255406 killed...
+DCSReadComm 3255405 killed...
+DCSSendComm 3255407 killed...
+bihs_main 3255402 killed...
+ParamLog 3255403 killed...
+AlarmList 3255404 killed...
+HSIL 3255408 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3211277
+ removed segment:  3211279
+ removed segment:  3211281
+ removed segment:  3211282
+ removed segment:  3211283
+ removed segment:  3211284
+ removed segment:  3211276
+ removed segment:  3211280
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3211286
+ removed segment:  3211287
+ removed segment:  3211288
+ removed segment:  3211289
+ removed segment:  3211290
+ removed segment:  3211291
+ removed segment:  3211292
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3211294
+ removed segment:  3211297
+ removed segment:  3211298
+ removed segment:  3211299
+ removed segment:  3211300
+ removed segment:  3211301
+ removed segment:  3211302
+ removed segment:  3211293
+
+### 2026-12-12T03:49:57 LTDN_s016_i077_r07
+RtScheduler 3255683 killed...
+DCSReadComm 3255679 killed...
+DCSSendComm 3255685 killed...
+bihs_main 3255678 killed...
+ParamLog 3255680 killed...
+AlarmList 3255681 killed...
+HSIL 3255682 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3211304
+ removed segment:  3211305
+ removed segment:  3211307
+ removed segment:  3211308
+ removed segment:  3211309
+ removed segment:  3211310
+ removed segment:  3211303
+ removed segment:  3211306
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3211311
+ removed segment:  3211312
+ removed segment:  3211315
+ removed segment:  3211316
+ removed segment:  3211317
+ removed segment:  3211318
+ removed segment:  3211319
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3211321
+ removed segment:  3211322
+ removed segment:  3211323
+ removed segment:  3211324
+ removed segment:  3211325
+ removed segment:  3211326
+ removed segment:  3211327
+ removed segment:  3211320
+
+### 2026-12-12T04:10:28 AXBD_s005_i177_r07_d722
+RtScheduler 3255883 killed...
+DCSReadComm 3255877 killed...
+DCSSendComm 3255879 killed...
+bihs_main 3255875 killed...
+ParamLog 3255878 killed...
+AlarmList 3255876 killed...
+HSIL 3255880 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3244033
+ removed segment:  3244034
+ removed segment:  3244036
+ removed segment:  3244037
+ removed segment:  3244038
+ removed segment:  3244039
+ removed segment:  3244032
+ removed segment:  3244035
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3244040
+ removed segment:  3244041
+ removed segment:  3244042
+ removed segment:  3244043
+ removed segment:  3244044
+ removed segment:  3244045
+ removed segment:  3244047
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3244049
+ removed segment:  3244050
+ removed segment:  3244051
+ removed segment:  3244052
+ removed segment:  3244054
+ removed segment:  3244055
+ removed segment:  3244056
+ removed segment:  3244048
+
+### 2026-12-12T04:17:56 AXBD_s007_i114_r07
+RtScheduler 3256270 killed...
+DCSReadComm 3256273 killed...
+DCSSendComm 3256269 killed...
+bihs_main 3256268 killed...
+ParamLog 3256272 killed...
+AlarmList 3256274 killed...
+HSIL 3256275 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3244058
+ removed segment:  3244059
+ removed segment:  3244061
+ removed segment:  3244062
+ removed segment:  3244065
+ removed segment:  3244066
+ removed segment:  3244057
+ removed segment:  3244060
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3244067
+ removed segment:  3244068
+ removed segment:  3244069
+ removed segment:  3244070
+ removed segment:  3244071
+ removed segment:  3244072
+ removed segment:  3244073
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3244075
+ removed segment:  3244076
+ removed segment:  3244077
+ removed segment:  3244078
+ removed segment:  3244079
+ removed segment:  3244080
+ removed segment:  3244083
+ removed segment:  3244074
+
+### 2026-12-12T04:36:42 LTHX_s015_i180_r07_d614
+RtScheduler 3256471 killed...
+DCSReadComm 3256464 killed...
+DCSSendComm 3256468 killed...
+bihs_main 3256463 killed...
+ParamLog 3256465 killed...
+AlarmList 3256466 killed...
+HSIL 3256467 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3244085
+ removed segment:  3244086
+ removed segment:  3244088
+ removed segment:  3244089
+ removed segment:  3244090
+ removed segment:  3244091
+ removed segment:  3244084
+ removed segment:  3244087
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3244092
+ removed segment:  3244093
+ removed segment:  3244094
+ removed segment:  3244095
+ removed segment:  3276800
+ removed segment:  3276801
+ removed segment:  3276802
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3276804
+ removed segment:  3276805
+ removed segment:  3276806
+ removed segment:  3276807
+ removed segment:  3276808
+ removed segment:  3276809
+ removed segment:  3276810
+ removed segment:  3276803
+
+### 2026-12-12T04:43:25 LTHX_s005_i070_r07
+RtScheduler 3256828 killed...
+DCSReadComm 3256827 killed...
+DCSSendComm 3256829 killed...
+bihs_main 3256822 killed...
+ParamLog 3256826 killed...
+AlarmList 3256825 killed...
+HSIL 3256823 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3276812
+ removed segment:  3276813
+ removed segment:  3276816
+ removed segment:  3276817
+ removed segment:  3276818
+ removed segment:  3276819
+ removed segment:  3276811
+ removed segment:  3276815
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3276820
+ removed segment:  3276822
+ removed segment:  3276823
+ removed segment:  3276824
+ removed segment:  3276825
+ removed segment:  3276826
+ removed segment:  3276827
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3276829
+ removed segment:  3276830
+ removed segment:  3276833
+ removed segment:  3276834
+ removed segment:  3276835
+ removed segment:  3276836
+ removed segment:  3276837
+ removed segment:  3276828
+
+### 2026-12-12T04:52:13 POSRV_s0.027_i126_r07_d71
+RtScheduler 3257019 killed...
+DCSReadComm 3257021 killed...
+DCSSendComm 3257022 killed...
+bihs_main 3257017 killed...
+ParamLog 3257020 killed...
+AlarmList 3257018 killed...
+HSIL 3257023 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3276839
+ removed segment:  3276840
+ removed segment:  3276842
+ removed segment:  3276843
+ removed segment:  3276844
+ removed segment:  3276845
+ removed segment:  3276838
+ removed segment:  3276841
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3276846
+ removed segment:  3276847
+ removed segment:  3276848
+ removed segment:  3276851
+ removed segment:  3276852
+ removed segment:  3276853
+ removed segment:  3276854
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3276856
+ removed segment:  3276857
+ removed segment:  3276858
+ removed segment:  3276859
+ removed segment:  3276860
+ removed segment:  3276861
+ removed segment:  3276862
+ removed segment:  3276855
+
+### 2026-12-12T05:00:33 LTHX_s022_i167_r07
+RtScheduler 3257235 killed...
+DCSReadComm 3257237 killed...
+DCSSendComm 3257232 killed...
+bihs_main 3257231 killed...
+ParamLog 3257233 killed...
+AlarmList 3257238 killed...
+HSIL 3257239 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3309568
+ removed segment:  3309569
+ removed segment:  3309571
+ removed segment:  3309572
+ removed segment:  3309573
+ removed segment:  3309574
+ removed segment:  3276863
+ removed segment:  3309570
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3309575
+ removed segment:  3309576
+ removed segment:  3309577
+ removed segment:  3309578
+ removed segment:  3309579
+ removed segment:  3309580
+ removed segment:  3309581
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3309584
+ removed segment:  3309585
+ removed segment:  3309586
+ removed segment:  3309587
+ removed segment:  3309588
+ removed segment:  3309590
+ removed segment:  3309591
+ removed segment:  3309583
+
+### 2026-12-12T05:23:52 TCS_s004_i125_r07_d941
+RtScheduler 3257455 killed...
+DCSReadComm 3257457 killed...
+DCSSendComm 3257454 killed...
+bihs_main 3257452 killed...
+ParamLog 3257461 killed...
+AlarmList 3257459 killed...
+HSIL 3257453 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3309593
+ removed segment:  3309594
+ removed segment:  3309596
+ removed segment:  3309597
+ removed segment:  3309598
+ removed segment:  3309601
+ removed segment:  3309592
+ removed segment:  3309595
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3309602
+ removed segment:  3309603
+ removed segment:  3309604
+ removed segment:  3309605
+ removed segment:  3309606
+ removed segment:  3309607
+ removed segment:  3309608
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3309610
+ removed segment:  3309611
+ removed segment:  3309612
+ removed segment:  3309613
+ removed segment:  3309614
+ removed segment:  3309615
+ removed segment:  3309616
+ removed segment:  3309609
+
+### 2026-12-12T05:30:53 LTDN_s005_i086_r07_ic1
+RtScheduler 3257882 killed...
+DCSReadComm 3257874 killed...
+DCSSendComm 3257875 killed...
+bihs_main 3257873 killed...
+ParamLog 3257877 killed...
+AlarmList 3257881 killed...
+HSIL 3257876 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3309620
+ removed segment:  3309621
+ removed segment:  3309623
+ removed segment:  3309624
+ removed segment:  3309625
+ removed segment:  3309626
+ removed segment:  3309619
+ removed segment:  3309622
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3309627
+ removed segment:  3309628
+ removed segment:  3309629
+ removed segment:  3309630
+ removed segment:  3309631
+ removed segment:  3342336
+ removed segment:  3342337
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3342339
+ removed segment:  3342340
+ removed segment:  3342341
+ removed segment:  3342342
+ removed segment:  3342343
+ removed segment:  3342344
+ removed segment:  3342345
+ removed segment:  3342338
+
+### 2026-12-12T05:45:06 TCS_s002_i137_r07_ic1_d380
+RtScheduler 3258077 killed...
+DCSReadComm 3258075 killed...
+DCSSendComm 3258078 killed...
+bihs_main 3258070 killed...
+ParamLog 3258071 killed...
+AlarmList 3258073 killed...
+HSIL 3258072 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3342347
+ removed segment:  3342348
+ removed segment:  3342351
+ removed segment:  3342352
+ removed segment:  3342353
+ removed segment:  3342354
+ removed segment:  3342346
+ removed segment:  3342349
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3342355
+ removed segment:  3342356
+ removed segment:  3342358
+ removed segment:  3342359
+ removed segment:  3342360
+ removed segment:  3342361
+ removed segment:  3342362
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3342364
+ removed segment:  3342365
+ removed segment:  3342366
+ removed segment:  3342369
+ removed segment:  3342370
+ removed segment:  3342371
+ removed segment:  3342372
+ removed segment:  3342363
+
+### 2026-12-12T06:03:54 NORMAL_pPORV208_r07_d616
+RtScheduler 3258368 killed...
+DCSReadComm 3258365 killed...
+DCSSendComm 3258364 killed...
+bihs_main 3258360 killed...
+ParamLog 3258362 killed...
+AlarmList 3258361 killed...
+HSIL 3258363 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3342374
+ removed segment:  3342375
+ removed segment:  3342377
+ removed segment:  3342378
+ removed segment:  3342379
+ removed segment:  3342380
+ removed segment:  3342373
+ removed segment:  3342376
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3342381
+ removed segment:  3342382
+ removed segment:  3342383
+ removed segment:  3342384
+ removed segment:  3342387
+ removed segment:  3342388
+ removed segment:  3342389
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3342391
+ removed segment:  3342392
+ removed segment:  3342393
+ removed segment:  3342394
+ removed segment:  3342395
+ removed segment:  3342396
+ removed segment:  3342397
+ removed segment:  3342390
+
+### 2026-12-12T06:21:42 NORMAL_pTBN128_r07_d556
+RtScheduler 3258729 killed...
+DCSReadComm 3258735 killed...
+DCSSendComm 3258730 killed...
+bihs_main 3258727 killed...
+ParamLog 3258728 killed...
+AlarmList 3258732 killed...
+HSIL 3258733 killed...
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3342399
+ removed segment:  3375104
+ removed segment:  3375106
+ removed segment:  3375107
+ removed segment:  3375108
+ removed segment:  3375109
+ removed segment:  3342398
+ removed segment:  3375105
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+ removed segment:  3375110
+ removed segment:  3375111
+ removed segment:  3375112
+ removed segment:  3375113
+ removed segment:  3375114
+ removed segment:  3375115
+ removed segment:  3375116
+Entering sharedMemory constructor for key = 1937339255 : 73797377 size = 10472
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1952543596 : 7461736c size = 572
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1347563570 : 50523032 size = 25160
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1397567538 : 534d3032 size = 33024
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1413886002 : 54463032 size = 236
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1869505635 : 6f6e6463 size = 1160000
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1634497134 : 616c726e size = 13568
+shm_open attach using System V shared memory 
+CreatedByMe = 1
+Entering sharedMemory constructor for key = 1279607892 : 4c454454 size = 272
+shm_open attach using System V shared memory 
+CreatedByMe = 0
+ removed segment:  3375119
+ removed segment:  3375120
+ removed segment:  3375121
+ removed segment:  3375122
+ removed segment:  3375123
+ removed segment:  3375124
+ removed segment:  3375126
+ removed segment:  3375117
