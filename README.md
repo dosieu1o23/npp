@@ -64,16 +64,16 @@ aop_local/
 - 입력 계산은 `train.ipynb`와 같은 코드를 옮겨 둔 것이다. 0장에서 그 실험의 `diagnoser.py`와 확률이 다르면 멈추므로, `train.ipynb`의 입력 계산이나 확정 규칙을 바꾸면 여기도 같이 고친다.
 
 ## 모델
-최종 제출 모델은 `G2_vars_add`다(`Team5/model/`, 12/12). E8_N12 설정에 입력 변수 4개(WNETLD, ZINST38, PLETDB, BPV145)만 더했다. `G2_final`은 같은 설정으로 처음부터 다시 학습한 것으로, 가중치가 `G2_vars_add`와 똑같다(WSL). 루트 `train.ipynb`는 아직 변수 33개(E8_N12)이고, 37개 판은 `train_G2.ipynb`다. 고른 과정은 `memo.md`에 있다.
+최종 제출 모델은 `E15_v7`에 POSRV 빠른 확정만 2초로 바꾼 것이다(`Team5/model/`, 12/13, 재학습 없음, 가중치는 `outputs/E15_v7/Team5/model/model.npz`와 같음). `G2_vars_add`(E8_N12 설정 + 입력 변수 4개 WNETLD, ZINST38, PLETDB, BPV145)에 v7 데이터 학습 29개와 v6 ic1 정상 조각 1개를 더해 학습했다. 미리 정한 채택 기준 중 노이즈 사본 오경보 한도를 근소하게 넘었지만, 어려운 val·봉인 시험 결과를 보고 사용자 결정으로 채택했다(`memo.md` 계획 11). 루트 `train.ipynb`는 아직 변수 33개(E8_N12)이고, 37개 판은 `train_G2.ipynb`다. 고른 과정은 `memo.md`에 있다.
 
 | 항목 | 내용 |
 |---|---|
 | 입력 | 변수 37개, 최근 10초, 변수별 [값, 값 − 5초 전 값] → (10, 74) |
 | 정규화 | train의 변수별 min·max에 범위 10 % 여유 |
 | 구조 | Conv1D(32,3) ×2 → GlobalAveragePooling → Dense(20) → Dense(6, softmax). 시드 3개 확률 평균 |
-| 학습 | 시나리오 211개(startA 직후·늦은 시작·snapshot1). 노이즈 증강 0·0.5·1·2 %와 모든 변수 같은 배율(×0.97~1.03) 사본, NORMAL 가중치 ×3, early stopping |
-| 확정 규칙 | 같은 고장 라벨이 확률 ≥ 0.9로 12초 연속 1위면 확정하고 이후 유지. POSRV는 ≥ 0.99로 3초, 처음 60초에 노이즈가 없으면 60초부터 ≥ 0.9로 3초 |
-| 점수 | val + ic1 val 682.5 / 735, test 1257.0 / 1350(미탐지·오경보 0), 새 시험 v6 294.2 / 375(정상 오경보 5) |
+| 학습 | 시나리오 241개(startA 직후·늦은 시작·snapshot1, v7 포함). 노이즈 증강 0·0.5·1·2 %와 모든 변수 같은 배율(×0.97~1.03) 사본, NORMAL 가중치 ×3, early stopping |
+| 확정 규칙 | 같은 고장 라벨이 확률 ≥ 0.9로 12초 연속 1위면 확정하고 이후 유지. POSRV는 ≥ 0.99로 2초, 처음 60초에 노이즈가 없으면 60초부터 ≥ 0.9로 3초 |
+| 점수 | val + ic1 val 약 685.7 / 735(3초 규칙 685.0), test 1271.4 / 1350(미탐지·오경보 0), 어려운 val 고장 37개 483.3 / 555(정상 오경보 0. G2는 354.1, 정상 오경보 3) |
 
 ## diagnoser.py
 - 대회 양식: `Diagnoser(folder)` → `variables()` / `reset()` / `step(x)` / `probs()`. TensorFlow 없이 numpy로 계산한다.
@@ -86,13 +86,13 @@ aop_local/
 - 제출 점검: `python kit/aop_contest_kit/contest.py check Team5`
 
 ## 제출할 때
-`Team5/`가 곧 제출 폴더다: `diagnoser.py`, `model/`, `README.md`(1쪽: 사용 변수, 전처리, 모델, 확정 규칙, 생산 데이터), `train.ipynb`(`outputs/G2_final/`의 사본). **최종 제출(12/13) 때는 발표 PDF를 `Team5/`에 추가하고 압축을 다시 만든다.**
+`Team5/`가 곧 제출 폴더다: `diagnoser.py`, `model/`, `README.md`(1쪽: 사용 변수, 전처리, 모델, 확정 규칙, 생산 데이터), `train.ipynb`(`outputs/E15_v7/`의 사본. POSRV 3초로 채점한 기록). **최종 제출(12/13) 때는 발표 PDF를 `Team5/`에 추가하고 압축을 다시 만든다.**
 사용 변수 목록은 `Team5_variables.txt`(한 줄에 하나, `variables()`와 같은 순서)로 따로 낸다.
 
 제출 파일은 `Team5.zip`이고, 압축 안 맨 위에 `Team5/` 폴더가 있다. 다시 학습했거나 파일을 바꿨으면 아래 순서로 다시 만든다.
 ```bash
-cp outputs/G2_final/Team5/model/* Team5/model/
-cp outputs/G2_final/train.ipynb Team5/
+cp outputs/E15_v7/Team5/model/model.npz Team5/model/   # config.json은 E15_v7 것에서 confirm_rule.fast의 POSRV를 2초로 바꾼 것
+cp outputs/E15_v7/train.ipynb Team5/
 rm -f Team5.zip && zip -r -X Team5.zip Team5 -x '*/__pycache__/*' '*.DS_Store'
 python kit/aop_contest_kit/contest.py check Team5
 ```

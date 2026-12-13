@@ -66,7 +66,7 @@
   "fast": {
    "POSRV[VO]": {
     "min_prob": 0.99,
-    "consecutive_sec": 3
+    "consecutive_sec": 2
    }
   },
   "clean": {
@@ -75,12 +75,12 @@
    "consecutive_sec": 3,
    "noise_test": "처음 60초의 변수별 노이즈 크기 = 2차 차분의 MAD × 1.4826 / (√6 × max(|평균|, gate_ref))가 gate_lim(model.npz: train·val 깨끗한 데이터의 최대 × 3.0, 최소 0.0005)을 넘는 변수가 하나도 없으면 깨끗"
   },
-  "rule": "같은 고장 라벨이 확률 ≥ 0.9로 12초 연속 1위면 확정, 이후 유지. 그 전에는 NORMAL. 예외: POSRV[VO]는 확률 ≥ 0.99로 3초 연속 1위여도 확정. 처음 60초에 노이즈가 없으면 60초부터 확률 ≥ 0.9로 3초 연속 1위여도 확정."
+  "rule": "같은 고장 라벨이 확률 ≥ 0.9로 12초 연속 1위면 확정, 이후 유지. 그 전에는 NORMAL. 예외: POSRV[VO]는 확률 ≥ 0.99로 2초 연속 1위여도 확정. 처음 60초에 노이즈가 없으면 60초부터 확률 ≥ 0.9로 3초 연속 1위여도 확정."
  },
  "training": {
   "notebook": "train.ipynb",
-  "experiment": "G2_final",
-  "note": "최종 제출: G2_vars_add 설정(입력 변수 37개) 그대로 처음부터 학습",
+  "experiment": "E15_v7",
+  "note": "G2_vars_add 설정(시드 0·1·2)에서 데이터만 v7 train 29개 + v6 ic1 정상 900~1790행 조각 추가 (계획 11)",
   "data": {
    "versions": [
     "v2",
@@ -88,11 +88,12 @@
     "v4",
     "v5",
     "v5b",
-    "v1"
+    "v1",
+    "v7"
    ],
    "split_file": "split_all.csv",
    "n_runs": {
-    "train": 211,
+    "train": 241,
     "val": 30,
     "test": 20,
     "late": 16
@@ -145,30 +146,35 @@
    {
     "model": "m1",
     "seed": 0,
-    "epochs_run": 93,
-    "best_epoch_saved": 78,
-    "val_loss": 0.0022,
-    "val_accuracy": 0.9997,
-    "train_seconds": 458.7
+    "epochs_run": 119,
+    "best_epoch_saved": 104,
+    "val_loss": 0.0006,
+    "val_accuracy": 0.9998,
+    "train_seconds": 654.8
    },
    {
     "model": "m2",
     "seed": 1,
-    "epochs_run": 68,
-    "best_epoch_saved": 53,
-    "val_loss": 0.0037,
+    "epochs_run": 58,
+    "best_epoch_saved": 43,
+    "val_loss": 0.0028,
     "val_accuracy": 0.9994,
-    "train_seconds": 377.4
+    "train_seconds": 322.8
    },
    {
     "model": "m3",
     "seed": 2,
-    "epochs_run": 52,
-    "best_epoch_saved": 37,
-    "val_loss": 0.0053,
-    "val_accuracy": 0.9992,
-    "train_seconds": 303.4
+    "epochs_run": 70,
+    "best_epoch_saved": 55,
+    "val_loss": 0.0029,
+    "val_accuracy": 0.9997,
+    "train_seconds": 389.7
    }
-  ]
+  ],
+  "loaded_from": "E15_v7",
+  "rescored_in": {
+   "experiment": "E15_v7_P2",
+   "note": "E15_v7 모델(시드 0·1·2) 그대로, POSRV 빠른 확정만 0.99 × 3초 → 2초 (계획 11, 재학습 없음)"
+  }
  }
 }

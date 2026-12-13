@@ -1,2 +1,8 @@
 varsel/all_runs.pkl filter=lfs diff=lfs merge=lfs -text
 varsel/all_runs_v2.pkl filter=lfs diff=lfs merge=lfs -text
+aop_v7/**/*.sh text eol=lf
+aop_v7/**/*.py text eol=lf
+aop_v7/**/*.csv text eol=lf
+aop_v7/**/*.dat text eol=lf
+aop_v7/*.sh text eol=lf
+aop_v7/*.csv text eol=lf
