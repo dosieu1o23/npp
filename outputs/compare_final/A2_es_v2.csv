@@ -1,0 +1,366 @@
+﻿run,조건,정답,주입(초),평가 끝(초),첫 판정(초),첫 판정 라벨,결과,포인트(pt),유지율,지연(초),묶음
+POSRV_s0.1_i120_r01_ic1,mult 0%,POSRV[VO],118.0,176,42.0,AXBD[LK],오경보,-5.0,,,ic1 test
+POSRV_s0.1_i120_r01_ic1,mult 1%,POSRV[VO],118.0,176,37.0,AXBD[LK],오경보,-5.0,,,ic1 test
+POSRV_s0.1_i120_r01_ic1,mult 2%,POSRV[VO],118.0,176,40.0,AXBD[LK],오경보,-5.0,,,ic1 test
+POSRV_s0.1_i120_r01_ic1,mult 3%,POSRV[VO],118.0,176,45.0,AXBD[LK],오경보,-5.0,,,ic1 test
+POSRV_s0.1_i120_r01_ic1,add 1%,POSRV[VO],118.0,176,53.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s006_i086_r01_ic1,mult 0%,AXBD[LK],83.0,382,41.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s006_i086_r01_ic1,mult 1%,AXBD[LK],83.0,382,44.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s006_i086_r01_ic1,mult 2%,AXBD[LK],83.0,382,61.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s006_i086_r01_ic1,mult 3%,AXBD[LK],83.0,382,55.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s006_i086_r01_ic1,add 1%,AXBD[LK],83.0,382,44.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s007_i095_r01_ic1,mult 0%,TCS[VC],94.0,392,30.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s007_i095_r01_ic1,mult 1%,TCS[VC],94.0,392,30.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s007_i095_r01_ic1,mult 2%,TCS[VC],94.0,392,61.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s007_i095_r01_ic1,mult 3%,TCS[VC],94.0,392,30.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s007_i095_r01_ic1,add 1%,TCS[VC],94.0,392,30.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s020_i069_r01_ic1,mult 0%,TCS[VC],68.0,366,42.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s020_i069_r01_ic1,mult 1%,TCS[VC],68.0,366,41.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s020_i069_r01_ic1,mult 2%,TCS[VC],68.0,366,51.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s020_i069_r01_ic1,mult 3%,TCS[VC],68.0,366,67.0,AXBD[LK],오경보,-5.0,,,ic1 test
+TCS_s020_i069_r01_ic1,add 1%,TCS[VC],68.0,366,178.0,TCS[VC],정답,10.0,1.0,110.0,ic1 test
+LTDN_s008_i096_r01_ic1,mult 0%,LTDN[LK],94.0,393,43.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTDN_s008_i096_r01_ic1,mult 1%,LTDN[LK],94.0,393,44.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTDN_s008_i096_r01_ic1,mult 2%,LTDN[LK],94.0,393,42.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTDN_s008_i096_r01_ic1,mult 3%,LTDN[LK],94.0,393,30.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTDN_s008_i096_r01_ic1,add 1%,LTDN[LK],94.0,393,46.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTHX_s030_i069_r01_ic1,mult 0%,LTHX[LK],67.0,366,43.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTHX_s030_i069_r01_ic1,mult 1%,LTHX[LK],67.0,366,43.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTHX_s030_i069_r01_ic1,mult 2%,LTHX[LK],67.0,366,50.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTHX_s030_i069_r01_ic1,mult 3%,LTHX[LK],67.0,366,143.0,LTHX[LK],정답,10.0,1.0,76.0,ic1 test
+LTHX_s030_i069_r01_ic1,add 1%,LTHX[LK],67.0,366,44.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTHX_s008_i107_r01_ic1,mult 0%,LTHX[LK],105.0,403,43.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTHX_s008_i107_r01_ic1,mult 1%,LTHX[LK],105.0,403,43.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTHX_s008_i107_r01_ic1,mult 2%,LTHX[LK],105.0,403,53.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTHX_s008_i107_r01_ic1,mult 3%,LTHX[LK],105.0,403,54.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTHX_s008_i107_r01_ic1,add 1%,LTHX[LK],105.0,403,53.0,AXBD[LK],오경보,-5.0,,,ic1 test
+POSRV_s0.04_i082_r01_ic1,mult 0%,POSRV[VO],80.0,379,42.0,AXBD[LK],오경보,-5.0,,,ic1 test
+POSRV_s0.04_i082_r01_ic1,mult 1%,POSRV[VO],80.0,379,43.0,AXBD[LK],오경보,-5.0,,,ic1 test
+POSRV_s0.04_i082_r01_ic1,mult 2%,POSRV[VO],80.0,379,58.0,AXBD[LK],오경보,-5.0,,,ic1 test
+POSRV_s0.04_i082_r01_ic1,mult 3%,POSRV[VO],80.0,379,52.0,AXBD[LK],오경보,-5.0,,,ic1 test
+POSRV_s0.04_i082_r01_ic1,add 1%,POSRV[VO],80.0,379,40.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTDN_s030_i138_r01_ic1,mult 0%,LTDN[LK],136.0,435,42.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTDN_s030_i138_r01_ic1,mult 1%,LTDN[LK],136.0,435,46.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTDN_s030_i138_r01_ic1,mult 2%,LTDN[LK],136.0,435,45.0,AXBD[LK],오경보,-5.0,,,ic1 test
+LTDN_s030_i138_r01_ic1,mult 3%,LTDN[LK],136.0,435,267.0,LTDN[LK],정답,10.0,1.0,131.0,ic1 test
+LTDN_s030_i138_r01_ic1,add 1%,LTDN[LK],136.0,435,51.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s015_i130_r01_ic1,mult 0%,AXBD[LK],128.0,427,30.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s015_i130_r01_ic1,mult 1%,AXBD[LK],128.0,427,30.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s015_i130_r01_ic1,mult 2%,AXBD[LK],128.0,427,30.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s015_i130_r01_ic1,mult 3%,AXBD[LK],128.0,427,30.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s015_i130_r01_ic1,add 1%,AXBD[LK],128.0,427,54.0,AXBD[LK],오경보,-5.0,,,ic1 test
+AXBD_s006_i086_r01,mult 0%,AXBD[LK],85.0,383,166.0,AXBD[LK],정답,10.0,1.0,81.0,원래 test
+AXBD_s006_i086_r01,mult 1%,AXBD[LK],85.0,383,169.0,AXBD[LK],정답,10.0,1.0,84.0,원래 test
+AXBD_s006_i086_r01,mult 2%,AXBD[LK],85.0,383,204.0,AXBD[LK],정답,10.0,1.0,119.0,원래 test
+AXBD_s006_i086_r01,mult 3%,AXBD[LK],85.0,383,229.0,AXBD[LK],정답,10.0,1.0,144.0,원래 test
+AXBD_s006_i086_r01,add 1%,AXBD[LK],85.0,383,263.0,AXBD[LK],정답,10.0,1.0,178.0,원래 test
+AXBD_s015_i130_r01,mult 0%,AXBD[LK],128.0,427,168.0,AXBD[LK],정답,11.67,1.0,40.0,원래 test
+AXBD_s015_i130_r01,mult 1%,AXBD[LK],128.0,427,167.0,AXBD[LK],정답,11.75,1.0,39.0,원래 test
+AXBD_s015_i130_r01,mult 2%,AXBD[LK],128.0,427,192.0,AXBD[LK],정답,10.0,1.0,64.0,원래 test
+AXBD_s015_i130_r01,mult 3%,AXBD[LK],128.0,427,172.0,AXBD[LK],정답,11.33,1.0,44.0,원래 test
+AXBD_s015_i130_r01,add 1%,AXBD[LK],128.0,427,198.0,AXBD[LK],정답,10.0,1.0,70.0,원래 test
+LTDN_s008_i096_r01,mult 0%,LTDN[LK],95.0,393,110.0,LTDN[LK],정답,13.75,1.0,15.0,원래 test
+LTDN_s008_i096_r01,mult 1%,LTDN[LK],95.0,393,110.0,LTDN[LK],정답,13.75,1.0,15.0,원래 test
+LTDN_s008_i096_r01,mult 2%,LTDN[LK],95.0,393,111.0,LTDN[LK],정답,13.67,1.0,16.0,원래 test
+LTDN_s008_i096_r01,mult 3%,LTDN[LK],95.0,393,122.0,LTDN[LK],정답,12.75,1.0,27.0,원래 test
+LTDN_s008_i096_r01,add 1%,LTDN[LK],95.0,393,111.0,LTDN[LK],정답,13.67,1.0,16.0,원래 test
+LTDN_s030_i138_r01,mult 0%,LTDN[LK],137.0,435,152.0,LTDN[LK],정답,13.75,1.0,15.0,원래 test
+LTDN_s030_i138_r01,mult 1%,LTDN[LK],137.0,435,152.0,LTDN[LK],정답,13.75,1.0,15.0,원래 test
+LTDN_s030_i138_r01,mult 2%,LTDN[LK],137.0,435,152.0,LTDN[LK],정답,13.75,1.0,15.0,원래 test
+LTDN_s030_i138_r01,mult 3%,LTDN[LK],137.0,435,152.0,LTDN[LK],정답,13.75,1.0,15.0,원래 test
+LTDN_s030_i138_r01,add 1%,LTDN[LK],137.0,435,152.0,LTDN[LK],정답,13.75,1.0,15.0,원래 test
+LTHX_s008_i107_r01,mult 0%,LTHX[LK],105.0,403,122.0,LTHX[LK],정답,13.58,1.0,17.0,원래 test
+LTHX_s008_i107_r01,mult 1%,LTHX[LK],105.0,403,122.0,LTHX[LK],정답,13.58,1.0,17.0,원래 test
+LTHX_s008_i107_r01,mult 2%,LTHX[LK],105.0,403,123.0,LTHX[LK],정답,13.5,1.0,18.0,원래 test
+LTHX_s008_i107_r01,mult 3%,LTHX[LK],105.0,403,128.0,LTHX[LK],정답,13.08,1.0,23.0,원래 test
+LTHX_s008_i107_r01,add 1%,LTHX[LK],105.0,403,132.0,LTHX[LK],정답,12.75,1.0,27.0,원래 test
+LTHX_s030_i069_r01,mult 0%,LTHX[LK],68.0,367,84.0,LTHX[LK],정답,13.67,1.0,16.0,원래 test
+LTHX_s030_i069_r01,mult 1%,LTHX[LK],68.0,367,84.0,LTHX[LK],정답,13.67,1.0,16.0,원래 test
+LTHX_s030_i069_r01,mult 2%,LTHX[LK],68.0,367,85.0,LTHX[LK],정답,13.58,1.0,17.0,원래 test
+LTHX_s030_i069_r01,mult 3%,LTHX[LK],68.0,367,85.0,LTHX[LK],정답,13.58,1.0,17.0,원래 test
+LTHX_s030_i069_r01,add 1%,LTHX[LK],68.0,367,88.0,LTHX[LK],정답,13.33,1.0,20.0,원래 test
+POSRV_s0.04_i082_r01,mult 0%,POSRV[VO],81.0,380,96.0,POSRV[VO],정답,13.75,1.0,15.0,원래 test
+POSRV_s0.04_i082_r01,mult 1%,POSRV[VO],81.0,380,96.0,POSRV[VO],정답,13.75,1.0,15.0,원래 test
+POSRV_s0.04_i082_r01,mult 2%,POSRV[VO],81.0,380,96.0,POSRV[VO],정답,13.75,1.0,15.0,원래 test
+POSRV_s0.04_i082_r01,mult 3%,POSRV[VO],81.0,380,96.0,POSRV[VO],정답,13.75,1.0,15.0,원래 test
+POSRV_s0.04_i082_r01,add 1%,POSRV[VO],81.0,380,96.0,POSRV[VO],정답,13.75,1.0,15.0,원래 test
+POSRV_s0.1_i120_r01,mult 0%,POSRV[VO],119.0,298,134.0,POSRV[VO],정답,13.75,1.0,15.0,원래 test
+POSRV_s0.1_i120_r01,mult 1%,POSRV[VO],119.0,298,134.0,POSRV[VO],정답,13.75,1.0,15.0,원래 test
+POSRV_s0.1_i120_r01,mult 2%,POSRV[VO],119.0,298,134.0,POSRV[VO],정답,13.75,1.0,15.0,원래 test
+POSRV_s0.1_i120_r01,mult 3%,POSRV[VO],119.0,298,134.0,POSRV[VO],정답,13.75,1.0,15.0,원래 test
+POSRV_s0.1_i120_r01,add 1%,POSRV[VO],119.0,298,145.0,POSRV[VO],정답,12.83,1.0,26.0,원래 test
+TCS_s007_i095_r01,mult 0%,TCS[VC],94.0,393,109.0,TCS[VC],정답,13.75,1.0,15.0,원래 test
+TCS_s007_i095_r01,mult 1%,TCS[VC],94.0,393,109.0,TCS[VC],정답,13.75,1.0,15.0,원래 test
+TCS_s007_i095_r01,mult 2%,TCS[VC],94.0,393,109.0,TCS[VC],정답,13.75,1.0,15.0,원래 test
+TCS_s007_i095_r01,mult 3%,TCS[VC],94.0,393,110.0,TCS[VC],정답,13.67,1.0,16.0,원래 test
+TCS_s007_i095_r01,add 1%,TCS[VC],94.0,393,109.0,TCS[VC],정답,13.75,1.0,15.0,원래 test
+TCS_s020_i069_r01,mult 0%,TCS[VC],68.0,367,84.0,TCS[VC],정답,13.67,1.0,16.0,원래 test
+TCS_s020_i069_r01,mult 1%,TCS[VC],68.0,367,83.0,TCS[VC],정답,13.75,1.0,15.0,원래 test
+TCS_s020_i069_r01,mult 2%,TCS[VC],68.0,367,83.0,TCS[VC],정답,13.75,1.0,15.0,원래 test
+TCS_s020_i069_r01,mult 3%,TCS[VC],68.0,367,84.0,TCS[VC],정답,13.67,1.0,16.0,원래 test
+TCS_s020_i069_r01,add 1%,TCS[VC],68.0,367,84.0,TCS[VC],정답,13.67,1.0,16.0,원래 test
+NORMAL_long900_r01_ic1,mult 0%,NORMAL,,896,42.0,AXBD[LK],오경보,-5.0,,,ic1 test
+NORMAL_long900_r01_ic1,mult 1%,NORMAL,,896,36.0,AXBD[LK],오경보,-5.0,,,ic1 test
+NORMAL_long900_r01_ic1,mult 2%,NORMAL,,896,63.0,AXBD[LK],오경보,-5.0,,,ic1 test
+NORMAL_long900_r01_ic1,mult 3%,NORMAL,,896,88.0,AXBD[LK],오경보,-5.0,,,ic1 test
+NORMAL_long900_r01_ic1,add 1%,NORMAL,,896,58.0,AXBD[LK],오경보,-5.0,,,ic1 test
+NORMAL_long3000_r01_d,mult 0%,NORMAL,,599,,,정상 유지,0.0,,,late
+NORMAL_long3000_r01_d,mult 1%,NORMAL,,599,,,정상 유지,0.0,,,late
+NORMAL_long3000_r01_d,mult 2%,NORMAL,,599,,,정상 유지,0.0,,,late
+NORMAL_long3000_r01_d,mult 3%,NORMAL,,599,,,정상 유지,0.0,,,late
+NORMAL_long3000_r01_d,add 1%,NORMAL,,599,,,정상 유지,0.0,,,late
+AXBD_s004_i062_r01_d900,mult 0%,AXBD[LK],57.0,356,,,미탐지,-10.0,,,late
+AXBD_s004_i062_r01_d900,mult 1%,AXBD[LK],57.0,356,,,미탐지,-10.0,,,late
+AXBD_s004_i062_r01_d900,mult 2%,AXBD[LK],57.0,356,,,미탐지,-10.0,,,late
+AXBD_s004_i062_r01_d900,mult 3%,AXBD[LK],57.0,356,,,미탐지,-10.0,,,late
+AXBD_s004_i062_r01_d900,add 1%,AXBD[LK],57.0,356,,,미탐지,-10.0,,,late
+LTDN_s003_i141_r01_d900,mult 0%,LTDN[LK],136.0,434,162.0,LTDN[LK],정답,12.83,1.0,26.0,late
+LTDN_s003_i141_r01_d900,mult 1%,LTDN[LK],136.0,434,161.0,LTDN[LK],정답,12.92,1.0,25.0,late
+LTDN_s003_i141_r01_d900,mult 2%,LTDN[LK],136.0,434,165.0,LTDN[LK],정답,12.58,1.0,29.0,late
+LTDN_s003_i141_r01_d900,mult 3%,LTDN[LK],136.0,434,176.0,LTDN[LK],정답,11.67,1.0,40.0,late
+LTDN_s003_i141_r01_d900,add 1%,LTDN[LK],136.0,434,161.0,LTDN[LK],정답,12.92,1.0,25.0,late
+LTHX_s003_i165_r01_d900,mult 0%,LTHX[LK],159.0,458,,,미탐지,-10.0,,,late
+LTHX_s003_i165_r01_d900,mult 1%,LTHX[LK],159.0,458,,,미탐지,-10.0,,,late
+LTHX_s003_i165_r01_d900,mult 2%,LTHX[LK],159.0,458,,,미탐지,-10.0,,,late
+LTHX_s003_i165_r01_d900,mult 3%,LTHX[LK],159.0,458,,,미탐지,-10.0,,,late
+LTHX_s003_i165_r01_d900,add 1%,LTHX[LK],159.0,458,,,미탐지,-10.0,,,late
+POSRV_s0.015_i110_r01_d900,mult 0%,POSRV[VO],105.0,404,140.0,POSRV[VO],정답,12.08,1.0,35.0,late
+POSRV_s0.015_i110_r01_d900,mult 1%,POSRV[VO],105.0,404,140.0,POSRV[VO],정답,12.08,1.0,35.0,late
+POSRV_s0.015_i110_r01_d900,mult 2%,POSRV[VO],105.0,404,160.0,POSRV[VO],정답,10.42,1.0,55.0,late
+POSRV_s0.015_i110_r01_d900,mult 3%,POSRV[VO],105.0,404,137.0,POSRV[VO],정답,12.33,1.0,32.0,late
+POSRV_s0.015_i110_r01_d900,add 1%,POSRV[VO],105.0,404,140.0,POSRV[VO],정답,12.08,1.0,35.0,late
+TCS_s003_i116_r01_d900,mult 0%,TCS[VC],111.0,410,,,미탐지,-10.0,,,late
+TCS_s003_i116_r01_d900,mult 1%,TCS[VC],111.0,410,,,미탐지,-10.0,,,late
+TCS_s003_i116_r01_d900,mult 2%,TCS[VC],111.0,410,,,미탐지,-10.0,,,late
+TCS_s003_i116_r01_d900,mult 3%,TCS[VC],111.0,410,,,미탐지,-10.0,,,late
+TCS_s003_i116_r01_d900,add 1%,TCS[VC],111.0,410,,,미탐지,-10.0,,,late
+AXBD_s005_i099_r05_d2000,mult 0%,AXBD[LK],89.0,388,314.0,TCS[VC],오진,0.0,,,late
+AXBD_s005_i099_r05_d2000,mult 1%,AXBD[LK],89.0,388,,,미탐지,-10.0,,,late
+AXBD_s005_i099_r05_d2000,mult 2%,AXBD[LK],89.0,388,321.0,TCS[VC],오진,0.0,,,late
+AXBD_s005_i099_r05_d2000,mult 3%,AXBD[LK],89.0,388,,,미탐지,-10.0,,,late
+AXBD_s005_i099_r05_d2000,add 1%,AXBD[LK],89.0,388,,,미탐지,-10.0,,,late
+NORMAL_pre_AXBD_s005_i099_r05_d2000,mult 0%,NORMAL,,381,,,정상 유지,0.0,,,late
+NORMAL_pre_AXBD_s005_i099_r05_d2000,mult 1%,NORMAL,,381,,,정상 유지,0.0,,,late
+NORMAL_pre_AXBD_s005_i099_r05_d2000,mult 2%,NORMAL,,381,,,정상 유지,0.0,,,late
+NORMAL_pre_AXBD_s005_i099_r05_d2000,mult 3%,NORMAL,,381,,,정상 유지,0.0,,,late
+NORMAL_pre_AXBD_s005_i099_r05_d2000,add 1%,NORMAL,,381,,,정상 유지,0.0,,,late
+LTDN_s004_i067_r05_d2000,mult 0%,LTDN[LK],57.0,356,,,미탐지,-10.0,,,late
+LTDN_s004_i067_r05_d2000,mult 1%,LTDN[LK],57.0,356,,,미탐지,-10.0,,,late
+LTDN_s004_i067_r05_d2000,mult 2%,LTDN[LK],57.0,356,,,미탐지,-10.0,,,late
+LTDN_s004_i067_r05_d2000,mult 3%,LTDN[LK],57.0,356,,,미탐지,-10.0,,,late
+LTDN_s004_i067_r05_d2000,add 1%,LTDN[LK],57.0,356,,,미탐지,-10.0,,,late
+NORMAL_pre_LTDN_s004_i067_r05_d2000,mult 0%,NORMAL,,349,,,정상 유지,0.0,,,late
+NORMAL_pre_LTDN_s004_i067_r05_d2000,mult 1%,NORMAL,,349,,,정상 유지,0.0,,,late
+NORMAL_pre_LTDN_s004_i067_r05_d2000,mult 2%,NORMAL,,349,,,정상 유지,0.0,,,late
+NORMAL_pre_LTDN_s004_i067_r05_d2000,mult 3%,NORMAL,,349,,,정상 유지,0.0,,,late
+NORMAL_pre_LTDN_s004_i067_r05_d2000,add 1%,NORMAL,,349,,,정상 유지,0.0,,,late
+LTHX_s004_i119_r05_d2000,mult 0%,LTHX[LK],109.0,407,,,미탐지,-10.0,,,late
+LTHX_s004_i119_r05_d2000,mult 1%,LTHX[LK],109.0,407,,,미탐지,-10.0,,,late
+LTHX_s004_i119_r05_d2000,mult 2%,LTHX[LK],109.0,407,,,미탐지,-10.0,,,late
+LTHX_s004_i119_r05_d2000,mult 3%,LTHX[LK],109.0,407,,,미탐지,-10.0,,,late
+LTHX_s004_i119_r05_d2000,add 1%,LTHX[LK],109.0,407,,,미탐지,-10.0,,,late
+NORMAL_pre_LTHX_s004_i119_r05_d2000,mult 0%,NORMAL,,400,,,정상 유지,0.0,,,late
+NORMAL_pre_LTHX_s004_i119_r05_d2000,mult 1%,NORMAL,,400,,,정상 유지,0.0,,,late
+NORMAL_pre_LTHX_s004_i119_r05_d2000,mult 2%,NORMAL,,400,,,정상 유지,0.0,,,late
+NORMAL_pre_LTHX_s004_i119_r05_d2000,mult 3%,NORMAL,,400,,,정상 유지,0.0,,,late
+NORMAL_pre_LTHX_s004_i119_r05_d2000,add 1%,NORMAL,,400,,,정상 유지,0.0,,,late
+POSRV_s0.01_i123_r05_d2000,mult 0%,POSRV[VO],113.0,412,151.0,POSRV[VO],정답,11.83,1.0,38.0,late
+POSRV_s0.01_i123_r05_d2000,mult 1%,POSRV[VO],113.0,412,151.0,POSRV[VO],정답,11.83,1.0,38.0,late
+POSRV_s0.01_i123_r05_d2000,mult 2%,POSRV[VO],113.0,412,145.0,POSRV[VO],정답,12.33,1.0,32.0,late
+POSRV_s0.01_i123_r05_d2000,mult 3%,POSRV[VO],113.0,412,151.0,POSRV[VO],정답,11.83,1.0,38.0,late
+POSRV_s0.01_i123_r05_d2000,add 1%,POSRV[VO],113.0,412,151.0,POSRV[VO],정답,11.83,1.0,38.0,late
+NORMAL_pre_POSRV_s0.01_i123_r05_d2000,mult 0%,NORMAL,,405,,,정상 유지,0.0,,,late
+NORMAL_pre_POSRV_s0.01_i123_r05_d2000,mult 1%,NORMAL,,405,,,정상 유지,0.0,,,late
+NORMAL_pre_POSRV_s0.01_i123_r05_d2000,mult 2%,NORMAL,,405,,,정상 유지,0.0,,,late
+NORMAL_pre_POSRV_s0.01_i123_r05_d2000,mult 3%,NORMAL,,405,,,정상 유지,0.0,,,late
+NORMAL_pre_POSRV_s0.01_i123_r05_d2000,add 1%,NORMAL,,405,,,정상 유지,0.0,,,late
+TCS_s003_i142_r05_d2000,mult 0%,TCS[VC],132.0,431,309.0,TCS[VC],정답,10.0,1.0,177.0,late
+TCS_s003_i142_r05_d2000,mult 1%,TCS[VC],132.0,431,354.0,TCS[VC],정답,10.0,1.0,222.0,late
+TCS_s003_i142_r05_d2000,mult 2%,TCS[VC],132.0,431,353.0,TCS[VC],정답,10.0,1.0,221.0,late
+TCS_s003_i142_r05_d2000,mult 3%,TCS[VC],132.0,431,353.0,TCS[VC],정답,10.0,1.0,221.0,late
+TCS_s003_i142_r05_d2000,add 1%,TCS[VC],132.0,431,353.0,TCS[VC],정답,10.0,1.0,221.0,late
+NORMAL_pre_TCS_s003_i142_r05_d2000,mult 0%,NORMAL,,424,,,정상 유지,0.0,,,late
+NORMAL_pre_TCS_s003_i142_r05_d2000,mult 1%,NORMAL,,424,,,정상 유지,0.0,,,late
+NORMAL_pre_TCS_s003_i142_r05_d2000,mult 2%,NORMAL,,424,,,정상 유지,0.0,,,late
+NORMAL_pre_TCS_s003_i142_r05_d2000,mult 3%,NORMAL,,424,,,정상 유지,0.0,,,late
+NORMAL_pre_TCS_s003_i142_r05_d2000,add 1%,NORMAL,,424,,,정상 유지,0.0,,,late
+TCS_s010_i162_r07,mult 0%,TCS[VC],159.0,458,175.0,TCS[VC],정답,13.67,1.0,16.0,v6
+TCS_s010_i162_r07,mult 1%,TCS[VC],159.0,458,175.0,TCS[VC],정답,13.67,1.0,16.0,v6
+TCS_s010_i162_r07,mult 2%,TCS[VC],159.0,458,176.0,TCS[VC],정답,13.58,1.0,17.0,v6
+TCS_s010_i162_r07,mult 3%,TCS[VC],159.0,458,176.0,TCS[VC],정답,13.58,1.0,17.0,v6
+TCS_s010_i162_r07,add 1%,TCS[VC],159.0,458,176.0,TCS[VC],정답,13.58,1.0,17.0,v6
+LTDN_s009_i144_r07_d275,mult 0%,LTDN[LK],141.0,440,158.0,LTDN[LK],정답,13.58,1.0,17.0,v6
+LTDN_s009_i144_r07_d275,mult 1%,LTDN[LK],141.0,440,158.0,LTDN[LK],정답,13.58,1.0,17.0,v6
+LTDN_s009_i144_r07_d275,mult 2%,LTDN[LK],141.0,440,167.0,LTDN[LK],정답,12.83,1.0,26.0,v6
+LTDN_s009_i144_r07_d275,mult 3%,LTDN[LK],141.0,440,167.0,LTDN[LK],정답,12.83,1.0,26.0,v6
+LTDN_s009_i144_r07_d275,add 1%,LTDN[LK],141.0,440,175.0,LTDN[LK],정답,12.17,1.0,34.0,v6
+AXBD_s100_i158_r07,mult 0%,AXBD[LK],156.0,455,176.0,AXBD[LK],정답,13.33,1.0,20.0,v6
+AXBD_s100_i158_r07,mult 1%,AXBD[LK],156.0,455,176.0,AXBD[LK],정답,13.33,1.0,20.0,v6
+AXBD_s100_i158_r07,mult 2%,AXBD[LK],156.0,455,175.0,AXBD[LK],정답,13.42,1.0,19.0,v6
+AXBD_s100_i158_r07,mult 3%,AXBD[LK],156.0,455,176.0,AXBD[LK],정답,13.33,1.0,20.0,v6
+AXBD_s100_i158_r07,add 1%,AXBD[LK],156.0,455,175.0,AXBD[LK],정답,13.42,1.0,19.0,v6
+POSRV_s0.87_i130_r07_d994,mult 0%,POSRV[VO],129.0,132,,,미탐지,-10.0,,,v6
+POSRV_s0.87_i130_r07_d994,mult 1%,POSRV[VO],129.0,132,,,미탐지,-10.0,,,v6
+POSRV_s0.87_i130_r07_d994,mult 2%,POSRV[VO],129.0,132,,,미탐지,-10.0,,,v6
+POSRV_s0.87_i130_r07_d994,mult 3%,POSRV[VO],129.0,132,,,미탐지,-10.0,,,v6
+POSRV_s0.87_i130_r07_d994,add 1%,POSRV[VO],129.0,132,,,미탐지,-10.0,,,v6
+POSRV_s0.012_i148_r07,mult 0%,POSRV[VO],147.0,445,162.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.012_i148_r07,mult 1%,POSRV[VO],147.0,445,162.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.012_i148_r07,mult 2%,POSRV[VO],147.0,445,162.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.012_i148_r07,mult 3%,POSRV[VO],147.0,445,162.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.012_i148_r07,add 1%,POSRV[VO],147.0,445,162.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+LTHX_s050_i095_r07_d1094,mult 0%,LTHX[LK],93.0,392,110.0,LTHX[LK],정답,13.58,1.0,17.0,v6
+LTHX_s050_i095_r07_d1094,mult 1%,LTHX[LK],93.0,392,110.0,LTHX[LK],정답,13.58,1.0,17.0,v6
+LTHX_s050_i095_r07_d1094,mult 2%,LTHX[LK],93.0,392,110.0,LTHX[LK],정답,13.58,1.0,17.0,v6
+LTHX_s050_i095_r07_d1094,mult 3%,LTHX[LK],93.0,392,110.0,LTHX[LK],정답,13.58,1.0,17.0,v6
+LTHX_s050_i095_r07_d1094,add 1%,LTHX[LK],93.0,392,110.0,LTHX[LK],정답,13.58,1.0,17.0,v6
+POSRV_s0.081_i118_r07,mult 0%,POSRV[VO],117.0,377,132.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.081_i118_r07,mult 1%,POSRV[VO],117.0,377,132.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.081_i118_r07,mult 2%,POSRV[VO],117.0,377,132.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.081_i118_r07,mult 3%,POSRV[VO],117.0,377,132.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.081_i118_r07,add 1%,POSRV[VO],117.0,377,132.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+TCS_s048_i076_r07_d473,mult 0%,TCS[VC],74.0,373,167.0,TCS[VC],정답,10.0,1.0,93.0,v6
+TCS_s048_i076_r07_d473,mult 1%,TCS[VC],74.0,373,167.0,TCS[VC],정답,10.0,1.0,93.0,v6
+TCS_s048_i076_r07_d473,mult 2%,TCS[VC],74.0,373,167.0,TCS[VC],정답,10.0,1.0,93.0,v6
+TCS_s048_i076_r07_d473,mult 3%,TCS[VC],74.0,373,167.0,TCS[VC],정답,10.0,1.0,93.0,v6
+TCS_s048_i076_r07_d473,add 1%,TCS[VC],74.0,373,167.0,TCS[VC],정답,10.0,1.0,93.0,v6
+LTDN_s001_i094_r07,mult 0%,LTDN[LK],93.0,391,109.0,LTDN[LK],정답,13.67,1.0,16.0,v6
+LTDN_s001_i094_r07,mult 1%,LTDN[LK],93.0,391,109.0,LTDN[LK],정답,13.67,1.0,16.0,v6
+LTDN_s001_i094_r07,mult 2%,LTDN[LK],93.0,391,135.0,LTDN[LK],정답,11.5,1.0,42.0,v6
+LTDN_s001_i094_r07,mult 3%,LTDN[LK],93.0,391,119.0,LTDN[LK],정답,12.83,1.0,26.0,v6
+LTDN_s001_i094_r07,add 1%,LTDN[LK],93.0,391,121.0,LTDN[LK],정답,12.67,1.0,28.0,v6
+AXBD_s002_i143_r07_d838,mult 0%,AXBD[LK],141.0,440,,,미탐지,-10.0,,,v6
+AXBD_s002_i143_r07_d838,mult 1%,AXBD[LK],141.0,440,,,미탐지,-10.0,,,v6
+AXBD_s002_i143_r07_d838,mult 2%,AXBD[LK],141.0,440,,,미탐지,-10.0,,,v6
+AXBD_s002_i143_r07_d838,mult 3%,AXBD[LK],141.0,440,,,미탐지,-10.0,,,v6
+AXBD_s002_i143_r07_d838,add 1%,AXBD[LK],141.0,440,,,미탐지,-10.0,,,v6
+POSRV_s0.35_i173_r07_ic1,mult 0%,POSRV[VO],171.0,178,30.0,AXBD[LK],오경보,-5.0,,,v6
+POSRV_s0.35_i173_r07_ic1,mult 1%,POSRV[VO],171.0,178,30.0,AXBD[LK],오경보,-5.0,,,v6
+POSRV_s0.35_i173_r07_ic1,mult 2%,POSRV[VO],171.0,178,30.0,AXBD[LK],오경보,-5.0,,,v6
+POSRV_s0.35_i173_r07_ic1,mult 3%,POSRV[VO],171.0,178,38.0,AXBD[LK],오경보,-5.0,,,v6
+POSRV_s0.35_i173_r07_ic1,add 1%,POSRV[VO],171.0,178,30.0,AXBD[LK],오경보,-5.0,,,v6
+LTHX_s001_i166_r07_ic1,mult 0%,LTHX[LK],164.0,463,30.0,AXBD[LK],오경보,-5.0,,,v6
+LTHX_s001_i166_r07_ic1,mult 1%,LTHX[LK],164.0,463,39.0,AXBD[LK],오경보,-5.0,,,v6
+LTHX_s001_i166_r07_ic1,mult 2%,LTHX[LK],164.0,463,52.0,AXBD[LK],오경보,-5.0,,,v6
+LTHX_s001_i166_r07_ic1,mult 3%,LTHX[LK],164.0,463,63.0,AXBD[LK],오경보,-5.0,,,v6
+LTHX_s001_i166_r07_ic1,add 1%,LTHX[LK],164.0,463,30.0,AXBD[LK],오경보,-5.0,,,v6
+AXBD_s032_i128_r07_ic1_d166,mult 0%,AXBD[LK],125.0,423,401.0,AXBD[LK],정답,10.0,1.0,276.0,v6
+AXBD_s032_i128_r07_ic1_d166,mult 1%,AXBD[LK],125.0,423,403.0,AXBD[LK],정답,10.0,1.0,278.0,v6
+AXBD_s032_i128_r07_ic1_d166,mult 2%,AXBD[LK],125.0,423,,,미탐지,-10.0,,,v6
+AXBD_s032_i128_r07_ic1_d166,mult 3%,AXBD[LK],125.0,423,404.0,AXBD[LK],정답,10.0,1.0,279.0,v6
+AXBD_s032_i128_r07_ic1_d166,add 1%,AXBD[LK],125.0,423,401.0,AXBD[LK],정답,10.0,1.0,276.0,v6
+NORMAL_long2400_r07_ic1_o1791,mult 0%,NORMAL,,599,498.0,TCS[VC],오경보,-5.0,,,v6
+NORMAL_long2400_r07_ic1_o1791,mult 1%,NORMAL,,599,498.0,TCS[VC],오경보,-5.0,,,v6
+NORMAL_long2400_r07_ic1_o1791,mult 2%,NORMAL,,599,500.0,TCS[VC],오경보,-5.0,,,v6
+NORMAL_long2400_r07_ic1_o1791,mult 3%,NORMAL,,599,506.0,TCS[VC],오경보,-5.0,,,v6
+NORMAL_long2400_r07_ic1_o1791,add 1%,NORMAL,,599,494.0,TCS[VC],오경보,-5.0,,,v6
+TCS_s040_i086_r07,mult 0%,TCS[VC],85.0,383,100.0,TCS[VC],정답,13.75,1.0,15.0,v6
+TCS_s040_i086_r07,mult 1%,TCS[VC],85.0,383,100.0,TCS[VC],정답,13.75,1.0,15.0,v6
+TCS_s040_i086_r07,mult 2%,TCS[VC],85.0,383,100.0,TCS[VC],정답,13.75,1.0,15.0,v6
+TCS_s040_i086_r07,mult 3%,TCS[VC],85.0,383,100.0,TCS[VC],정답,13.75,1.0,15.0,v6
+TCS_s040_i086_r07,add 1%,TCS[VC],85.0,383,100.0,TCS[VC],정답,13.75,1.0,15.0,v6
+LTDN_s076_i113_r07_d373,mult 0%,LTDN[LK],111.0,410,127.0,LTDN[LK],정답,13.67,1.0,16.0,v6
+LTDN_s076_i113_r07_d373,mult 1%,LTDN[LK],111.0,410,126.0,LTDN[LK],정답,13.75,1.0,15.0,v6
+LTDN_s076_i113_r07_d373,mult 2%,LTDN[LK],111.0,410,127.0,LTDN[LK],정답,13.67,1.0,16.0,v6
+LTDN_s076_i113_r07_d373,mult 3%,LTDN[LK],111.0,410,127.0,LTDN[LK],정답,13.67,1.0,16.0,v6
+LTDN_s076_i113_r07_d373,add 1%,LTDN[LK],111.0,410,126.0,LTDN[LK],정답,13.75,1.0,15.0,v6
+LTDN_s016_i077_r07,mult 0%,LTDN[LK],75.0,374,91.0,LTDN[LK],정답,13.67,1.0,16.0,v6
+LTDN_s016_i077_r07,mult 1%,LTDN[LK],75.0,374,91.0,LTDN[LK],정답,13.67,1.0,16.0,v6
+LTDN_s016_i077_r07,mult 2%,LTDN[LK],75.0,374,91.0,LTDN[LK],정답,13.67,1.0,16.0,v6
+LTDN_s016_i077_r07,mult 3%,LTDN[LK],75.0,374,92.0,LTDN[LK],정답,13.58,1.0,17.0,v6
+LTDN_s016_i077_r07,add 1%,LTDN[LK],75.0,374,91.0,LTDN[LK],정답,13.67,1.0,16.0,v6
+AXBD_s005_i177_r07_d722,mult 0%,AXBD[LK],175.0,474,,,미탐지,-10.0,,,v6
+AXBD_s005_i177_r07_d722,mult 1%,AXBD[LK],175.0,474,,,미탐지,-10.0,,,v6
+AXBD_s005_i177_r07_d722,mult 2%,AXBD[LK],175.0,474,,,미탐지,-10.0,,,v6
+AXBD_s005_i177_r07_d722,mult 3%,AXBD[LK],175.0,474,,,미탐지,-10.0,,,v6
+AXBD_s005_i177_r07_d722,add 1%,AXBD[LK],175.0,474,,,미탐지,-10.0,,,v6
+AXBD_s007_i114_r07,mult 0%,AXBD[LK],112.0,411,170.0,AXBD[LK],정답,10.17,1.0,58.0,v6
+AXBD_s007_i114_r07,mult 1%,AXBD[LK],112.0,411,169.0,AXBD[LK],정답,10.25,1.0,57.0,v6
+AXBD_s007_i114_r07,mult 2%,AXBD[LK],112.0,411,181.0,AXBD[LK],정답,10.0,1.0,69.0,v6
+AXBD_s007_i114_r07,mult 3%,AXBD[LK],112.0,411,245.0,AXBD[LK],정답,10.0,1.0,133.0,v6
+AXBD_s007_i114_r07,add 1%,AXBD[LK],112.0,411,202.0,AXBD[LK],정답,10.0,1.0,90.0,v6
+LTHX_s015_i180_r07_d614,mult 0%,LTHX[LK],177.0,476,,,미탐지,-10.0,,,v6
+LTHX_s015_i180_r07_d614,mult 1%,LTHX[LK],177.0,476,,,미탐지,-10.0,,,v6
+LTHX_s015_i180_r07_d614,mult 2%,LTHX[LK],177.0,476,,,미탐지,-10.0,,,v6
+LTHX_s015_i180_r07_d614,mult 3%,LTHX[LK],177.0,476,,,미탐지,-10.0,,,v6
+LTHX_s015_i180_r07_d614,add 1%,LTHX[LK],177.0,476,,,미탐지,-10.0,,,v6
+LTHX_s005_i070_r07,mult 0%,LTHX[LK],69.0,368,89.0,LTHX[LK],정답,13.33,1.0,20.0,v6
+LTHX_s005_i070_r07,mult 1%,LTHX[LK],69.0,368,90.0,LTHX[LK],정답,13.25,1.0,21.0,v6
+LTHX_s005_i070_r07,mult 2%,LTHX[LK],69.0,368,100.0,LTHX[LK],정답,12.42,1.0,31.0,v6
+LTHX_s005_i070_r07,mult 3%,LTHX[LK],69.0,368,126.0,LTHX[LK],정답,10.25,1.0,57.0,v6
+LTHX_s005_i070_r07,add 1%,LTHX[LK],69.0,368,115.0,LTHX[LK],정답,11.17,1.0,46.0,v6
+POSRV_s0.027_i126_r07_d71,mult 0%,POSRV[VO],124.0,423,139.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.027_i126_r07_d71,mult 1%,POSRV[VO],124.0,423,139.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.027_i126_r07_d71,mult 2%,POSRV[VO],124.0,423,139.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.027_i126_r07_d71,mult 3%,POSRV[VO],124.0,423,139.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+POSRV_s0.027_i126_r07_d71,add 1%,POSRV[VO],124.0,423,139.0,POSRV[VO],정답,13.75,1.0,15.0,v6
+LTHX_s022_i167_r07,mult 0%,LTHX[LK],165.0,464,181.0,LTHX[LK],정답,13.67,1.0,16.0,v6
+LTHX_s022_i167_r07,mult 1%,LTHX[LK],165.0,464,181.0,LTHX[LK],정답,13.67,1.0,16.0,v6
+LTHX_s022_i167_r07,mult 2%,LTHX[LK],165.0,464,181.0,LTHX[LK],정답,13.67,1.0,16.0,v6
+LTHX_s022_i167_r07,mult 3%,LTHX[LK],165.0,464,182.0,LTHX[LK],정답,13.58,1.0,17.0,v6
+LTHX_s022_i167_r07,add 1%,LTHX[LK],165.0,464,181.0,LTHX[LK],정답,13.67,1.0,16.0,v6
+TCS_s004_i125_r07_d941,mult 0%,TCS[VC],124.0,422,,,미탐지,-10.0,,,v6
+TCS_s004_i125_r07_d941,mult 1%,TCS[VC],124.0,422,,,미탐지,-10.0,,,v6
+TCS_s004_i125_r07_d941,mult 2%,TCS[VC],124.0,422,,,미탐지,-10.0,,,v6
+TCS_s004_i125_r07_d941,mult 3%,TCS[VC],124.0,422,,,미탐지,-10.0,,,v6
+TCS_s004_i125_r07_d941,add 1%,TCS[VC],124.0,422,,,미탐지,-10.0,,,v6
+LTDN_s005_i086_r07_ic1,mult 0%,LTDN[LK],85.0,384,30.0,AXBD[LK],오경보,-5.0,,,v6
+LTDN_s005_i086_r07_ic1,mult 1%,LTDN[LK],85.0,384,46.0,AXBD[LK],오경보,-5.0,,,v6
+LTDN_s005_i086_r07_ic1,mult 2%,LTDN[LK],85.0,384,67.0,AXBD[LK],오경보,-5.0,,,v6
+LTDN_s005_i086_r07_ic1,mult 3%,LTDN[LK],85.0,384,52.0,AXBD[LK],오경보,-5.0,,,v6
+LTDN_s005_i086_r07_ic1,add 1%,LTDN[LK],85.0,384,60.0,AXBD[LK],오경보,-5.0,,,v6
+TCS_s002_i137_r07_ic1_d380,mult 0%,TCS[VC],135.0,434,150.0,TCS[VC],정답,13.75,1.0,15.0,v6
+TCS_s002_i137_r07_ic1_d380,mult 1%,TCS[VC],135.0,434,154.0,TCS[VC],정답,13.42,1.0,19.0,v6
+TCS_s002_i137_r07_ic1_d380,mult 2%,TCS[VC],135.0,434,153.0,TCS[VC],정답,13.5,1.0,18.0,v6
+TCS_s002_i137_r07_ic1_d380,mult 3%,TCS[VC],135.0,434,376.0,AXBD[LK],오진,0.0,,,v6
+TCS_s002_i137_r07_ic1_d380,add 1%,TCS[VC],135.0,434,153.0,TCS[VC],정답,13.5,1.0,18.0,v6
+NORMAL_pPORV208_r07_d616,mult 0%,NORMAL,,479,,,정상 유지,0.0,,,v6
+NORMAL_pPORV208_r07_d616,mult 1%,NORMAL,,479,,,정상 유지,0.0,,,v6
+NORMAL_pPORV208_r07_d616,mult 2%,NORMAL,,479,,,정상 유지,0.0,,,v6
+NORMAL_pPORV208_r07_d616,mult 3%,NORMAL,,479,,,정상 유지,0.0,,,v6
+NORMAL_pPORV208_r07_d616,add 1%,NORMAL,,479,,,정상 유지,0.0,,,v6
+NORMAL_pTBN128_r07_d556,mult 0%,NORMAL,,478,,,정상 유지,0.0,,,v6
+NORMAL_pTBN128_r07_d556,mult 1%,NORMAL,,478,,,정상 유지,0.0,,,v6
+NORMAL_pTBN128_r07_d556,mult 2%,NORMAL,,478,,,정상 유지,0.0,,,v6
+NORMAL_pTBN128_r07_d556,mult 3%,NORMAL,,478,,,정상 유지,0.0,,,v6
+NORMAL_pTBN128_r07_d556,add 1%,NORMAL,,478,,,정상 유지,0.0,,,v6
+NORMAL_pTBN073_r08_ic1_d1878,mult 0%,NORMAL,,479,417.0,TCS[VC],오경보,-5.0,,,v7 T
+NORMAL_pTBN073_r08_ic1_d1878,mult 1%,NORMAL,,479,420.0,TCS[VC],오경보,-5.0,,,v7 T
+NORMAL_pTBN073_r08_ic1_d1878,mult 2%,NORMAL,,479,417.0,TCS[VC],오경보,-5.0,,,v7 T
+NORMAL_pTBN073_r08_ic1_d1878,mult 3%,NORMAL,,479,422.0,TCS[VC],오경보,-5.0,,,v7 T
+NORMAL_pTBN073_r08_ic1_d1878,add 1%,NORMAL,,479,415.0,TCS[VC],오경보,-5.0,,,v7 T
+AXBD_s002_i143_r08_ic1_d512,mult 0%,AXBD[LK],141.0,440,30.0,TCS[VC],오경보,-5.0,,,v7 T
+AXBD_s002_i143_r08_ic1_d512,mult 1%,AXBD[LK],141.0,440,30.0,TCS[VC],오경보,-5.0,,,v7 T
+AXBD_s002_i143_r08_ic1_d512,mult 2%,AXBD[LK],141.0,440,33.0,TCS[VC],오경보,-5.0,,,v7 T
+AXBD_s002_i143_r08_ic1_d512,mult 3%,AXBD[LK],141.0,440,343.0,AXBD[LK],정답,10.0,1.0,202.0,v7 T
+AXBD_s002_i143_r08_ic1_d512,add 1%,AXBD[LK],141.0,440,30.0,TCS[VC],오경보,-5.0,,,v7 T
+AXBD_s003_i174_r08_d357,mult 0%,AXBD[LK],172.0,471,,,미탐지,-10.0,,,v7 T
+AXBD_s003_i174_r08_d357,mult 1%,AXBD[LK],172.0,471,,,미탐지,-10.0,,,v7 T
+AXBD_s003_i174_r08_d357,mult 2%,AXBD[LK],172.0,471,,,미탐지,-10.0,,,v7 T
+AXBD_s003_i174_r08_d357,mult 3%,AXBD[LK],172.0,471,,,미탐지,-10.0,,,v7 T
+AXBD_s003_i174_r08_d357,add 1%,AXBD[LK],172.0,471,,,미탐지,-10.0,,,v7 T
+LTHX_s004_i177_r08_ic1_d838,mult 0%,LTHX[LK],175.0,474,,,미탐지,-10.0,,,v7 T
+LTHX_s004_i177_r08_ic1_d838,mult 1%,LTHX[LK],175.0,474,,,미탐지,-10.0,,,v7 T
+LTHX_s004_i177_r08_ic1_d838,mult 2%,LTHX[LK],175.0,474,,,미탐지,-10.0,,,v7 T
+LTHX_s004_i177_r08_ic1_d838,mult 3%,LTHX[LK],175.0,474,,,미탐지,-10.0,,,v7 T
+LTHX_s004_i177_r08_ic1_d838,add 1%,LTHX[LK],175.0,474,,,미탐지,-10.0,,,v7 T
+LTDN_s010_i074_r08_ic1_d1166,mult 0%,LTDN[LK],72.0,371,98.0,LTDN[LK],정답,12.83,1.0,26.0,v7 T
+LTDN_s010_i074_r08_ic1_d1166,mult 1%,LTDN[LK],72.0,371,98.0,LTDN[LK],정답,12.83,1.0,26.0,v7 T
+LTDN_s010_i074_r08_ic1_d1166,mult 2%,LTDN[LK],72.0,371,,,미탐지,-10.0,,,v7 T
+LTDN_s010_i074_r08_ic1_d1166,mult 3%,LTDN[LK],72.0,371,,,미탐지,-10.0,,,v7 T
+LTDN_s010_i074_r08_ic1_d1166,add 1%,LTDN[LK],72.0,371,92.0,LTDN[LK],정답,13.33,1.0,20.0,v7 T
+POSRV_s0.67_i112_r08_ic1_d470,mult 0%,POSRV[VO],111.0,115,65.0,TCS[VC],오경보,-5.0,,,v7 T
+POSRV_s0.67_i112_r08_ic1_d470,mult 1%,POSRV[VO],111.0,115,42.0,TCS[VC],오경보,-5.0,,,v7 T
+POSRV_s0.67_i112_r08_ic1_d470,mult 2%,POSRV[VO],111.0,115,,,미탐지,-10.0,,,v7 T
+POSRV_s0.67_i112_r08_ic1_d470,mult 3%,POSRV[VO],111.0,115,,,미탐지,-10.0,,,v7 T
+POSRV_s0.67_i112_r08_ic1_d470,add 1%,POSRV[VO],111.0,115,85.0,TCS[VC],오경보,-5.0,,,v7 T
+LTHX_s005_i083_r08_d1160,mult 0%,LTHX[LK],81.0,380,,,미탐지,-10.0,,,v7 T
+LTHX_s005_i083_r08_d1160,mult 1%,LTHX[LK],81.0,380,,,미탐지,-10.0,,,v7 T
+LTHX_s005_i083_r08_d1160,mult 2%,LTHX[LK],81.0,380,,,미탐지,-10.0,,,v7 T
+LTHX_s005_i083_r08_d1160,mult 3%,LTHX[LK],81.0,380,,,미탐지,-10.0,,,v7 T
+LTHX_s005_i083_r08_d1160,add 1%,LTHX[LK],81.0,380,,,미탐지,-10.0,,,v7 T
+TCS_s032_i073_r08_ic1_d990,mult 0%,TCS[VC],72.0,371,99.0,TCS[VC],정답,12.75,1.0,27.0,v7 T
+TCS_s032_i073_r08_ic1_d990,mult 1%,TCS[VC],72.0,371,99.0,TCS[VC],정답,12.75,1.0,27.0,v7 T
+TCS_s032_i073_r08_ic1_d990,mult 2%,TCS[VC],72.0,371,98.0,TCS[VC],정답,12.83,1.0,26.0,v7 T
+TCS_s032_i073_r08_ic1_d990,mult 3%,TCS[VC],72.0,371,98.0,TCS[VC],정답,12.83,1.0,26.0,v7 T
+TCS_s032_i073_r08_ic1_d990,add 1%,TCS[VC],72.0,371,99.0,TCS[VC],정답,12.75,1.0,27.0,v7 T
