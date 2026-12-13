@@ -1,0 +1,681 @@
+[2026-12-12 16:34:56] v7 배치 시작: 계획 49개 중 남은 49개 (dry=False) 로그 logs/batch_v7_20261212_1634.log
+[2026-12-12 16:34:56] 12-13 10:00을 넘겨 끝날 시나리오는 시작하지 않음
+[2026-12-12 16:34:56] === AXBD_s005_i172_r08_ic1_d586 (AXBD[LK], MALF 38=5, inject 758s, preop '' @) ===
+[2026-12-12 16:35:18]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 16:35:18]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 16:35:20]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=5 delay=758 -> 127.0.0.1:7002
+[2026-12-12 16:35:23]   UDP MALF num=38 opt=5 delay=758
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 16:35:24]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 16:53:04]   UDP FREEZE
+[2026-12-12 16:53:11]   stopA
+[2026-12-12 16:53:11]   QC: rows=1056, bad_rows=0, gaps=0, dup=0, dur_s=1058.8, trip_s=, inject_obs_s=804.4, inject_obs_var=WCHGNO, kswo115_on_s=
+[2026-12-12 16:53:11] === LTDN_s018_i135_r08_ic1_d778 (LTDN[LK], MALF 36=18, inject 913s, preop '' @) ===
+[2026-12-12 16:53:32]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 16:53:32]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 16:53:34]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=18 delay=913 -> 127.0.0.1:7002
+[2026-12-12 16:53:37]   UDP MALF num=36 opt=18 delay=913
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 16:53:38]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 17:13:52]   UDP FREEZE
+[2026-12-12 17:13:59]   stopA
+[2026-12-12 17:14:00]   QC: rows=1210, bad_rows=0, gaps=0, dup=0, dur_s=1213.6, trip_s=, inject_obs_s=971.0, inject_obs_var=UCHGUT, kswo115_on_s=
+[2026-12-12 17:14:00] === LTHX_s006_i160_r08_ic1_d730 (LTHX[LK], MALF 37=6, inject 890s, preop '' @) ===
+[2026-12-12 17:14:21]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 17:14:21]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 17:14:23]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=6 delay=890 -> 127.0.0.1:7002
+[2026-12-12 17:14:26]   UDP MALF num=37 opt=6 delay=890
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 17:14:27]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 17:34:17]   UDP FREEZE
+[2026-12-12 17:34:25]   stopA
+[2026-12-12 17:34:25]   QC: rows=1186, bad_rows=0, gaps=0, dup=0, dur_s=1190.0, trip_s=, inject_obs_s=889.6, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-12 17:34:25] === TCS_s002_i104_r08_ic1_d819 (TCS[VC], SET BHTV=0.8526, inject 923s, preop 'KSWO228=1' @884) ===
+[2026-12-12 17:34:46]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 17:34:46]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 17:34:48]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 17:34:51]   UDP RUN
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-12-12 17:49:35]   UDP SET KSWO228=1
+sent SET BHTV=0.8526 -> 127.0.0.1:7002
+[2026-12-12 17:50:14]   UDP SET BHTV=0.8526
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 17:55:15]   UDP FREEZE
+[2026-12-12 17:55:22]   stopA
+[2026-12-12 17:55:23]   QC: rows=1220, bad_rows=0, gaps=0, dup=0, dur_s=1223.6, trip_s=, inject_obs_s=922.8, inject_obs_var=BHTV, kswo115_on_s=
+[2026-12-12 17:55:23] === LTDN_s010_i117_r08_d577 (LTDN[LK], MALF 36=10, inject 694s, preop '' @) ===
+[2026-12-12 17:55:44]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 17:55:44]   UDP FREEZE
+sent MALF num=36 opt=10 delay=694 -> 127.0.0.1:7002
+[2026-12-12 17:55:46]   UDP MALF num=36 opt=10 delay=694
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 17:55:47]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 18:12:22]   UDP FREEZE
+[2026-12-12 18:12:29]   stopA
+[2026-12-12 18:12:29]   QC: rows=991, bad_rows=0, gaps=0, dup=0, dur_s=994.0, trip_s=, inject_obs_s=764.2, inject_obs_var=UCHGUT, kswo115_on_s=
+[2026-12-12 18:12:29] === AXBD_s003_i132_r08_d963 (AXBD[LK], MALF 38=3, inject 1095s, preop '' @) ===
+[2026-12-12 18:12:50]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 18:12:50]   UDP FREEZE
+sent MALF num=38 opt=3 delay=1095 -> 127.0.0.1:7002
+[2026-12-12 18:12:52]   UDP MALF num=38 opt=3 delay=1095
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 18:12:53]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 18:36:10]   UDP FREEZE
+[2026-12-12 18:36:17]   stopA
+[2026-12-12 18:36:17]   QC: rows=1391, bad_rows=0, gaps=0, dup=0, dur_s=1395.8, trip_s=, inject_obs_s=1122.6, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-12 18:36:17] === LTDN_s008_i141_r08_ic1 (LTDN[LK], MALF 36=8, inject 141s, preop '' @) ===
+[2026-12-12 18:36:38]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 18:36:38]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 18:36:40]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=8 delay=141 -> 127.0.0.1:7002
+[2026-12-12 18:36:43]   UDP MALF num=36 opt=8 delay=141
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 18:36:44]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 18:44:07]   UDP FREEZE
+[2026-12-12 18:44:14]   stopA
+[2026-12-12 18:44:14]   QC: rows=441, bad_rows=0, gaps=0, dup=0, dur_s=442.0, trip_s=, inject_obs_s=149.8, inject_obs_var=UCHGUT, kswo115_on_s=
+[2026-12-12 18:44:14] === LTHX_s002_i156_r08_d505 (LTHX[LK], MALF 37=2, inject 661s, preop '' @) ===
+[2026-12-12 18:44:35]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 18:44:35]   UDP FREEZE
+sent MALF num=37 opt=2 delay=661 -> 127.0.0.1:7002
+[2026-12-12 18:44:37]   UDP MALF num=37 opt=2 delay=661
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 18:44:38]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:00:41]   UDP FREEZE
+[2026-12-12 19:00:48]   stopA
+[2026-12-12 19:00:48]   QC: rows=959, bad_rows=0, gaps=0, dup=0, dur_s=961.8, trip_s=, inject_obs_s=661.6, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-12 19:00:48] === AXBD_s002_i135_r08_ic1 (AXBD[LK], MALF 38=2, inject 135s, preop '' @) ===
+[2026-12-12 19:01:10]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:01:10]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 19:01:12]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=2 delay=135 -> 127.0.0.1:7002
+[2026-12-12 19:01:15]   UDP MALF num=38 opt=2 delay=135
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 19:01:16]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:08:33]   UDP FREEZE
+[2026-12-12 19:08:40]   stopA
+[2026-12-12 19:08:40]   QC: rows=436, bad_rows=0, gaps=0, dup=0, dur_s=436.8, trip_s=, inject_obs_s=170.6, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-12 19:08:40] === TCS_s002_i167_r08_ic1_d907 (TCS[VC], SET BHTV=0.8526, inject 1074s, preop 'KSWO228=1' @923) ===
+[2026-12-12 19:09:01]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:09:01]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 19:09:03]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 19:09:06]   UDP RUN
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-12-12 19:24:29]   UDP SET KSWO228=1
+sent SET BHTV=0.8526 -> 127.0.0.1:7002
+[2026-12-12 19:27:00]   UDP SET BHTV=0.8526
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:32:02]   UDP FREEZE
+[2026-12-12 19:32:09]   stopA
+[2026-12-12 19:32:10]   QC: rows=1371, bad_rows=0, gaps=0, dup=0, dur_s=1375.8, trip_s=, inject_obs_s=1074.4, inject_obs_var=BHTV, kswo115_on_s=
+[2026-12-12 19:32:10] === LTDN_s013_i081_r08_ic1 (LTDN[LK], MALF 36=13, inject 81s, preop '' @) ===
+[2026-12-12 19:32:31]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:32:31]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 19:32:33]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=13 delay=81 -> 127.0.0.1:7002
+[2026-12-12 19:32:36]   UDP MALF num=36 opt=13 delay=81
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 19:32:37]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:39:00]   UDP FREEZE
+[2026-12-12 19:39:07]   stopA
+[2026-12-12 19:39:07]   QC: rows=382, bad_rows=0, gaps=0, dup=0, dur_s=382.6, trip_s=, inject_obs_s=94.4, inject_obs_var=UCHGUT, kswo115_on_s=
+[2026-12-12 19:39:07] === LTDN_s011_i106_r08_ic1 (LTDN[LK], MALF 36=11, inject 106s, preop '' @) ===
+[2026-12-12 19:39:29]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:39:29]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 19:39:31]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=11 delay=106 -> 127.0.0.1:7002
+[2026-12-12 19:39:34]   UDP MALF num=36 opt=11 delay=106
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 19:39:35]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:46:22]   UDP FREEZE
+[2026-12-12 19:46:29]   stopA
+[2026-12-12 19:46:29]   QC: rows=406, bad_rows=0, gaps=0, dup=0, dur_s=406.8, trip_s=, inject_obs_s=117.6, inject_obs_var=UCHGUT, kswo115_on_s=
+[2026-12-12 19:46:29] === LTDN_s005_i151_r08_ic1 (LTDN[LK], MALF 36=5, inject 151s, preop '' @) ===
+[2026-12-12 19:46:50]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:46:50]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 19:46:52]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=5 delay=151 -> 127.0.0.1:7002
+[2026-12-12 19:46:55]   UDP MALF num=36 opt=5 delay=151
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 19:46:56]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:54:30]   UDP FREEZE
+[2026-12-12 19:54:37]   stopA
+[2026-12-12 19:54:37]   QC: rows=451, bad_rows=0, gaps=0, dup=0, dur_s=452.0, trip_s=, inject_obs_s=154.6, inject_obs_var=URHXUT, kswo115_on_s=
+[2026-12-12 19:54:37] === LTHX_s001_i134_r08_ic1 (LTHX[LK], MALF 37=1, inject 134s, preop '' @) ===
+[2026-12-12 19:54:58]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 19:54:58]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 19:55:00]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=1 delay=134 -> 127.0.0.1:7002
+[2026-12-12 19:55:03]   UDP MALF num=37 opt=1 delay=134
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 19:55:04]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:02:20]   UDP FREEZE
+[2026-12-12 20:02:27]   stopA
+[2026-12-12 20:02:28]   QC: rows=435, bad_rows=0, gaps=0, dup=0, dur_s=435.8, trip_s=, inject_obs_s=213.8, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-12 20:02:28] === LTHX_s002_i155_r08_ic1 (LTHX[LK], MALF 37=2, inject 155s, preop '' @) ===
+[2026-12-12 20:02:49]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:02:49]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 20:02:51]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=2 delay=155 -> 127.0.0.1:7002
+[2026-12-12 20:02:54]   UDP MALF num=37 opt=2 delay=155
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 20:02:55]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:10:31]   UDP FREEZE
+[2026-12-12 20:10:38]   stopA
+[2026-12-12 20:10:38]   QC: rows=455, bad_rows=0, gaps=0, dup=0, dur_s=455.8, trip_s=, inject_obs_s=155.6, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-12 20:10:38] === AXBD_s003_i153_r08_ic1 (AXBD[LK], MALF 38=3, inject 153s, preop '' @) ===
+[2026-12-12 20:10:59]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:10:59]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 20:11:01]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=3 delay=153 -> 127.0.0.1:7002
+[2026-12-12 20:11:04]   UDP MALF num=38 opt=3 delay=153
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 20:11:05]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:18:40]   UDP FREEZE
+[2026-12-12 20:18:47]   stopA
+[2026-12-12 20:18:47]   QC: rows=453, bad_rows=0, gaps=0, dup=0, dur_s=454.0, trip_s=, inject_obs_s=210.0, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-12 20:18:47] === AXBD_s008_i105_r08_ic1_d453 (AXBD[LK], MALF 38=8, inject 558s, preop '' @) ===
+[2026-12-12 20:19:08]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:19:08]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 20:19:10]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=8 delay=558 -> 127.0.0.1:7002
+[2026-12-12 20:19:13]   UDP MALF num=38 opt=8 delay=558
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 20:19:14]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:33:34]   UDP FREEZE
+[2026-12-12 20:33:41]   stopA
+[2026-12-12 20:33:41]   QC: rows=857, bad_rows=0, gaps=0, dup=0, dur_s=859.4, trip_s=, inject_obs_s=577.4, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-12 20:33:41] === LTDN_s005_i171_r08_ic1_d588 (LTDN[LK], MALF 36=5, inject 759s, preop '' @) ===
+[2026-12-12 20:34:02]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:34:02]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 20:34:04]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=5 delay=759 -> 127.0.0.1:7002
+[2026-12-12 20:34:07]   UDP MALF num=36 opt=5 delay=759
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 20:34:08]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:51:49]   UDP FREEZE
+[2026-12-12 20:51:56]   stopA
+[2026-12-12 20:51:56]   QC: rows=1056, bad_rows=0, gaps=0, dup=0, dur_s=1059.6, trip_s=, inject_obs_s=764.2, inject_obs_var=URHXUT, kswo115_on_s=
+[2026-12-12 20:51:56] === LTHX_s004_i086_r08_ic1_d516 (LTHX[LK], MALF 37=4, inject 602s, preop '' @) ===
+[2026-12-12 20:52:17]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 20:52:17]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 20:52:19]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=4 delay=602 -> 127.0.0.1:7002
+[2026-12-12 20:52:22]   UDP MALF num=37 opt=4 delay=602
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 20:52:23]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 21:07:27]   UDP FREEZE
+[2026-12-12 21:07:34]   stopA
+[2026-12-12 21:07:35]   QC: rows=901, bad_rows=0, gaps=0, dup=0, dur_s=903.2, trip_s=, inject_obs_s=601.4, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-12 21:07:35] === TCS_s004_i172_r08_ic1_d591 (TCS[VC], SET BHTV=0.8352, inject 763s, preop 'KSWO228=1' @617) ===
+[2026-12-12 21:07:56]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 21:07:56]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 21:07:58]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 21:08:01]   UDP RUN
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-12-12 21:18:18]   UDP SET KSWO228=1
+sent SET BHTV=0.8352 -> 127.0.0.1:7002
+[2026-12-12 21:20:44]   UDP SET BHTV=0.8352
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 21:25:45]   UDP FREEZE
+[2026-12-12 21:25:52]   stopA
+[2026-12-12 21:25:52]   QC: rows=1060, bad_rows=0, gaps=0, dup=0, dur_s=1063.4, trip_s=, inject_obs_s=763.2, inject_obs_var=BHTV, kswo115_on_s=
+[2026-12-12 21:25:52] === NORMAL_pTBN073_r08_ic1_d1878 (NORMAL, NONE =, inject 0s, preop 'KSWO228=1' @1951) ===
+[2026-12-12 21:26:13]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 21:26:13]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 21:26:15]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 21:26:18]   UDP RUN
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-12-12 21:58:49]   UDP SET KSWO228=1
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 22:05:39]   UDP FREEZE
+[2026-12-12 22:05:46]   stopA
+[2026-12-12 22:05:46]   QC: rows=2351, bad_rows=0, gaps=0, dup=0, dur_s=2360.0, trip_s=, inject_obs_s=, inject_obs_var=, kswo115_on_s=
+[2026-12-12 22:05:46] === AXBD_s002_i143_r08_ic1_d512 (AXBD[LK], MALF 38=2, inject 655s, preop '' @) ===
+[2026-12-12 22:06:08]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 22:06:08]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 22:06:10]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=2 delay=655 -> 127.0.0.1:7002
+[2026-12-12 22:06:13]   UDP MALF num=38 opt=2 delay=655
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 22:06:14]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 22:22:10]   UDP FREEZE
+[2026-12-12 22:22:17]   stopA
+[2026-12-12 22:22:17]   QC: rows=952, bad_rows=0, gaps=0, dup=0, dur_s=955.0, trip_s=, inject_obs_s=721.2, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-12 22:22:17] === AXBD_s003_i174_r08_d357 (AXBD[LK], MALF 38=3, inject 531s, preop '' @) ===
+[2026-12-12 22:22:38]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 22:22:38]   UDP FREEZE
+sent MALF num=38 opt=3 delay=531 -> 127.0.0.1:7002
+[2026-12-12 22:22:40]   UDP MALF num=38 opt=3 delay=531
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 22:22:41]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 22:36:34]   UDP FREEZE
+[2026-12-12 22:36:41]   stopA
+[2026-12-12 22:36:41]   QC: rows=830, bad_rows=0, gaps=0, dup=0, dur_s=832.2, trip_s=, inject_obs_s=591.4, inject_obs_var=WCHGNO, kswo115_on_s=
+[2026-12-12 22:36:41] === LTHX_s004_i177_r08_ic1_d838 (LTHX[LK], MALF 37=4, inject 1015s, preop '' @) ===
+[2026-12-12 22:37:02]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 22:37:02]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 22:37:04]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=4 delay=1015 -> 127.0.0.1:7002
+[2026-12-12 22:37:07]   UDP MALF num=37 opt=4 delay=1015
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 22:37:08]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 22:59:04]   UDP FREEZE
+[2026-12-12 22:59:11]   stopA
+[2026-12-12 22:59:12]   QC: rows=1311, bad_rows=0, gaps=0, dup=0, dur_s=1315.6, trip_s=, inject_obs_s=1015.4, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-12 22:59:12] === LTHX_s005_i127_r08_ic1_d635 (LTHX[LK], MALF 37=5, inject 762s, preop '' @) ===
+[2026-12-12 22:59:33]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 22:59:33]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 22:59:35]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=5 delay=762 -> 127.0.0.1:7002
+[2026-12-12 22:59:38]   UDP MALF num=37 opt=5 delay=762
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 22:59:39]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 23:17:22]   UDP FREEZE
+[2026-12-12 23:17:29]   stopA
+[2026-12-12 23:17:30]   QC: rows=1059, bad_rows=0, gaps=0, dup=0, dur_s=1062.4, trip_s=, inject_obs_s=762.2, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-12 23:17:30] === LTHX_s008_i102_r08_ic1_d1238 (LTHX[LK], MALF 37=8, inject 1340s, preop '' @) ===
+[2026-12-12 23:17:51]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 23:17:51]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-12 23:17:53]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=8 delay=1340 -> 127.0.0.1:7002
+[2026-12-12 23:17:56]   UDP MALF num=37 opt=8 delay=1340
+sent RUN -> 127.0.0.1:7002
+[2026-12-12 23:17:57]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-12 23:45:19]   UDP FREEZE
+[2026-12-12 23:45:26]   stopA
+[2026-12-12 23:45:27]   QC: rows=1635, bad_rows=0, gaps=0, dup=0, dur_s=1640.8, trip_s=, inject_obs_s=1339.6, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-12 23:45:27] 자정을 넘김 → 00:01:00 까지 대기 (CNS 꺼진 상태)
+[2026-12-13 00:01:00] === AXBD_s006_i075_r08_ic1_d597 (AXBD[LK], MALF 38=6, inject 672s, preop '' @) ===
+[2026-12-13 00:01:21]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 00:01:21]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 00:01:23]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=6 delay=672 -> 127.0.0.1:7002
+[2026-12-13 00:01:26]   UDP MALF num=38 opt=6 delay=672
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 00:01:27]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 00:17:40]   UDP FREEZE
+[2026-12-13 00:17:47]   stopA
+[2026-12-13 00:17:47]   QC: rows=969, bad_rows=0, gaps=0, dup=0, dur_s=972.0, trip_s=, inject_obs_s=739.0, inject_obs_var=WCHGNO, kswo115_on_s=
+[2026-12-13 00:17:47] === AXBD_s002_i161_r08_d315 (AXBD[LK], MALF 38=2, inject 476s, preop '' @) ===
+[2026-12-13 00:18:08]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 00:18:08]   UDP FREEZE
+sent MALF num=38 opt=2 delay=476 -> 127.0.0.1:7002
+[2026-12-13 00:18:10]   UDP MALF num=38 opt=2 delay=476
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 00:18:11]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 00:31:09]   UDP FREEZE
+[2026-12-13 00:31:16]   stopA
+[2026-12-13 00:31:16]   QC: rows=774, bad_rows=0, gaps=0, dup=0, dur_s=776.2, trip_s=, inject_obs_s=523.2, inject_obs_var=WCHGNO, kswo115_on_s=
+[2026-12-13 00:31:16] === LTDN_s008_i094_r08_ic1_d986 (LTDN[LK], MALF 36=8, inject 1080s, preop '' @) ===
+[2026-12-13 00:31:37]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 00:31:37]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 00:31:39]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=8 delay=1080 -> 127.0.0.1:7002
+[2026-12-13 00:31:42]   UDP MALF num=36 opt=8 delay=1080
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 00:31:43]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 00:54:45]   UDP FREEZE
+[2026-12-13 00:54:53]   stopA
+[2026-12-13 00:54:53]   QC: rows=1377, bad_rows=0, gaps=0, dup=0, dur_s=1381.8, trip_s=, inject_obs_s=1082.6, inject_obs_var=URHXUT, kswo115_on_s=
+[2026-12-13 00:54:53] === TCS_s003_i141_r08_ic1_d733 (TCS[VC], SET BHTV=0.8439, inject 874s, preop 'KSWO228=1' @767) ===
+[2026-12-13 00:55:14]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 00:55:14]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 00:55:16]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 00:55:19]   UDP RUN
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-12-13 01:08:06]   UDP SET KSWO228=1
+sent SET BHTV=0.8439 -> 127.0.0.1:7002
+[2026-12-13 01:09:53]   UDP SET BHTV=0.8439
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 01:14:55]   UDP FREEZE
+[2026-12-13 01:15:02]   stopA
+[2026-12-13 01:15:03]   QC: rows=1172, bad_rows=0, gaps=0, dup=0, dur_s=1175.4, trip_s=, inject_obs_s=873.6, inject_obs_var=BHTV, kswo115_on_s=
+[2026-12-13 01:15:03] === AXBD_s004_i172_r08_ic1_d901 (AXBD[LK], MALF 38=4, inject 1073s, preop '' @) ===
+[2026-12-13 01:15:24]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 01:15:24]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 01:15:26]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=4 delay=1073 -> 127.0.0.1:7002
+[2026-12-13 01:15:29]   UDP MALF num=38 opt=4 delay=1073
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 01:15:30]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 01:38:25]   UDP FREEZE
+[2026-12-13 01:38:32]   stopA
+[2026-12-13 01:38:33]   QC: rows=1370, bad_rows=0, gaps=0, dup=0, dur_s=1374.6, trip_s=, inject_obs_s=1108.6, inject_obs_var=WCHGNO, kswo115_on_s=
+[2026-12-13 01:38:33] === LTDN_s010_i062_r08_ic1_d986 (LTDN[LK], MALF 36=10, inject 1048s, preop '' @) ===
+[2026-12-13 01:38:54]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 01:38:54]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 01:38:56]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=10 delay=1048 -> 127.0.0.1:7002
+[2026-12-13 01:38:59]   UDP MALF num=36 opt=10 delay=1048
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 01:39:00]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 02:01:30]   UDP FREEZE
+[2026-12-13 02:01:37]   stopA
+[2026-12-13 02:01:38]   QC: rows=1345, bad_rows=0, gaps=0, dup=0, dur_s=1349.4, trip_s=, inject_obs_s=1056.2, inject_obs_var=UCHGUT, kswo115_on_s=
+[2026-12-13 02:01:38] === LTHX_s010_i074_r08_ic1_d1023 (LTHX[LK], MALF 37=10, inject 1097s, preop '' @) ===
+[2026-12-13 02:01:59]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 02:01:59]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 02:02:01]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=37 opt=10 delay=1097 -> 127.0.0.1:7002
+[2026-12-13 02:02:04]   UDP MALF num=37 opt=10 delay=1097
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 02:02:05]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 02:25:23]   UDP FREEZE
+[2026-12-13 02:25:30]   stopA
+[2026-12-13 02:25:31]   QC: rows=1393, bad_rows=0, gaps=0, dup=0, dur_s=1397.8, trip_s=, inject_obs_s=1096.6, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-13 02:25:31] === TCS_s003_i094_r08_ic1_d1088 (TCS[VC], SET BHTV=0.8439, inject 1182s, preop 'KSWO228=1' @1167) ===
+[2026-12-13 02:25:52]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 02:25:52]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 02:25:54]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 02:25:57]   UDP RUN
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-12-13 02:45:24]   UDP SET KSWO228=1
+sent SET BHTV=0.8439 -> 127.0.0.1:7002
+[2026-12-13 02:45:39]   UDP SET BHTV=0.8439
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 02:50:40]   UDP FREEZE
+[2026-12-13 02:50:47]   stopA
+[2026-12-13 02:50:47]   QC: rows=1477, bad_rows=0, gaps=0, dup=0, dur_s=1482.2, trip_s=, inject_obs_s=1182.0, inject_obs_var=BHTV, kswo115_on_s=
+[2026-12-13 02:50:47] === LTDN_s010_i074_r08_ic1_d1166 (LTDN[LK], MALF 36=10, inject 1240s, preop '' @) ===
+[2026-12-13 02:51:08]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 02:51:08]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 02:51:10]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=36 opt=10 delay=1240 -> 127.0.0.1:7002
+[2026-12-13 02:51:13]   UDP MALF num=36 opt=10 delay=1240
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 02:51:14]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 03:16:56]   UDP FREEZE
+[2026-12-13 03:17:03]   stopA
+[2026-12-13 03:17:04]   QC: rows=1535, bad_rows=0, gaps=0, dup=0, dur_s=1540.4, trip_s=, inject_obs_s=1239.2, inject_obs_var=URHXUT, kswo115_on_s=
+[2026-12-13 03:17:04] === POSRV_s0.67_i112_r08_ic1_d470 (POSRV[VO], SET BPORV=0.67, inject 582s, preop 'KSWO115=1' @493) ===
+[2026-12-13 03:17:25]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 03:17:25]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 03:17:27]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 03:17:30]   UDP RUN
+sent SET KSWO115=1 -> 127.0.0.1:7002
+[2026-12-13 03:25:43]   UDP SET KSWO115=1
+sent SET BPORV=0.67 -> 127.0.0.1:7002
+[2026-12-13 03:27:12]   UDP SET BPORV=0.67
+[2026-12-13 03:27:16]   트립 감지: t≈585s
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 03:27:31]   UDP FREEZE
+[2026-12-13 03:27:38]   stopA
+[2026-12-13 03:27:38]   QC: rows=599, bad_rows=0, gaps=0, dup=0, dur_s=600.6, trip_s=585.4, inject_obs_s=582.4, inject_obs_var=BPORV, kswo115_on_s=493.0
+[2026-12-13 03:27:38] === LTHX_s005_i083_r08_d1160 (LTHX[LK], MALF 37=5, inject 1243s, preop '' @) ===
+[2026-12-13 03:27:59]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 03:27:59]   UDP FREEZE
+sent MALF num=37 opt=5 delay=1243 -> 127.0.0.1:7002
+[2026-12-13 03:28:01]   UDP MALF num=37 opt=5 delay=1243
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 03:28:02]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 03:53:47]   UDP FREEZE
+[2026-12-13 03:53:54]   stopA
+[2026-12-13 03:53:55]   QC: rows=1539, bad_rows=0, gaps=0, dup=0, dur_s=1544.2, trip_s=, inject_obs_s=1243.0, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-13 03:53:55] === TCS_s032_i073_r08_ic1_d990 (TCS[VC], SET BHTV=0.5916, inject 1063s, preop 'KSWO228=1' @1013) ===
+[2026-12-13 03:54:16]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 03:54:16]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 03:54:18]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 03:54:21]   UDP RUN
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-12-13 04:11:14]   UDP SET KSWO228=1
+sent SET BHTV=0.5916 -> 127.0.0.1:7002
+[2026-12-13 04:12:04]   UDP SET BHTV=0.5916
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 04:17:06]   UDP FREEZE
+[2026-12-13 04:17:13]   stopA
+[2026-12-13 04:17:14]   QC: rows=1359, bad_rows=0, gaps=0, dup=0, dur_s=1363.6, trip_s=, inject_obs_s=1063.4, inject_obs_var=BHTV, kswo115_on_s=
+[2026-12-13 04:17:14] === AXBD_s010_i135_r08_ic1_d1245 (AXBD[LK], MALF 38=10, inject 1380s, preop '' @) ===
+[2026-12-13 04:17:35]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 04:17:35]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 04:17:37]   UDP IC ic_num=2 (loads snapshot1.snap)
+sent MALF num=38 opt=10 delay=1380 -> 127.0.0.1:7002
+[2026-12-13 04:17:40]   UDP MALF num=38 opt=10 delay=1380
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 04:17:41]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 04:45:43]   UDP FREEZE
+[2026-12-13 04:45:50]   stopA
+[2026-12-13 04:45:51]   QC: rows=1676, bad_rows=0, gaps=0, dup=0, dur_s=1681.8, trip_s=, inject_obs_s=1393.6, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-13 04:45:51] === LTHX_s003_i061_r08_ic1_d1162 (LTHX[LK], MALF 37=3, inject 1223s, preop '' @) ===
+[2026-12-13 04:46:12]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 04:46:12]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 04:46:14]   UDP IC ic_num=2 (loads snapshot1.snap)
+[2026-12-13 04:46:17]   주의: IC 로드 전 PARAMLOG를 logs/로 옮김: ['/home/runtime/FastCNS_RL/cc/ihs/dev/server2/simulator/test/aop_data/aop_v7/logs/straggler_ic_LTHX_s003_i061_r08_ic1_d1162.log']
+sent MALF num=37 opt=3 delay=1223 -> 127.0.0.1:7002
+[2026-12-13 04:46:17]   UDP MALF num=37 opt=3 delay=1223
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 04:46:18]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 05:11:43]   UDP FREEZE
+[2026-12-13 05:11:50]   stopA
+[2026-12-13 05:11:50]   QC: rows=1518, bad_rows=0, gaps=0, dup=0, dur_s=1523.2, trip_s=, inject_obs_s=1222.0, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-13 05:11:50] === TCS_s002_i076_r08_ic1_d1308 (TCS[VC], SET BHTV=0.8526, inject 1384s, preop 'KSWO228=1' @1309) ===
+[2026-12-13 05:12:11]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 05:12:11]   UDP FREEZE
+sent IC ic_num=2 (loads snapshot1.snap) -> 127.0.0.1:7002
+[2026-12-13 05:12:13]   UDP IC ic_num=2 (loads snapshot1.snap)
+[2026-12-13 05:12:16]   주의: IC 로드 전 PARAMLOG를 logs/로 옮김: ['/home/runtime/FastCNS_RL/cc/ihs/dev/server2/simulator/test/aop_data/aop_v7/logs/straggler_ic_TCS_s002_i076_r08_ic1_d1308.log']
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 05:12:16]   UDP RUN
+sent SET KSWO228=1 -> 127.0.0.1:7002
+[2026-12-13 05:34:05]   UDP SET KSWO228=1
+sent SET BHTV=0.8526 -> 127.0.0.1:7002
+[2026-12-13 05:35:20]   UDP SET BHTV=0.8526
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 05:40:22]   UDP FREEZE
+[2026-12-13 05:40:29]   stopA
+[2026-12-13 05:40:30]   QC: rows=1678, bad_rows=0, gaps=0, dup=0, dur_s=1684.0, trip_s=, inject_obs_s=1382.8, inject_obs_var=BHTV, kswo115_on_s=
+[2026-12-13 05:40:30] === AXBD_s003_i134_r08_d882 (AXBD[LK], MALF 38=3, inject 1016s, preop '' @) ===
+[2026-12-13 05:40:51]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 05:40:51]   UDP FREEZE
+sent MALF num=38 opt=3 delay=1016 -> 127.0.0.1:7002
+[2026-12-13 05:40:53]   UDP MALF num=38 opt=3 delay=1016
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 05:40:54]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 06:02:51]   UDP FREEZE
+[2026-12-13 06:02:58]   stopA
+[2026-12-13 06:02:59]   QC: rows=1312, bad_rows=0, gaps=0, dup=0, dur_s=1316.6, trip_s=, inject_obs_s=1051.4, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-13 06:02:59] === AXBD_s002_i152_r08_d908 (AXBD[LK], MALF 38=2, inject 1060s, preop '' @) ===
+[2026-12-13 06:03:20]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 06:03:20]   UDP FREEZE
+sent MALF num=38 opt=2 delay=1060 -> 127.0.0.1:7002
+[2026-12-13 06:03:22]   UDP MALF num=38 opt=2 delay=1060
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 06:03:23]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 06:26:05]   UDP FREEZE
+[2026-12-13 06:26:12]   stopA
+[2026-12-13 06:26:13]   QC: rows=1357, bad_rows=0, gaps=0, dup=0, dur_s=1361.6, trip_s=, inject_obs_s=1087.4, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-13 06:26:13] === AXBD_s004_i069_r08_d1057 (AXBD[LK], MALF 38=4, inject 1126s, preop '' @) ===
+[2026-12-13 06:26:34]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 06:26:34]   UDP FREEZE
+sent MALF num=38 opt=4 delay=1126 -> 127.0.0.1:7002
+[2026-12-13 06:26:36]   UDP MALF num=38 opt=4 delay=1126
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 06:26:37]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 06:50:24]   UDP FREEZE
+[2026-12-13 06:50:31]   stopA
+[2026-12-13 06:50:32]   QC: rows=1422, bad_rows=0, gaps=0, dup=0, dur_s=1427.0, trip_s=, inject_obs_s=1148.8, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-13 06:50:32] === AXBD_s003_i074_r08_d1127 (AXBD[LK], MALF 38=3, inject 1201s, preop '' @) ===
+[2026-12-13 06:50:53]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 06:50:53]   UDP FREEZE
+sent MALF num=38 opt=3 delay=1201 -> 127.0.0.1:7002
+[2026-12-13 06:50:55]   UDP MALF num=38 opt=3 delay=1201
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 06:50:56]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 07:15:58]   UDP FREEZE
+[2026-12-13 07:16:05]   stopA
+[2026-12-13 07:16:05]   QC: rows=1496, bad_rows=0, gaps=0, dup=0, dur_s=1501.0, trip_s=, inject_obs_s=1225.0, inject_obs_var=ZINST39, kswo115_on_s=
+[2026-12-13 07:16:05] === LTHX_s002_i075_r08_d252 (LTHX[LK], MALF 37=2, inject 327s, preop '' @) ===
+[2026-12-13 07:16:26]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 07:16:26]   UDP FREEZE
+sent MALF num=37 opt=2 delay=327 -> 127.0.0.1:7002
+[2026-12-13 07:16:28]   UDP MALF num=37 opt=2 delay=327
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 07:16:29]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 07:26:58]   UDP FREEZE
+[2026-12-13 07:27:05]   stopA
+[2026-12-13 07:27:06]   QC: rows=627, bad_rows=0, gaps=0, dup=0, dur_s=628.2, trip_s=, inject_obs_s=326.4, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-13 07:27:06] === LTHX_s003_i152_r08_d308 (LTHX[LK], MALF 37=3, inject 460s, preop '' @) ===
+[2026-12-13 07:27:27]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 07:27:27]   UDP FREEZE
+sent MALF num=37 opt=3 delay=460 -> 127.0.0.1:7002
+[2026-12-13 07:27:29]   UDP MALF num=37 opt=3 delay=460
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 07:27:30]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 07:40:11]   UDP FREEZE
+[2026-12-13 07:40:18]   stopA
+[2026-12-13 07:40:18]   QC: rows=758, bad_rows=0, gaps=0, dup=0, dur_s=760.2, trip_s=, inject_obs_s=460.0, inject_obs_var=UNRHXUT, kswo115_on_s=
+[2026-12-13 07:40:18] === LTDN_s004_i113_r08_d473 (LTDN[LK], MALF 36=4, inject 586s, preop '' @) ===
+[2026-12-13 07:40:40]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 07:40:40]   UDP FREEZE
+sent MALF num=36 opt=4 delay=586 -> 127.0.0.1:7002
+[2026-12-13 07:40:42]   UDP MALF num=36 opt=4 delay=586
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 07:40:43]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 07:55:31]   UDP FREEZE
+[2026-12-13 07:55:38]   stopA
+[2026-12-13 07:55:39]   QC: rows=885, bad_rows=0, gaps=0, dup=0, dur_s=887.4, trip_s=, inject_obs_s=599.6, inject_obs_var=UCHGUT, kswo115_on_s=
+[2026-12-13 07:55:39] === LTDN_s002_i128_r08_d758 (LTDN[LK], MALF 36=2, inject 886s, preop '' @) ===
+[2026-12-13 07:56:00]   startA → CNS 프로세스 7개
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 07:56:00]   UDP FREEZE
+sent MALF num=36 opt=2 delay=886 -> 127.0.0.1:7002
+[2026-12-13 07:56:02]   UDP MALF num=36 opt=2 delay=886
+sent RUN -> 127.0.0.1:7002
+[2026-12-13 07:56:03]   UDP RUN
+sent FREEZE -> 127.0.0.1:7002
+[2026-12-13 08:15:50]   UDP FREEZE
+[2026-12-13 08:15:58]   stopA
+[2026-12-13 08:15:58]   QC: rows=1183, bad_rows=0, gaps=0, dup=0, dur_s=1186.8, trip_s=, inject_obs_s=885.6, inject_obs_var=URHXUT, kswo115_on_s=
+[2026-12-13 08:15:58] v7 배치 끝: 성공 49, 실패 0
