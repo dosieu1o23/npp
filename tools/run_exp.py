@@ -145,6 +145,10 @@ for suffix, seeds in [('', '[0, 1, 2]'), ('_s345', '[3, 4, 5]')]:
     EXPS['E15_v7' + suffix] = {'EXP': repr('E15_v7' + suffix), 'LOAD_FROM': 'None', 'SEEDS': seeds, '_vars_add': G2, '_patch': V7_PATCH,
                                'DATA_VERS': "['v2', 'v3', 'v4', 'v5', 'v5b', 'v1', 'v7']",
                                'EXP_NOTE': repr(f'G2_vars_add 설정(시드 {sd})에서 데이터만 v7 train 29개 + v6 ic1 정상 900~1790행 조각 추가 (계획 11)')}
+# E15_v7 모델(시드 0·1·2) 그대로 POSRV 빠른 확정만 2초(P2와 같은 변경). 봉인 시험은 이것과 P2_posrv2(= G2_final 가중치 + 2초)로 한 번씩
+EXPS['E15_v7_P2'] = {'EXP': "'E15_v7_P2'", 'LOAD_FROM': "'E15_v7'", 'SEEDS': '[0, 1, 2]', '_vars_add': G2, '_patch': V7_PATCH,
+                     'DATA_VERS': "['v2', 'v3', 'v4', 'v5', 'v5b', 'v1', 'v7']", 'RULE_FAST': "{'POSRV[VO]': (0.99, 2)}",
+                     'EXP_NOTE': repr('E15_v7 모델(시드 0·1·2) 그대로, POSRV 빠른 확정만 0.99 × 3초 → 2초 (계획 11, 재학습 없음)')}
 VARS_END = "'WCHGNO', 'WNETCH']"
 
 
