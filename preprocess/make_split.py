@@ -20,7 +20,12 @@
     train_ic1 : v2 짝이 train인 v1. 기본은 학습에 안 쓰고, train.ipynb 설정 TRAIN_IC1 = True일 때만 학습
     late    : 기록이 늦게 시작한 held-out(v5 d900, v5b d2000 위상). 학습·선택에 쓰지 않고 따로 채점만 한다
     extra   : 따로 점검만 한다(ic1 정상 900초). train.ipynb 설정 TRAIN_IC1_NORMAL > 0이면 학습에도 씀
+    val_hard: 어려운 val(계획 11). v6 28개 + v7 V 12개. 모델을 고를 때 tools/score_hard.py로 채점한다(학습·멈춤에는 안 씀)
+    sealed  : 봉인 시험(v7 T 8개). 노트북은 읽지 않는다. 마지막에 두 모델만 한 번 채점
     exclude : 쓰지 않는다
+- v7(계획 11, scenarios_plan_v7.csv의 note 'v7 A/B/C/V/T'): A·B·C → train, V → val_hard, T → sealed.
+  NORMAL_long2400_r07_ic1_t900(v6 ic1 정상 900~1790행 조각) → train
+- v6: 고장 25 + 수동 전환 정상 2 + ic1 정상 마지막 조각 _o1791 → val_hard. 전체 기록과 _o900·_o1350은 t900과 겹치므로 exclude
 
 사용 (저장소 맨 위에서): python preprocess/make_split.py
 """
@@ -142,18 +147,37 @@ def assign_v1():
     return rows
 
 
+def assign_v6_v7():
+    rows = []
+    m6 = pd.read_csv(os.path.join(DATA, "metadata_v6.csv"), usecols=["file", "label"])
+    for f, lab in zip(m6.file, m6.label):
+        if f in ("NORMAL_long2400_r07_ic1", "NORMAL_long2400_r07_ic1_o900", "NORMAL_long2400_r07_ic1_o1350"):
+            sp, why = "exclude", "v6 ic1 정상 중 900~1790행과 겹침(v7 _t900으로 학습)"
+        else:
+            sp, why = "val_hard", "v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀"
+        rows.append(dict(file=f, split=sp, ver="v6", label=lab, reason=why))
+    m7 = pd.read_csv(os.path.join(DATA, "metadata_v7.csv"), usecols=["file", "label"])
+    plan = pd.read_csv(os.path.join(ROOT, "aop_v7", "scenarios_plan_v7.csv")).set_index("name").note.str.split().str[1]
+    SP = {"A": "train", "B": "train", "C": "train", "V": "val_hard", "T": "sealed"}
+    for f, lab in zip(m7.file, m7.label):
+        g = "A" if f == "NORMAL_long2400_r07_ic1_t900" else plan[f]
+        why = "v6 ic1 정상 900~1790행 조각(약점 2, A와 짝)" if f.endswith("_t900") else f"v7 {g}(계획 11)"
+        rows.append(dict(file=f, split=SP[g], ver="v7", label=lab, reason=why))
+    return rows
+
+
 def main():
     v2 = pd.read_csv(os.path.join(DATA, "split_v2.csv"))
     rows = [dict(file=f, split=s, ver="v2", label=lab, reason="v2 분할 그대로")
             for f, s, lab in zip(v2.file, v2.split, v2.label)]
-    rows += assign("v3", V3) + assign("v4", V4) + assign_team("v5") + assign_team("v5b") + assign_v1()
+    rows += assign("v3", V3) + assign("v4", V4) + assign_team("v5") + assign_team("v5b") + assign_v1() + assign_v6_v7()
     out = pd.DataFrame(rows)
     if out.file.duplicated().any():
         sys.exit(f"이름 중복: {out.file[out.file.duplicated()].tolist()}")
     path = os.path.join(DATA, "split_all.csv")
     out.to_csv(path, index=False, lineterminator="\n", encoding="utf-8-sig")  # BOM: Excel에서 한글이 깨지지 않게
     print(f"{os.path.relpath(path, ROOT)}: {len(out)}행")
-    order = ["train", "val", "val_ic1", "test", "late", "extra", "train_ic1", "exclude"]
+    order = ["train", "val", "val_ic1", "test", "late", "extra", "train_ic1", "val_hard", "sealed", "exclude"]
     print(pd.crosstab(out.label, out.split, margins=True).reindex(columns=order + ["All"], fill_value=0))
     print(pd.crosstab(out.ver, out.split, margins=True).reindex(columns=order + ["All"], fill_value=0))
 

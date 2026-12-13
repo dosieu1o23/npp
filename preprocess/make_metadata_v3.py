@@ -64,6 +64,14 @@ SRC = {
     "v6": dict(base="aop_v6", ref=("v3", "NORMAL_long1500_r01"),      # 한 번만 채점할 새 시험 데이터 (aop_v6/실행_지침.md)
                parts=[("scenarios_plan_v6.csv", "logs/batch_v6_runs.csv", "logs/v6_action")],
                slices={"NORMAL_long2400_r07_ic1": [900, 1350, 1791]}),   # 기록이 2391행이라 마지막 조각은 1800이 아니라 1791행부터
+    # v7(계획 11): 원본은 aop_v7/aop_v7_result/raw_v7 (서버 aop_v7_result.tar.gz를 푼 것). 기준 정상 궤적은 시작 상태별로 다르다:
+    # ic1(ic_udp 있음) = v6 NORMAL_long2400_r07_ic1, startA = v5 NORMAL_long3000_r01(a~e 조각을 이어 붙임). 둘 다 원본 로그가 없어 runs csv에서 읽는다
+    "v7": dict(base="aop_v7/aop_v7_result", ref=("v7", "-"),
+               ref_csv={"ic": ["data/runs_v6/NORMAL_long2400_r07_ic1.csv"],
+                        "startA": [f"add/data/aop_v5/runs_v5/NORMAL_long3000_r01_{k}.csv" for k in "abcde"]},
+               parts=[("../scenarios_plan_v7.csv", "logs/batch_v7_runs.csv", "logs/v7_action")],
+               # 계획 11 약점 2: v6 ic1 정상의 900~1790행을 v7 폴더에 새 조각으로(학습용). 1791행부터(_o1791)는 v6 그대로 두고 오경보를 잰다
+               copy_slices=[("data/runs_v6/NORMAL_long2400_r07_ic1.csv", 900, 1791, "NORMAL_long2400_r07_ic1_t900")]),
 }
 SLICE_ROWS = 600
 CUT_RE = re.compile(r"_d(\d+)$")      # _d300 = 앞 300초를 잘라낼 run
@@ -273,6 +281,16 @@ def preop_text(sc, cut):
 
 # ---------------------------------------------------------------- 증상 시각(정상 궤적 대비)
 class NormalRef:
+    @classmethod
+    def from_csv(cls, paths, names):
+        rows = []
+        for p in paths:
+            with open(os.path.join(ROOT, p)) as f:
+                r = csv.reader(f)
+                assert next(r) == NAMES, p
+                rows += [v for v in r if len(v) == NV]
+        return cls(rows, names)
+
     def __init__(self, rows, names):
         self.kc = np.array([int(v[IX["KCNTOMS"]]) for v in rows], float)
         self.y = {n: np.array([num(v[IX[n]]) for v in rows]) for n in names}
@@ -365,13 +383,17 @@ def main():
     base, runs, missing = load_runs(ver)
     keep, review = candidates()
     ref_ver, ref_name = SRC[ver]["ref"]
-    ref_base, ref_runs, _ = load_runs(ref_ver)
-    ref_br = next(r[4] for r in ref_runs if r[2] == ref_name)
-    ref = NormalRef(load_rows(ref_base, ref_br["files"].split(";")), keep + review)
+    if "ref_csv" in SRC[ver]:
+        refs = {k: NormalRef.from_csv(v, keep + review) for k, v in SRC[ver]["ref_csv"].items()}
+    else:
+        ref_base, ref_runs, _ = load_runs(ref_ver)
+        ref_br = next(r[4] for r in ref_runs if r[2] == ref_name)
+        refs = {"one": NormalRef(load_rows(ref_base, ref_br["files"].split(";")), keep + review)}
     slices = SRC[ver].get("slices", {})
     meta, cmp_rows, bad, extra = [], [], [], {}
 
     for _, _, name, sc, br, actdir in runs:
+        ref = refs["one"] if "one" in refs else refs["ic" if sc.get("ic_udp") else "startA"]
         ev = action_events(actdir, name)
         rows = load_rows(base, br["files"].split(";"))
         kc = [int(v[IX["KCNTOMS"]]) for v in rows]
@@ -495,6 +517,18 @@ def main():
                              onset_strict_s=r2(st_s), strict_minus_inject=dd(st_s), onset_strict_var=st_v,
                              onset_noise1_s=r2(n1_s), noise1_minus_inject=dd(n1_s), onset_noise1_var=n1_v,
                              trip_s=r2(trip_s), verified="ok" if ok else "FAIL"))
+
+    for src, a0, a1, sname in SRC[ver].get("copy_slices", []):
+        with open(os.path.join(ROOT, src)) as f:
+            r = csv.reader(f)
+            assert next(r) == NAMES, src
+            srows = [v for v in r][a0:a1]
+        skc = [int(v[IX["KCNTOMS"]]) for v in srows]
+        meta.append(dict(file=sname, label="NORMAL", n_rows=len(srows), ic_num="ic2(snapshot1)", preop="", log_vars_version="v1",
+                         date="", raw=src, end_s=r2((skc[-1] - skc[0]) / 5.0), end_row=len(srows) - 1, contest_rows=len(srows),
+                         trip="no", trip_s="", note=f"{src} 의 {a0}~{a1 - 1}행 조각(학습용, 계획 11). 그 뒤 {a1}행부터는 v6 _o{a1}로 채점"))
+        write_csv(os.path.join(out_runs, sname + ".csv"), NAMES, srows)
+        write_csv(os.path.join(out_contest, sname + ".csv"), NAMES[1:], [v[1:] for v in srows])
 
     mcols = ["file", "label", "severity", "inject_s", "inject_row", "inject_src", "inject_check",
              "onset_obs_s", "onset_obs_var", "onset_strict_s", "onset_strict_var", "onset_noise1_s", "onset_noise1_var",

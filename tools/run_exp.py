@@ -136,6 +136,15 @@ for suffix, seeds in [('', '[0, 1, 2]'), ('_s345', '[3, 4, 5]')]:
     EXPS['P2_posrv2' + suffix] = {'EXP': repr('P2_posrv2' + suffix), 'LOAD_FROM': repr('G2_vars_add' + suffix), 'SEEDS': seeds, '_vars_add': G2,
                                   'RULE_FAST': "{'POSRV[VO]': (0.99, 2)}",
                                   'EXP_NOTE': repr(f'G2_vars_add 모델(시드 {sd}) 그대로, POSRV 빠른 확정만 0.99 × 3초 → 2초 (계획 11 약점 6, 재학습 없음)')}
+# 계획 11 E15_v7: G2 설정에서 데이터만 v7을 더한다(train = v7 A·B·C 29 + v6 ic1 정상 900~1790행 조각 1).
+# 어려운 val(val_hard)·봉인 시험(sealed)은 노트북이 읽지 않는다. 어려운 val은 tools/score_hard.py로 따로 채점
+V7_PATCH = [("meta = meta[meta.split != 'exclude'].set_index('file')",
+             "meta = meta[~meta.split.isin(['exclude', 'val_hard', 'sealed'])].set_index('file')   # E15_v7: 어려운 val·봉인 시험은 읽지 않음")]
+for suffix, seeds in [('', '[0, 1, 2]'), ('_s345', '[3, 4, 5]')]:
+    sd = '·'.join(re.findall(r'[0-9]', seeds))
+    EXPS['E15_v7' + suffix] = {'EXP': repr('E15_v7' + suffix), 'LOAD_FROM': 'None', 'SEEDS': seeds, '_vars_add': G2, '_patch': V7_PATCH,
+                               'DATA_VERS': "['v2', 'v3', 'v4', 'v5', 'v5b', 'v1', 'v7']",
+                               'EXP_NOTE': repr(f'G2_vars_add 설정(시드 {sd})에서 데이터만 v7 train 29개 + v6 ic1 정상 900~1790행 조각 추가 (계획 11)')}
 VARS_END = "'WCHGNO', 'WNETCH']"
 
 

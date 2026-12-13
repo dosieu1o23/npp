@@ -306,3 +306,84 @@ AXBD_s008_i176_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고�
 LTHX_s002_i078_r01_ic1,train_ic1,v1,LTHX[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 LTHX_s002_i078_r01이 train. TRAIN_IC1 = True일 때만 학습
 AXBD_s004_i117_r01_ic1,train_ic1,v1,AXBD[LK],ic1(snapshot1)에서 시작한 고장. v2 짝 AXBD_s004_i117_r01이 train. TRAIN_IC1 = True일 때만 학습
 TCS_s005_i112_r01_ic1,train_ic1,v1,TCS[VC],ic1(snapshot1)에서 시작한 고장. v2 짝 TCS_s005_i112_r01이 train. TRAIN_IC1 = True일 때만 학습
+TCS_s010_i162_r07,val_hard,v6,TCS[VC],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTDN_s009_i144_r07_d275,val_hard,v6,LTDN[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+AXBD_s100_i158_r07,val_hard,v6,AXBD[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+POSRV_s0.87_i130_r07_d994,val_hard,v6,POSRV[VO],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+POSRV_s0.012_i148_r07,val_hard,v6,POSRV[VO],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTHX_s050_i095_r07_d1094,val_hard,v6,LTHX[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+POSRV_s0.081_i118_r07,val_hard,v6,POSRV[VO],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+TCS_s048_i076_r07_d473,val_hard,v6,TCS[VC],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTDN_s001_i094_r07,val_hard,v6,LTDN[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+AXBD_s002_i143_r07_d838,val_hard,v6,AXBD[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+POSRV_s0.35_i173_r07_ic1,val_hard,v6,POSRV[VO],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTHX_s001_i166_r07_ic1,val_hard,v6,LTHX[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+AXBD_s032_i128_r07_ic1_d166,val_hard,v6,AXBD[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+NORMAL_long2400_r07_ic1,exclude,v6,NORMAL,v6 ic1 정상 중 900~1790행과 겹침(v7 _t900으로 학습)
+NORMAL_long2400_r07_ic1_o900,exclude,v6,NORMAL,v6 ic1 정상 중 900~1790행과 겹침(v7 _t900으로 학습)
+NORMAL_long2400_r07_ic1_o1350,exclude,v6,NORMAL,v6 ic1 정상 중 900~1790행과 겹침(v7 _t900으로 학습)
+NORMAL_long2400_r07_ic1_o1791,val_hard,v6,NORMAL,v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+TCS_s040_i086_r07,val_hard,v6,TCS[VC],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTDN_s076_i113_r07_d373,val_hard,v6,LTDN[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTDN_s016_i077_r07,val_hard,v6,LTDN[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+AXBD_s005_i177_r07_d722,val_hard,v6,AXBD[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+AXBD_s007_i114_r07,val_hard,v6,AXBD[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTHX_s015_i180_r07_d614,val_hard,v6,LTHX[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTHX_s005_i070_r07,val_hard,v6,LTHX[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+POSRV_s0.027_i126_r07_d71,val_hard,v6,POSRV[VO],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTHX_s022_i167_r07,val_hard,v6,LTHX[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+TCS_s004_i125_r07_d941,val_hard,v6,TCS[VC],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+LTDN_s005_i086_r07_ic1,val_hard,v6,LTDN[LK],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+TCS_s002_i137_r07_ic1_d380,val_hard,v6,TCS[VC],v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+NORMAL_pPORV208_r07_d616,val_hard,v6,NORMAL,v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+NORMAL_pTBN128_r07_d556,val_hard,v6,NORMAL,v6: 어려운 val(계획 11). 약점을 보고 v7을 설계했으므로 최종 성적으로는 안 씀
+AXBD_s005_i172_r08_ic1_d586,train,v7,AXBD[LK],v7 A(계획 11)
+LTDN_s018_i135_r08_ic1_d778,train,v7,LTDN[LK],v7 A(계획 11)
+LTHX_s006_i160_r08_ic1_d730,train,v7,LTHX[LK],v7 A(계획 11)
+TCS_s002_i104_r08_ic1_d819,train,v7,TCS[VC],v7 A(계획 11)
+LTDN_s010_i117_r08_d577,val_hard,v7,LTDN[LK],v7 V(계획 11)
+AXBD_s003_i132_r08_d963,val_hard,v7,AXBD[LK],v7 V(계획 11)
+LTDN_s008_i141_r08_ic1,val_hard,v7,LTDN[LK],v7 V(계획 11)
+LTHX_s002_i156_r08_d505,val_hard,v7,LTHX[LK],v7 V(계획 11)
+AXBD_s002_i135_r08_ic1,val_hard,v7,AXBD[LK],v7 V(계획 11)
+TCS_s002_i167_r08_ic1_d907,val_hard,v7,TCS[VC],v7 V(계획 11)
+LTDN_s013_i081_r08_ic1,train,v7,LTDN[LK],v7 C(계획 11)
+LTDN_s011_i106_r08_ic1,train,v7,LTDN[LK],v7 C(계획 11)
+LTDN_s005_i151_r08_ic1,train,v7,LTDN[LK],v7 C(계획 11)
+LTHX_s001_i134_r08_ic1,train,v7,LTHX[LK],v7 C(계획 11)
+LTHX_s002_i155_r08_ic1,train,v7,LTHX[LK],v7 C(계획 11)
+AXBD_s003_i153_r08_ic1,train,v7,AXBD[LK],v7 C(계획 11)
+AXBD_s008_i105_r08_ic1_d453,train,v7,AXBD[LK],v7 A(계획 11)
+LTDN_s005_i171_r08_ic1_d588,train,v7,LTDN[LK],v7 A(계획 11)
+LTHX_s004_i086_r08_ic1_d516,train,v7,LTHX[LK],v7 A(계획 11)
+TCS_s004_i172_r08_ic1_d591,train,v7,TCS[VC],v7 A(계획 11)
+NORMAL_pTBN073_r08_ic1_d1878,sealed,v7,NORMAL,v7 T(계획 11)
+AXBD_s002_i143_r08_ic1_d512,sealed,v7,AXBD[LK],v7 T(계획 11)
+AXBD_s003_i174_r08_d357,sealed,v7,AXBD[LK],v7 T(계획 11)
+LTHX_s004_i177_r08_ic1_d838,sealed,v7,LTHX[LK],v7 T(계획 11)
+LTHX_s005_i127_r08_ic1_d635,val_hard,v7,LTHX[LK],v7 V(계획 11)
+LTHX_s008_i102_r08_ic1_d1238,val_hard,v7,LTHX[LK],v7 V(계획 11)
+AXBD_s006_i075_r08_ic1_d597,val_hard,v7,AXBD[LK],v7 V(계획 11)
+AXBD_s002_i161_r08_d315,val_hard,v7,AXBD[LK],v7 V(계획 11)
+LTDN_s008_i094_r08_ic1_d986,val_hard,v7,LTDN[LK],v7 V(계획 11)
+TCS_s003_i141_r08_ic1_d733,val_hard,v7,TCS[VC],v7 V(계획 11)
+AXBD_s004_i172_r08_ic1_d901,train,v7,AXBD[LK],v7 A(계획 11)
+LTDN_s010_i062_r08_ic1_d986,train,v7,LTDN[LK],v7 A(계획 11)
+LTHX_s010_i074_r08_ic1_d1023,train,v7,LTHX[LK],v7 A(계획 11)
+TCS_s003_i094_r08_ic1_d1088,train,v7,TCS[VC],v7 A(계획 11)
+LTDN_s010_i074_r08_ic1_d1166,sealed,v7,LTDN[LK],v7 T(계획 11)
+POSRV_s0.67_i112_r08_ic1_d470,sealed,v7,POSRV[VO],v7 T(계획 11)
+LTHX_s005_i083_r08_d1160,sealed,v7,LTHX[LK],v7 T(계획 11)
+TCS_s032_i073_r08_ic1_d990,sealed,v7,TCS[VC],v7 T(계획 11)
+AXBD_s010_i135_r08_ic1_d1245,train,v7,AXBD[LK],v7 A(계획 11)
+LTHX_s003_i061_r08_ic1_d1162,train,v7,LTHX[LK],v7 A(계획 11)
+TCS_s002_i076_r08_ic1_d1308,train,v7,TCS[VC],v7 A(계획 11)
+AXBD_s003_i134_r08_d882,train,v7,AXBD[LK],v7 B(계획 11)
+AXBD_s002_i152_r08_d908,train,v7,AXBD[LK],v7 B(계획 11)
+AXBD_s004_i069_r08_d1057,train,v7,AXBD[LK],v7 B(계획 11)
+AXBD_s003_i074_r08_d1127,train,v7,AXBD[LK],v7 B(계획 11)
+LTHX_s002_i075_r08_d252,train,v7,LTHX[LK],v7 B(계획 11)
+LTHX_s003_i152_r08_d308,train,v7,LTHX[LK],v7 B(계획 11)
+LTDN_s004_i113_r08_d473,train,v7,LTDN[LK],v7 B(계획 11)
+LTDN_s002_i128_r08_d758,train,v7,LTDN[LK],v7 B(계획 11)
+NORMAL_long2400_r07_ic1_t900,train,v7,NORMAL,"v6 ic1 정상 900~1790행 조각(약점 2, A와 짝)"
